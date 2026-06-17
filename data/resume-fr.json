@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "lang": "fr",
+    "dir": "ltr",
+    "labels": {
+      "summary": "Résumé professionnel",
+      "experience": "Expérience professionnelle",
+      "education": "Formation",
+      "skills": "Compétences techniques",
+      "projects": "Projets clés",
+      "certifications": "Certifications"
+    }
+  },
+  "personal": {
+    "name": "M. AWAIS AKRAM",
+    "title": "Ingénieur en automatisation IA  ·  Ingénieur logiciel",
+    "location": "Lahore, Pakistan",
+    "phone": "+92 307 3951 686",
+    "email": "awaisverse@gmail.com",
+    "availability": "Ouvert au télétravail · GMT+5",
+    "linkedin": {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/awaisverse"
+    },
+    "github": {
+      "label": "GitHub",
+      "url": "https://github.com/awaisverse"
+    }
+  },
+  "summary": "Ingénieur logiciel titulaire d'une moyenne de 3,51/4 et doté d'une expérience professionnelle active couvrant l'automatisation par IA, le développement full-stack et la science des données. Je conçois actuellement des systèmes d'automatisation pilotés par l'IA qui optimisent les processus commerciaux, intègrent des chatbots intelligents et rationalisent les opérations métier grâce à des architectures multi-agents reposant sur l'API Claude et le MCP. J'ai auparavant développé des pipelines de machine learning en tant que stagiaire en science des données chez Programmers Force. Certifié en Claude Code, Model Context Protocol et systèmes d'IA agentiques. Expérimenté dans les flux de travail asynchrones, à distance avant tout, et la collaboration entre fuseaux horaires. À la recherche d'opportunités en télétravail en Europe ou à l'international pour créer des produits évolutifs basés sur l'IA au sein d'équipes d'ingénierie performantes.",
+  "experience": [
+    {
+      "role": "Ingénieur en automatisation IA",
+      "company": "Programmers Force",
+      "location": "Lahore, Punjab, Pakistan",
+      "startDate": "juin 2026",
+      "endDate": "Présent",
+      "bullets": [
+        "Conception de pipelines d'automatisation par IA qui optimisent les processus commerciaux et les opérations métier à l'aide de l'API Claude, d'architectures multi-agents et du MCP",
+        "Développement de chatbots conversationnels et d'agents intelligents capables de suivre de façon autonome les répertoires clients et de transmettre des communications structurées",
+        "Intégration de HubSpot et Slack pour la priorisation des tâches en temps réel pilotée par le CRM et l'envoi de briefings aux employés au début de leur service",
+        "Automatisation des flux de qualification des prospects à l'aide d'agents de web scraping propulsés par LLM, générant des rapports de veille commerciale sans aucune intervention manuelle"
+      ]
+    },
+    {
+      "role": "Stagiaire en science des données",
+      "company": "Programmers Force",
+      "location": "Lahore, Punjab, Pakistan",
+      "startDate": "janv. 2026",
+      "endDate": "juin 2026",
+      "bullets": [
+        "Nettoyage des données, analyse exploratoire et visualisation avec Python, Pandas, NumPy, Matplotlib et Seaborn",
+        "Conception et évaluation de modèles de machine learning avec Scikit-learn pour des solutions axées sur les données",
+        "Collaboration avec des data scientists seniors pour concevoir et livrer des pipelines de ML de bout en bout"
+      ]
+    },
+    {
+      "role": "Développeur web",
+      "company": "Sky Engineering Cotex (Pvt.) Ltd.",
+      "location": "Gujrat, Pakistan",
+      "startDate": "juil. 2023",
+      "endDate": "oct. 2023",
+      "bullets": [
+        "Développement et maintenance du site web officiel de l'entreprise, garantissant une fonctionnalité totale et une expérience utilisateur optimale",
+        "Amélioration des systèmes de documentation, renforçant la précision et l'accessibilité pour les parties prenantes",
+        "Optimisation de l'organisation des dossiers financiers, réduisant le temps de traitement des audits",
+        "Renforcement de la présence numérique de l'entreprise grâce à un travail de développement dédié"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Licence en génie logiciel",
+      "institution": "University of Central Punjab",
+      "startDate": "mars 2021",
+      "endDate": "juil. 2025",
+      "detail": "Moyenne : 3,51/4,0"
+    },
+    {
+      "degree": "Diplôme intermédiaire (FSc)",
+      "institution": "Punjab College, Gujrat",
+      "startDate": "août 2018",
+      "endDate": "oct. 2020",
+      "detail": "Mention : A"
+    }
+  ],
+  "skills": [
+    {
+      "category": "IA et automatisation",
+      "items": "Claude API, Model Context Protocol (MCP), Multi-Agent Systems, Agentic Pipelines, LLM Integration, OpenAI API, Web Scraping & Automation"
+    },
+    {
+      "category": "Cloud et infrastructure",
+      "items": "AWS Solutions Architect Professional, Microservices Architecture, Docker, Event-Driven Systems"
+    },
+    {
+      "category": "Développement full-stack",
+      "items": "MERN Stack (MongoDB, Express.js, React, Node.js), Next.js, TypeScript"
+    },
+    {
+      "category": "Technologies front-end",
+      "items": "React (Advanced), Redux Toolkit, Context API, React Query, Tailwind CSS"
+    },
+    {
+      "category": "Back-end et API",
+      "items": "RESTful APIs, GraphQL, JWT Authentication, HubSpot API, Slack API, Python (FastAPI), Go (Gin)"
+    },
+    {
+      "category": "Bases de données et stockage",
+      "items": "MongoDB, PostgreSQL, Redis, AWS S3, Database Design & Optimization"
+    },
+    {
+      "category": "DevOps et outils",
+      "items": "Azure DevOps, JIRA, Git, CI/CD Pipelines, Kafka/Redpanda"
+    },
+    {
+      "category": "Science des données et ML",
+      "items": "Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn, Jupyter"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI Discovery Call Agent",
+      "tagline": "Agent autonome de veille commerciale et de briefing des ventes",
+      "url": null,
+      "bullets": [
+        "Création d'un agent IA autonome qui explore et analyse les sites web des entreprises prospectes pour générer des dossiers de veille avant appel destinés aux équipes commerciales",
+        "Suppression de la recherche manuelle de prospects en produisant des points de découverte structurés, des informations sur l'entreprise et des questions de suivi personnalisées pour chaque prospect, sans aucune intervention humaine",
+        "Mise en œuvre d'un pipeline de web scraping multi-étapes avec synthèse par LLM pour fournir à la demande une veille commerciale exploitable et prête pour les réunions"
+      ]
+    },
+    {
+      "name": "Priority Engine",
+      "tagline": "CRM HubSpot → Priorisation des tâches par IA → Automatisation Slack",
+      "url": "https://github.com/awaisverse/priortizeAI1",
+      "bullets": [
+        "Conception d'un système d'automatisation déclenché au début du service qui extrait les données du CRM HubSpot et évalue l'urgence des tâches pour générer des listes de priorités quotidiennes classées par IA",
+        "Intégration de l'API HubSpot et de Slack pour transmettre automatiquement aux employés des briefings de tâches personnalisés et triés par priorité au début de chaque service",
+        "Application d'une analyse par NLP sur les métadonnées des tâches pour faire ressortir les éléments à fort impact et sensibles au temps, et orienter les actions critiques vers les bonnes personnes"
+      ]
+    },
+    {
+      "name": "SportswearXpress",
+      "tagline": "Plateforme de vêtements de sport personnalisés propulsée par l'IA",
+      "url": null,
+      "bullets": [
+        "Développement d'une plateforme complète avec conseils de conception par IA en temps réel et algorithmes de tarification dynamique",
+        "Intégration d'une fonctionnalité de chat en direct reliant les utilisateurs aux fournisseurs pour une communication fluide",
+        "Direction du développement de l'équipe et présentation finale réussie"
+      ]
+    },
+    {
+      "name": "InDriveClone",
+      "tagline": "Application de VTC",
+      "url": "https://github.com/awaisverse/InDriveClone",
+      "bullets": [
+        "Développement d'une application mobile de VTC full-stack avec React Native et le framework Expo",
+        "Intégration de Supabase pour les services back-end, l'authentification et les opérations de base de données en temps réel",
+        "Mise en œuvre de Redis pour la mise en cache et la gestion des sessions ; développement du suivi de localisation en temps réel et de l'appariement des courses"
+      ]
+    },
+    {
+      "name": "TraceMate",
+      "tagline": "Plateforme de signalement de personnes disparues",
+      "url": null,
+      "bullets": [
+        "Création d'un système de reconnaissance faciale par IA doté de capacités de recherche géolocalisée",
+        "Mise en œuvre d'alertes communautaires en temps réel et d'outils de coordination des bénévoles",
+        "Création de modules complets pour la gestion des signalements et les notifications d'urgence"
+      ]
+    },
+    {
+      "name": "MNIST CNN Model Training",
+      "tagline": "Projet d'apprentissage profond",
+      "url": "https://github.com/awaisverse/mnist-cnn",
+      "bullets": [
+        "Implémentation d'un réseau de neurones convolutifs (CNN) pour la reconnaissance de chiffres manuscrits à partir du jeu de données MNIST",
+        "Obtention d'une grande précision de classification des chiffres grâce à une architecture CNN optimisée et au réglage des hyperparamètres"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Claude Code 101",
+      "issuer": "Anthropic",
+      "startDate": null,
+      "endDate": "juin 2026",
+      "url": null
+    },
+    {
+      "name": "Introduction to Model Context Protocol (MCP)",
+      "issuer": "Anthropic",
+      "startDate": null,
+      "endDate": "juin 2026",
+      "url": null
+    },
+    {
+      "name": "Advanced Model Context Protocol (MCP)",
+      "issuer": "Anthropic",
+      "startDate": null,
+      "endDate": "juin 2026",
+      "url": null
+    },
+    {
+      "name": "What are Agents, Subagents and Skills in Claude?",
+      "issuer": "Anthropic",
+      "startDate": null,
+      "endDate": "juin 2026",
+      "url": null
+    },
+    {
+      "name": "Python for Data Science, AI & Development",
+      "issuer": "Coursera – IBM",
+      "startDate": null,
+      "endDate": "avr. 2026",
+      "url": "https://www.coursera.org/account/accomplishments/certificate/SXPED89G6RA1"
+    },
+    {
+      "name": "Master Modern React: Next.js, Context API, React Query, Redux, Tailwind",
+      "issuer": "Udemy",
+      "startDate": null,
+      "endDate": "22 févr. 2026",
+      "url": "https://www.udemy.com/certificate/UC-f737bf4e-3f0a-40f8-9774-9b8b5dc7f4c8/"
+    },
+    {
+      "name": "AWS Certified Solutions Architect Professional",
+      "issuer": "Udemy – [2025] Video Course with Practice Test",
+      "startDate": null,
+      "endDate": null,
+      "url": null
+    },
+    {
+      "name": "Foundation of Cybersecurity",
+      "issuer": "Coursera – Google",
+      "startDate": "avr. 2025",
+      "endDate": "mai 2025",
+      "url": null
+    }
+  ]
+}

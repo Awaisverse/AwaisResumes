@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "lang": "de",
+    "dir": "ltr",
+    "labels": {
+      "summary": "Berufsprofil",
+      "experience": "Berufserfahrung",
+      "education": "Ausbildung",
+      "skills": "Technische Fähigkeiten",
+      "projects": "Wichtige Projekte",
+      "certifications": "Zertifizierungen"
+    }
+  },
+  "personal": {
+    "name": "M. AWAIS AKRAM",
+    "title": "KI-Automatisierungsingenieur  ·  Softwareingenieur",
+    "location": "Lahore, Pakistan",
+    "phone": "+92 307 3951 686",
+    "email": "awaisverse@gmail.com",
+    "availability": "Offen für Remote-Arbeit · GMT+5",
+    "linkedin": {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/awaisverse"
+    },
+    "github": {
+      "label": "GitHub",
+      "url": "https://github.com/awaisverse"
+    }
+  },
+  "summary": "Softwareingenieur mit einem Notendurchschnitt von 3,51/4 und aktiver Berufserfahrung in den Bereichen KI-Automatisierung, Full-Stack-Entwicklung und Data Science. Derzeit entwickle ich KI-gestützte Automatisierungssysteme, die Vertriebsabläufe optimieren, intelligente Chatbots integrieren und Geschäftsprozesse durch Multi-Agenten-KI-Architekturen auf Basis der Claude-API und des MCP optimieren. Zuvor habe ich als Praktikant im Bereich Data Science bei Programmers Force ML-Pipelines aufgebaut. Zertifiziert in Claude Code, Model Context Protocol und agentenbasierten KI-Systemen. Erfahren in asynchronen, remote-orientierten Arbeitsabläufen und der Zusammenarbeit über Zeitzonen hinweg. Auf der Suche nach Remote-Möglichkeiten in Europa oder weltweit, um skalierbare, KI-gestützte Produkte in leistungsstarken Engineering-Teams zu entwickeln.",
+  "experience": [
+    {
+      "role": "KI-Automatisierungsingenieur",
+      "company": "Programmers Force",
+      "location": "Lahore, Punjab, Pakistan",
+      "startDate": "Juni 2026",
+      "endDate": "Heute",
+      "bullets": [
+        "Entwicklung von KI-Automatisierungs-Pipelines, die Vertriebsabläufe und Geschäftsprozesse mithilfe der Claude-API, Multi-Agenten-Architekturen und des MCP optimieren",
+        "Entwicklung dialogorientierter KI-Chatbots und intelligenter Agenten, die Kundenverzeichnisse autonom verfolgen und strukturierte Kommunikation bereitstellen",
+        "Entwicklung von HubSpot- und Slack-Integrationen für die CRM-gesteuerte Aufgabenpriorisierung in Echtzeit und schichtbezogene Mitarbeiter-Briefings",
+        "Automatisierung von Lead-Qualifizierungsprozessen mithilfe von LLM-gestützten Web-Scraping-Agenten, die Vertriebsanalysen ohne manuellen Aufwand erstellen"
+      ]
+    },
+    {
+      "role": "Praktikant Data Science",
+      "company": "Programmers Force",
+      "location": "Lahore, Punjab, Pakistan",
+      "startDate": "Jan. 2026",
+      "endDate": "Juni 2026",
+      "bullets": [
+        "Datenbereinigung, explorative Datenanalyse und Visualisierung mit Python, Pandas, NumPy, Matplotlib und Seaborn",
+        "Erstellung und Bewertung von Machine-Learning-Modellen mit Scikit-learn für datengetriebene Lösungen",
+        "Zusammenarbeit mit erfahrenen Data Scientists zur Konzeption und Bereitstellung durchgängiger ML-Pipelines"
+      ]
+    },
+    {
+      "role": "Webentwickler",
+      "company": "Sky Engineering Cotex (Pvt.) Ltd.",
+      "location": "Gujrat, Pakistan",
+      "startDate": "Juli 2023",
+      "endDate": "Okt. 2023",
+      "bullets": [
+        "Entwicklung und Pflege der offiziellen Unternehmenswebsite mit voller Funktionalität und optimaler Benutzererfahrung",
+        "Verbesserung der Dokumentationssysteme zur Steigerung von Genauigkeit und Zugänglichkeit für Stakeholder",
+        "Optimierung der Organisation von Finanzunterlagen zur Verkürzung der Prüfungsbearbeitungszeit",
+        "Stärkung der digitalen Präsenz des Unternehmens durch gezielte Entwicklungsarbeit"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor in Software-Engineering",
+      "institution": "University of Central Punjab",
+      "startDate": "März 2021",
+      "endDate": "Juli 2025",
+      "detail": "Notendurchschnitt: 3,51/4,0"
+    },
+    {
+      "degree": "Sekundarabschluss (FSc)",
+      "institution": "Punjab College, Gujrat",
+      "startDate": "Aug. 2018",
+      "endDate": "Okt. 2020",
+      "detail": "Note: A"
+    }
+  ],
+  "skills": [
+    {
+      "category": "KI & Automatisierung",
+      "items": "Claude API, Model Context Protocol (MCP), Multi-Agent Systems, Agentic Pipelines, LLM Integration, OpenAI API, Web Scraping & Automation"
+    },
+    {
+      "category": "Cloud & Infrastruktur",
+      "items": "AWS Solutions Architect Professional, Microservices Architecture, Docker, Event-Driven Systems"
+    },
+    {
+      "category": "Full-Stack-Entwicklung",
+      "items": "MERN Stack (MongoDB, Express.js, React, Node.js), Next.js, TypeScript"
+    },
+    {
+      "category": "Frontend-Technologien",
+      "items": "React (Advanced), Redux Toolkit, Context API, React Query, Tailwind CSS"
+    },
+    {
+      "category": "Backend & APIs",
+      "items": "RESTful APIs, GraphQL, JWT Authentication, HubSpot API, Slack API, Python (FastAPI), Go (Gin)"
+    },
+    {
+      "category": "Datenbanken & Speicher",
+      "items": "MongoDB, PostgreSQL, Redis, AWS S3, Database Design & Optimization"
+    },
+    {
+      "category": "DevOps & Tools",
+      "items": "Azure DevOps, JIRA, Git, CI/CD Pipelines, Kafka/Redpanda"
+    },
+    {
+      "category": "Data Science & ML",
+      "items": "Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn, Jupyter"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI Discovery Call Agent",
+      "tagline": "Autonomer Bot für Lead-Intelligence und Vertriebs-Briefings",
+      "url": null,
+      "bullets": [
+        "Entwicklung eines autonomen KI-Agenten, der die Websites potenzieller Kunden durchsucht und analysiert, um Intelligence-Briefings vor dem Anruf für Vertriebsteams zu erstellen",
+        "Wegfall manueller Lead-Recherche durch die Erstellung strukturierter Discovery-Punkte, Unternehmenseinblicke und maßgeschneiderter Follow-up-Fragen pro Interessent – ganz ohne menschliches Zutun",
+        "Implementierung einer mehrstufigen Web-Scraping-Pipeline mit LLM-gestützter Synthese, um auf Abruf umsetzbare, besprechungsreife Vertriebsanalysen zu liefern"
+      ]
+    },
+    {
+      "name": "Priority Engine",
+      "tagline": "HubSpot-CRM → KI-Aufgabenpriorisierung → Slack-Automatisierung",
+      "url": "https://github.com/awaisverse/priortizeAI1",
+      "bullets": [
+        "Entwicklung eines schichtgesteuerten Automatisierungssystems, das HubSpot-CRM-Daten ausliest und die Dringlichkeit von Aufgaben bewertet, um KI-bewertete tägliche Prioritätenlisten zu erstellen",
+        "Integration der HubSpot-API und von Slack, um Mitarbeitern zu Schichtbeginn automatisch personalisierte, nach Priorität sortierte Aufgaben-Briefings zu liefern",
+        "Anwendung NLP-basierter Analysen auf Aufgaben-Metadaten, um Aufgaben mit hoher Wirkung und Zeitkritik hervorzuheben und kritische Maßnahmen an die richtigen Personen weiterzuleiten"
+      ]
+    },
+    {
+      "name": "SportswearXpress",
+      "tagline": "KI-gestützte Plattform für individuelle Sportbekleidung",
+      "url": null,
+      "bullets": [
+        "Entwicklung einer umfassenden Plattform mit KI-Designberatung in Echtzeit und dynamischen Preisalgorithmen",
+        "Integration einer Live-Chat-Funktion, die Nutzer für eine nahtlose Kommunikation mit Anbietern verbindet",
+        "Leitung der Teamentwicklung und erfolgreiche Abschlusspräsentation"
+      ]
+    },
+    {
+      "name": "InDriveClone",
+      "tagline": "Mitfahr-App",
+      "url": "https://github.com/awaisverse/InDriveClone",
+      "bullets": [
+        "Entwicklung einer Full-Stack-Mitfahr-App mit React Native und dem Expo-Framework",
+        "Integration von Supabase für Backend-Dienste, Authentifizierung und Echtzeit-Datenbankoperationen",
+        "Implementierung von Redis für Caching und Sitzungsverwaltung; Entwicklung von Echtzeit-Standortverfolgung und Fahrtvermittlung"
+      ]
+    },
+    {
+      "name": "TraceMate",
+      "tagline": "Plattform zur Meldung vermisster Personen",
+      "url": null,
+      "bullets": [
+        "Entwicklung eines KI-gestützten Gesichtserkennungssystems mit standortbasierter Suche",
+        "Implementierung von Community-Warnungen in Echtzeit und Tools zur Koordination von Freiwilligen",
+        "Erstellung umfassender Module für die Meldungsverwaltung und Notfallbenachrichtigungen"
+      ]
+    },
+    {
+      "name": "MNIST CNN Model Training",
+      "tagline": "Deep-Learning-Projekt",
+      "url": "https://github.com/awaisverse/mnist-cnn",
+      "bullets": [
+        "Implementierung eines Convolutional Neural Network (CNN) zur Erkennung handgeschriebener Ziffern mit dem MNIST-Datensatz",
+        "Erzielung hoher Genauigkeit bei der Ziffernklassifizierung durch eine optimierte CNN-Architektur und Hyperparameter-Tuning"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Claude Code 101",
+      "issuer": "Anthropic",
+      "startDate": null,
+      "endDate": "Juni 2026",
+      "url": null
+    },
+    {
+      "name": "Introduction to Model Context Protocol (MCP)",
+      "issuer": "Anthropic",
+      "startDate": null,
+      "endDate": "Juni 2026",
+      "url": null
+    },
+    {
+      "name": "Advanced Model Context Protocol (MCP)",
+      "issuer": "Anthropic",
+      "startDate": null,
+      "endDate": "Juni 2026",
+      "url": null
+    },
+    {
+      "name": "What are Agents, Subagents and Skills in Claude?",
+      "issuer": "Anthropic",
+      "startDate": null,
+      "endDate": "Juni 2026",
+      "url": null
+    },
+    {
+      "name": "Python for Data Science, AI & Development",
+      "issuer": "Coursera – IBM",
+      "startDate": null,
+      "endDate": "Apr. 2026",
+      "url": "https://www.coursera.org/account/accomplishments/certificate/SXPED89G6RA1"
+    },
+    {
+      "name": "Master Modern React: Next.js, Context API, React Query, Redux, Tailwind",
+      "issuer": "Udemy",
+      "startDate": null,
+      "endDate": "22. Feb. 2026",
+      "url": "https://www.udemy.com/certificate/UC-f737bf4e-3f0a-40f8-9774-9b8b5dc7f4c8/"
+    },
+    {
+      "name": "AWS Certified Solutions Architect Professional",
+      "issuer": "Udemy – [2025] Video Course with Practice Test",
+      "startDate": null,
+      "endDate": null,
+      "url": null
+    },
+    {
+      "name": "Foundation of Cybersecurity",
+      "issuer": "Coursera – Google",
+      "startDate": "Apr. 2025",
+      "endDate": "Mai 2025",
+      "url": null
+    }
+  ]
+}

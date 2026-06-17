@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "lang": "ar",
+    "dir": "rtl",
+    "labels": {
+      "summary": "الملخص المهني",
+      "experience": "الخبرة المهنية",
+      "education": "التعليم",
+      "skills": "المهارات التقنية",
+      "projects": "المشاريع الرئيسية",
+      "certifications": "الشهادات"
+    }
+  },
+  "personal": {
+    "name": "M. AWAIS AKRAM",
+    "title": "مهندس أتمتة الذكاء الاصطناعي  ·  مهندس برمجيات",
+    "location": "لاهور، باكستان",
+    "phone": "+92 307 3951 686",
+    "email": "awaisverse@gmail.com",
+    "availability": "متاح للعمل عن بُعد · GMT+5",
+    "linkedin": {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/awaisverse"
+    },
+    "github": {
+      "label": "GitHub",
+      "url": "https://github.com/awaisverse"
+    }
+  },
+  "summary": "مهندس برمجيات حاصل على معدل تراكمي 3.51 من 4 ويتمتع بخبرة مهنية فعّالة تشمل أتمتة الذكاء الاصطناعي وتطوير الويب المتكامل (Full-Stack) وعلم البيانات. أعمل حاليًا على هندسة أنظمة أتمتة مدعومة بالذكاء الاصطناعي تعمل على تحسين سير عمل المبيعات ودمج روبوتات المحادثة الذكية وتبسيط العمليات التجارية من خلال معماريات ذكاء اصطناعي متعددة الوكلاء باستخدام واجهة Claude API وبروتوكول MCP. سبق لي بناء مسارات تعلّم آلي بصفتي متدربًا في علم البيانات لدى Programmers Force. حاصل على شهادات في Claude Code وModel Context Protocol وأنظمة الذكاء الاصطناعي الوكيلة. أمتلك خبرة في سير العمل غير المتزامن القائم على العمل عن بُعد والتعاون عبر المناطق الزمنية المختلفة. أبحث عن فرص عمل عن بُعد في أوروبا أو على المستوى العالمي لبناء منتجات قابلة للتوسّع ومدعومة بالذكاء الاصطناعي ضمن فرق هندسية عالية الأداء.",
+  "experience": [
+    {
+      "role": "مهندس أتمتة الذكاء الاصطناعي",
+      "company": "Programmers Force",
+      "location": "لاهور، البنجاب، باكستان",
+      "startDate": "يونيو 2026",
+      "endDate": "حتى الآن",
+      "bullets": [
+        "بناء مسارات أتمتة بالذكاء الاصطناعي تعمل على تحسين سير عمل المبيعات والعمليات التجارية باستخدام واجهة Claude API والمعماريات متعددة الوكلاء وبروتوكول MCP",
+        "تطوير روبوتات محادثة ذكية ووكلاء أذكياء لتتبّع أدلة العملاء بشكل مستقل وإيصال رسائل منظّمة إليهم",
+        "هندسة عمليات تكامل مع HubSpot وSlack لتحديد أولويات المهام في الوقت الفعلي استنادًا إلى نظام إدارة علاقات العملاء (CRM) وإرسال ملخصات للموظفين عند بدء مناوبتهم",
+        "أتمتة عمليات تأهيل العملاء المحتملين باستخدام وكلاء استخراج بيانات الويب المدعومين بنماذج اللغة الكبيرة (LLM) التي تُنتج تقارير ذكاء مبيعات دون أي تدخّل يدوي"
+      ]
+    },
+    {
+      "role": "متدرب في علم البيانات",
+      "company": "Programmers Force",
+      "location": "لاهور، البنجاب، باكستان",
+      "startDate": "يناير 2026",
+      "endDate": "يونيو 2026",
+      "bullets": [
+        "تنظيف البيانات والتحليل الاستكشافي للبيانات والتصوير المرئي باستخدام Python وPandas وNumPy وMatplotlib وSeaborn",
+        "بناء وتقييم نماذج تعلّم آلي باستخدام Scikit-learn لتقديم حلول قائمة على البيانات",
+        "التعاون مع كبار علماء البيانات لتصميم وتسليم مسارات تعلّم آلي متكاملة من البداية إلى النهاية"
+      ]
+    },
+    {
+      "role": "مطور ويب",
+      "company": "Sky Engineering Cotex (Pvt.) Ltd.",
+      "location": "غوجرات، باكستان",
+      "startDate": "يوليو 2023",
+      "endDate": "أكتوبر 2023",
+      "bullets": [
+        "تطوير وصيانة الموقع الإلكتروني الرسمي للشركة مع ضمان أداء كامل وتجربة مستخدم مثالية",
+        "تحسين أنظمة التوثيق بما يعزّز الدقة وسهولة الوصول لأصحاب المصلحة",
+        "تبسيط تنظيم السجلات المالية مما قلّل من وقت معالجة التدقيق",
+        "تعزيز الحضور الرقمي للشركة من خلال جهود تطوير مخصّصة"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "بكالوريوس هندسة البرمجيات",
+      "institution": "University of Central Punjab",
+      "startDate": "مارس 2021",
+      "endDate": "يوليو 2025",
+      "detail": "المعدل التراكمي: 3.51/4.0"
+    },
+    {
+      "degree": "الشهادة الثانوية (FSc)",
+      "institution": "Punjab College, Gujrat",
+      "startDate": "أغسطس 2018",
+      "endDate": "أكتوبر 2020",
+      "detail": "التقدير: A"
+    }
+  ],
+  "skills": [
+    {
+      "category": "الذكاء الاصطناعي والأتمتة",
+      "items": "Claude API, Model Context Protocol (MCP), Multi-Agent Systems, Agentic Pipelines, LLM Integration, OpenAI API, Web Scraping & Automation"
+    },
+    {
+      "category": "الحوسبة السحابية والبنية التحتية",
+      "items": "AWS Solutions Architect Professional, Microservices Architecture, Docker, Event-Driven Systems"
+    },
+    {
+      "category": "تطوير الويب المتكامل (Full-Stack)",
+      "items": "MERN Stack (MongoDB, Express.js, React, Node.js), Next.js, TypeScript"
+    },
+    {
+      "category": "تقنيات الواجهة الأمامية",
+      "items": "React (Advanced), Redux Toolkit, Context API, React Query, Tailwind CSS"
+    },
+    {
+      "category": "الخلفية وواجهات البرمجة (APIs)",
+      "items": "RESTful APIs, GraphQL, JWT Authentication, HubSpot API, Slack API, Python (FastAPI), Go (Gin)"
+    },
+    {
+      "category": "قواعد البيانات والتخزين",
+      "items": "MongoDB, PostgreSQL, Redis, AWS S3, Database Design & Optimization"
+    },
+    {
+      "category": "DevOps والأدوات",
+      "items": "Azure DevOps, JIRA, Git, CI/CD Pipelines, Kafka/Redpanda"
+    },
+    {
+      "category": "علم البيانات والتعلّم الآلي",
+      "items": "Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn, Jupyter"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI Discovery Call Agent",
+      "tagline": "وكيل مستقل لاستخبارات العملاء المحتملين وإحاطات المبيعات",
+      "url": null,
+      "bullets": [
+        "بناء وكيل ذكاء اصطناعي مستقل يقوم باستخراج وتحليل مواقع الشركات المحتملة لإنشاء ملخصات استخباراتية قبل المكالمة لفرق المبيعات",
+        "إلغاء البحث اليدوي عن العملاء المحتملين من خلال إنتاج نقاط اكتشاف منظّمة ورؤى عن الشركة وأسئلة متابعة مخصّصة لكل عميل محتمل دون أي تدخّل بشري",
+        "تنفيذ مسار استخراج بيانات ويب متعدد المراحل مع تلخيص قائم على نماذج اللغة الكبيرة لتقديم استخبارات مبيعات قابلة للتنفيذ وجاهزة للاجتماعات عند الطلب"
+      ]
+    },
+    {
+      "name": "Priority Engine",
+      "tagline": "من HubSpot CRM إلى تحديد أولويات المهام بالذكاء الاصطناعي ثم أتمتة Slack",
+      "url": "https://github.com/awaisverse/priortizeAI1",
+      "bullets": [
+        "هندسة نظام أتمتة يُفعَّل عند بدء المناوبة يستخرج بيانات HubSpot CRM ويقيّم مدى إلحاح المهام لإنشاء قوائم أولويات يومية مرتّبة بالذكاء الاصطناعي",
+        "دمج واجهة HubSpot API وSlack لتسليم ملخصات مهام مخصّصة ومرتّبة حسب الأولوية للموظفين تلقائيًا عند بداية كل مناوبة",
+        "تطبيق تحليل قائم على معالجة اللغة الطبيعية (NLP) على البيانات الوصفية للمهام لإبراز العناصر عالية التأثير والحسّاسة زمنيًا وتوجيه الإجراءات الحرجة إلى الأشخاص المناسبين"
+      ]
+    },
+    {
+      "name": "SportswearXpress",
+      "tagline": "منصة ملابس رياضية مخصّصة مدعومة بالذكاء الاصطناعي",
+      "url": null,
+      "bullets": [
+        "تطوير منصة شاملة مع إرشادات تصميم بالذكاء الاصطناعي في الوقت الفعلي وخوارزميات تسعير ديناميكية",
+        "دمج خاصية الدردشة المباشرة التي تربط المستخدمين بالموردين لتواصل سلس",
+        "قيادة تطوير الفريق وتقديم عرض ختامي ناجح"
+      ]
+    },
+    {
+      "name": "InDriveClone",
+      "tagline": "تطبيق لطلب سيارات الأجرة",
+      "url": "https://github.com/awaisverse/InDriveClone",
+      "bullets": [
+        "تطوير تطبيق جوّال متكامل لطلب سيارات الأجرة باستخدام React Native وإطار عمل Expo",
+        "دمج Supabase لخدمات الخلفية والمصادقة وعمليات قاعدة البيانات في الوقت الفعلي",
+        "تنفيذ Redis للتخزين المؤقت وإدارة الجلسات؛ وبناء ميزات تتبّع الموقع في الوقت الفعلي ومطابقة الرحلات"
+      ]
+    },
+    {
+      "name": "TraceMate",
+      "tagline": "منصة للإبلاغ عن الأشخاص المفقودين",
+      "url": null,
+      "bullets": [
+        "بناء نظام للتعرّف على الوجه مدعوم بالذكاء الاصطناعي مع إمكانات بحث قائمة على الموقع",
+        "تنفيذ تنبيهات مجتمعية في الوقت الفعلي وأدوات لتنسيق المتطوعين",
+        "إنشاء وحدات شاملة لإدارة البلاغات وإشعارات الطوارئ"
+      ]
+    },
+    {
+      "name": "MNIST CNN Model Training",
+      "tagline": "مشروع تعلّم عميق",
+      "url": "https://github.com/awaisverse/mnist-cnn",
+      "bullets": [
+        "تنفيذ شبكة عصبية التفافية (CNN) للتعرّف على الأرقام المكتوبة بخط اليد باستخدام مجموعة بيانات MNIST",
+        "تحقيق دقة عالية في تصنيف الأرقام من خلال معمارية CNN محسّنة وضبط المعاملات الفائقة"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Claude Code 101",
+      "issuer": "Anthropic",
+      "startDate": null,
+      "endDate": "يونيو 2026",
+      "url": null
+    },
+    {
+      "name": "Introduction to Model Context Protocol (MCP)",
+      "issuer": "Anthropic",
+      "startDate": null,
+      "endDate": "يونيو 2026",
+      "url": null
+    },
+    {
+      "name": "Advanced Model Context Protocol (MCP)",
+      "issuer": "Anthropic",
+      "startDate": null,
+      "endDate": "يونيو 2026",
+      "url": null
+    },
+    {
+      "name": "What are Agents, Subagents and Skills in Claude?",
+      "issuer": "Anthropic",
+      "startDate": null,
+      "endDate": "يونيو 2026",
+      "url": null
+    },
+    {
+      "name": "Python for Data Science, AI & Development",
+      "issuer": "Coursera – IBM",
+      "startDate": null,
+      "endDate": "أبريل 2026",
+      "url": "https://www.coursera.org/account/accomplishments/certificate/SXPED89G6RA1"
+    },
+    {
+      "name": "Master Modern React: Next.js, Context API, React Query, Redux, Tailwind",
+      "issuer": "Udemy",
+      "startDate": null,
+      "endDate": "22 فبراير 2026",
+      "url": "https://www.udemy.com/certificate/UC-f737bf4e-3f0a-40f8-9774-9b8b5dc7f4c8/"
+    },
+    {
+      "name": "AWS Certified Solutions Architect Professional",
+      "issuer": "Udemy – [2025] Video Course with Practice Test",
+      "startDate": null,
+      "endDate": null,
+      "url": null
+    },
+    {
+      "name": "Foundation of Cybersecurity",
+      "issuer": "Coursera – Google",
+      "startDate": "أبريل 2025",
+      "endDate": "مايو 2025",
+      "url": null
+    }
+  ]
+}

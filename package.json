@@ -1,0 +1,20 @@
+{
+  "name": "resume-generator",
+  "version": "1.0.0",
+  "description": "Resume pipeline: JSON → HTML → PDF with Claude AI tailoring",
+  "scripts": {
+    "generate": "node src/generate.js",
+    "generate:all": "node src/build-all.js",
+    "translate": "node src/translate.js",
+    "enhance": "node src/ai-enhance.js",
+    "ats": "node src/ai-enhance.js --ats",
+    "preview": "node src/generate.js && start output/resume.html",
+    "preview:all": "node src/build-all.js && start output/resume-multilang.html"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "dotenv": "^16.4.5",
+    "handlebars": "^4.7.8",
+    "puppeteer": "^22.0.0"
+  }
+}
