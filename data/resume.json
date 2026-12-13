@@ -23,8 +23,8 @@
       "url": "https://linkedin.com/in/awaisakram7869"
     },
     "github": {
-      "label": "github.com/awaisverse",
-      "url": "https://github.com/awaisverse"
+      "label": "github.com/Awaisverse",
+      "url": "https://github.com/Awaisverse"
     }
   },
   "summary": "AI Automation Engineer with a Bachelor of Software Engineering, building systems that keep information accurate and work moving. Currently builds n8n workflow automations and tunes RAG chatbots for business clients. Designs multi-agent automations on the Claude API and Model Context Protocol (MCP), including HubSpot CRM and Slack integrations that prioritise tasks and deliver shift briefings, and web-scraping agents that produce sales intelligence reports. Earlier work rebuilding internal documentation and reorganising financial records, which reduced audit processing time, shows the same focus on clear, accurate, repeatable process. Experienced in async, remote-first delivery across time zones.",
@@ -118,7 +118,7 @@
     {
       "name": "Priority Engine",
       "tagline": "HubSpot CRM → AI Task Prioritization → Slack Automation",
-      "url": "https://github.com/awaisverse/priortizeAI1",
+      "url": "https://github.com/Awaisverse/priortizeAI1",
       "bullets": [
         "Scrapes HubSpot CRM and ranks task urgency into AI-sorted daily priority lists",
         "Delivers priority-sorted task briefs to employees via Slack at each shift start",
@@ -138,7 +138,7 @@
     {
       "name": "InDriveClone",
       "tagline": "Ride-Hailing Application",
-      "url": "https://github.com/awaisverse/InDriveClone",
+      "url": "https://github.com/Awaisverse/InDriveClone",
       "bullets": [
         "Full-stack ride-hailing app built in React Native with Expo",
         "Supabase for auth, backend services, and real-time database",
@@ -147,6 +147,13 @@
     }
   ],
   "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect – Professional (SAP-C02): Exam Preparation Course",
+      "issuer": "Udemy — Neal Davis, Digital Cloud Training · 22.5 hours",
+      "startDate": null,
+      "endDate": "Nov 2026",
+      "url": "https://ude.my/UC-b57e17f7-a248-4be7-9e3f-871887b2ae5e"
+    },
     {
       "name": "Claude Code, MCP & Agentic AI Systems",
       "issuer": "Anthropic — Claude Code 101 · Introduction to MCP · Advanced MCP · Agents, Subagents & Skills",

@@ -24,7 +24,7 @@
     },
     "github": {
       "label": "GitHub",
-      "url": "https://github.com/awaisverse"
+      "url": "https://github.com/Awaisverse"
     }
   },
   "summary": "Ingénieur logiciel titulaire d'une moyenne de 3,51/4 et doté d'une expérience professionnelle active couvrant l'automatisation par IA, le développement full-stack et la science des données. Je conçois actuellement des systèmes d'automatisation pilotés par l'IA qui optimisent les processus commerciaux, intègrent des chatbots intelligents et rationalisent les opérations métier grâce à des architectures multi-agents reposant sur l'API Claude et le MCP. J'ai auparavant développé des pipelines de machine learning en tant que stagiaire en science des données chez Programmers Force. Certifié en Claude Code, Model Context Protocol et systèmes d'IA agentiques. Expérimenté dans les flux de travail asynchrones, à distance avant tout, et la collaboration entre fuseaux horaires. À la recherche d'opportunités en télétravail en Europe ou à l'international pour créer des produits évolutifs basés sur l'IA au sein d'équipes d'ingénierie performantes.",
@@ -125,7 +125,7 @@
     {
       "name": "Priority Engine",
       "tagline": "CRM HubSpot → Priorisation des tâches par IA → Automatisation Slack",
-      "url": "https://github.com/awaisverse/priortizeAI1",
+      "url": "https://github.com/Awaisverse/priortizeAI1",
       "bullets": [
         "Conception d'un système d'automatisation déclenché au début du service qui extrait les données du CRM HubSpot et évalue l'urgence des tâches pour générer des listes de priorités quotidiennes classées par IA",
         "Intégration de l'API HubSpot et de Slack pour transmettre automatiquement aux employés des briefings de tâches personnalisés et triés par priorité au début de chaque service",
@@ -145,7 +145,7 @@
     {
       "name": "InDriveClone",
       "tagline": "Application de VTC",
-      "url": "https://github.com/awaisverse/InDriveClone",
+      "url": "https://github.com/Awaisverse/InDriveClone",
       "bullets": [
         "Développement d'une application mobile de VTC full-stack avec React Native et le framework Expo",
         "Intégration de Supabase pour les services back-end, l'authentification et les opérations de base de données en temps réel",
@@ -165,7 +165,7 @@
     {
       "name": "MNIST CNN Model Training",
       "tagline": "Projet d'apprentissage profond",
-      "url": "https://github.com/awaisverse/mnist-cnn",
+      "url": "https://github.com/Awaisverse/mnist-cnn",
       "bullets": [
         "Implémentation d'un réseau de neurones convolutifs (CNN) pour la reconnaissance de chiffres manuscrits à partir du jeu de données MNIST",
         "Obtention d'une grande précision de classification des chiffres grâce à une architecture CNN optimisée et au réglage des hyperparamètres"
@@ -173,6 +173,13 @@
     }
   ],
   "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect – Professional (SAP-C02): Exam Preparation Course",
+      "issuer": "Udemy — Neal Davis, Digital Cloud Training · 22.5 hours",
+      "startDate": null,
+      "endDate": "nov. 2026",
+      "url": "https://ude.my/UC-b57e17f7-a248-4be7-9e3f-871887b2ae5e"
+    },
     {
       "name": "Claude Code 101",
       "issuer": "Anthropic",
