@@ -27,22 +27,26 @@ async function launchBrowser() {
   const launchOpts = {
     headless: 'new',
     args: ['--no-sandbox', '--disable-setuid-sandbox'],
+    // Puppeteer's 180s default makes a stalled CDP call burn 3 minutes before the
+    // retry above gets a turn. A resume render is a few seconds, so fail fast.
+    protocolTimeout: 60000,
   };
   if (fs.existsSync(SYSTEM_CHROME)) launchOpts.executablePath = SYSTEM_CHROME;
   return puppeteer.launch(launchOpts);
 }
 
-/** Render one data file to a single-continuous-page PDF using an open browser. */
-async function renderToPdf(browser, dataFile, pdfOut) {
-  if (!fs.existsSync(dataFile)) throw new Error(`Data file not found: ${dataFile}`);
-
-  const data = JSON.parse(fs.readFileSync(dataFile, 'utf8'));
-  const html = renderHtml(data);
-
+/**
+ * Render an HTML string to a single-continuous-page PDF using an open browser.
+ * Shared by the resume pipeline (renderToPdf) and the cover-letter bot, so both
+ * get the identical print settings, font-loading wait, and Windows retry logic.
+ */
+async function htmlToPdf(browser, html, pdfOut, { writeHtml = true } = {}) {
   // Write HTML preview alongside the PDF
-  const htmlOut = pdfOut.replace(/\.pdf$/i, '.html');
-  fs.writeFileSync(htmlOut, html, 'utf8');
-  console.log(`HTML preview → ${htmlOut}`);
+  if (writeHtml) {
+    const htmlOut = pdfOut.replace(/\.pdf$/i, '.html');
+    fs.writeFileSync(htmlOut, html, 'utf8');
+    console.log(`HTML preview → ${htmlOut}`);
+  }
 
   // printToPDF intermittently throws "Printing failed" on Windows, especially
   // for tall single pages rendered back-to-back. Retrying on the SAME page
@@ -50,8 +54,12 @@ async function renderToPdf(browser, dataFile, pdfOut) {
   const MAX_ATTEMPTS = 3;
   let lastErr;
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
-    const page = await browser.newPage();
+    // newPage() issues Network.enable over CDP and can hang on its own. It belongs
+    // INSIDE the try: outside it, that hiccup escapes the retry loop entirely and
+    // kills the whole run with a raw protocol-timeout instead of being retried.
+    let page;
     try {
+      page = await browser.newPage();
       // 2× device scale → crisper edges (text/SVG stay vector either way)
       await page.setViewport({ width: PAGE_WIDTH, height: 1123, deviceScaleFactor: 2 });
       await page.emulateMediaType('print');
@@ -88,14 +96,22 @@ async function renderToPdf(browser, dataFile, pdfOut) {
       return;
     } catch (err) {
       lastErr = err;
-      try { await page.close(); } catch (_) { /* ignore */ }
+      if (page) { try { await page.close(); } catch (_) { /* ignore */ } }
       if (attempt < MAX_ATTEMPTS) await new Promise((r) => setTimeout(r, 400 * attempt));
     }
   }
   throw new Error(
-    `PDF render failed for ${path.basename(dataFile)} after ${MAX_ATTEMPTS} attempts: ` +
+    `PDF render failed for ${path.basename(pdfOut)} after ${MAX_ATTEMPTS} attempts: ` +
       (lastErr && lastErr.message)
   );
+}
+
+/** Render one resume data file to a single-continuous-page PDF using an open browser. */
+async function renderToPdf(browser, dataFile, pdfOut) {
+  if (!fs.existsSync(dataFile)) throw new Error(`Data file not found: ${dataFile}`);
+  const data = JSON.parse(fs.readFileSync(dataFile, 'utf8'));
+  const html = renderHtml(data);
+  await htmlToPdf(browser, html, pdfOut);
 }
 
 /** Convenience wrapper: launch a browser, render one file, close. */
@@ -112,7 +128,7 @@ async function generate(dataFile, pdfOut) {
   }
 }
 
-module.exports = { generate, renderToPdf, launchBrowser };
+module.exports = { generate, renderToPdf, htmlToPdf, launchBrowser };
 
 // ── CLI entry point (only when run directly, not when required) ──
 if (require.main === module) {

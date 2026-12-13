@@ -1,0 +1,2027 @@
+{
+  "_about": "Editable rule base for src/hiring-intel.js. Everything the engine 'knows' about the hiring world lives here as data — add a skill alias, a role family or a rule and every future run uses it. Lexicon keys: c=canonical name, a=surface forms a posting may use for it, r=résumé terms that are RELATED but do not justify claiming it, p=true when a résumé hit is only partial evidence (a service of a platform, not the platform), s=résumé phrases to ignore when matching (e.g. 'Azure DevOps' is not Azure).",
+  "lexicon": [
+    {
+      "c": "LLMs / Generative AI",
+      "a": [
+        "llm",
+        "llms",
+        "llm api",
+        "llm apis",
+        "large language model",
+        "large language models",
+        "generative ai",
+        "genai",
+        "gen ai",
+        "llm integration",
+        "llm-powered",
+        "llm powered",
+        "foundation model",
+        "foundation models"
+      ]
+    },
+    {
+      "c": "Claude / Anthropic",
+      "a": [
+        "claude",
+        "claude api",
+        "anthropic",
+        "anthropic api"
+      ]
+    },
+    {
+      "c": "OpenAI API",
+      "a": [
+        "openai",
+        "openai api"
+      ]
+    },
+    {
+      "c": "Gemini / Vertex AI",
+      "a": [
+        "gemini",
+        "vertex ai",
+        "google ai"
+      ]
+    },
+    {
+      "c": "AI agents",
+      "a": [
+        "ai agent",
+        "ai agents",
+        "agentic",
+        "agentic ai",
+        "agentic systems",
+        "agentic pipelines",
+        "agentic workflows",
+        "multi-agent",
+        "multi agent",
+        "multi-agent systems",
+        "autonomous agents",
+        "llm agents"
+      ]
+    },
+    {
+      "c": "Agent frameworks",
+      "a": [
+        "agent frameworks",
+        "agent framework",
+        "langgraph",
+        "crewai",
+        "autogen"
+      ],
+      "r": [
+        "multi-agent systems",
+        "agentic pipelines"
+      ]
+    },
+    {
+      "c": "MCP",
+      "a": [
+        "mcp",
+        "model context protocol"
+      ]
+    },
+    {
+      "c": "Prompt engineering",
+      "a": [
+        "prompt engineering",
+        "prompt design",
+        "prompting",
+        "prompt engineer"
+      ],
+      "r": [
+        "llm integration",
+        "agentic pipelines",
+        "multi-agent systems"
+      ]
+    },
+    {
+      "c": "RAG",
+      "a": [
+        "rag",
+        "retrieval augmented generation",
+        "retrieval-augmented generation",
+        "retrieval augmented"
+      ],
+      "r": [
+        "llm integration"
+      ]
+    },
+    {
+      "c": "Vector databases",
+      "a": [
+        "vector database",
+        "vector databases",
+        "vector db",
+        "vector dbs",
+        "pinecone",
+        "weaviate",
+        "pgvector",
+        "faiss",
+        "chroma",
+        "qdrant",
+        "milvus"
+      ]
+    },
+    {
+      "c": "Embeddings",
+      "a": [
+        "embedding",
+        "embeddings",
+        "semantic search"
+      ]
+    },
+    {
+      "c": "LangChain",
+      "a": [
+        "langchain",
+        "llamaindex",
+        "llama index"
+      ],
+      "r": [
+        "llm integration"
+      ]
+    },
+    {
+      "c": "Fine-tuning",
+      "a": [
+        "fine-tuning",
+        "fine tuning",
+        "finetuning",
+        "lora",
+        "rlhf"
+      ]
+    },
+    {
+      "c": "MLOps",
+      "a": [
+        "mlops",
+        "model deployment",
+        "model serving",
+        "ml pipelines in production"
+      ],
+      "r": [
+        "end-to-end ml pipelines",
+        "scikit-learn"
+      ]
+    },
+    {
+      "c": "LLM evaluation",
+      "a": [
+        "llm evaluation",
+        "evals",
+        "model evaluation",
+        "evaluation framework",
+        "agent evaluation",
+        "measuring quality"
+      ],
+      "r": [
+        "model evaluation"
+      ]
+    },
+    {
+      "c": "Chatbots / conversational AI",
+      "a": [
+        "chatbot",
+        "chatbots",
+        "conversational ai",
+        "conversational agents",
+        "virtual assistant",
+        "virtual assistants",
+        "dialogue systems"
+      ]
+    },
+    {
+      "c": "Workflow automation",
+      "a": [
+        "workflow automation",
+        "process automation",
+        "business process automation",
+        "automation workflows",
+        "ai automation",
+        "intelligent automation",
+        "automation"
+      ]
+    },
+    {
+      "c": "n8n / Zapier / Make",
+      "a": [
+        "n8n",
+        "zapier",
+        "make.com",
+        "integromat",
+        "low-code",
+        "no-code",
+        "low code",
+        "no code"
+      ]
+    },
+    {
+      "c": "Web scraping",
+      "a": [
+        "web scraping",
+        "scraping",
+        "web crawler",
+        "web crawling",
+        "crawler",
+        "crawlers",
+        "data extraction"
+      ]
+    },
+    {
+      "c": "NLP",
+      "a": [
+        "nlp",
+        "natural language processing",
+        "text analysis",
+        "text mining"
+      ]
+    },
+    {
+      "c": "JavaScript",
+      "a": [
+        "javascript",
+        "js",
+        "ecmascript",
+        "es6",
+        "vanilla js"
+      ]
+    },
+    {
+      "c": "TypeScript",
+      "a": [
+        "typescript",
+        "ts"
+      ]
+    },
+    {
+      "c": "Python",
+      "a": [
+        "python",
+        "python3"
+      ]
+    },
+    {
+      "c": "Go",
+      "a": [
+        "golang"
+      ]
+    },
+    {
+      "c": "Java",
+      "a": [
+        "java",
+        "jvm"
+      ]
+    },
+    {
+      "c": "C# / .NET",
+      "a": [
+        "c#",
+        "csharp",
+        ".net",
+        "dotnet",
+        "asp.net"
+      ]
+    },
+    {
+      "c": "C / C++",
+      "a": [
+        "c++",
+        "cpp"
+      ]
+    },
+    {
+      "c": "PHP",
+      "a": [
+        "php"
+      ]
+    },
+    {
+      "c": "Ruby",
+      "a": [
+        "ruby",
+        "ruby on rails",
+        "rails"
+      ]
+    },
+    {
+      "c": "Rust",
+      "a": [
+        "rust"
+      ]
+    },
+    {
+      "c": "Kotlin / Swift",
+      "a": [
+        "kotlin",
+        "swift",
+        "swiftui"
+      ]
+    },
+    {
+      "c": "React",
+      "a": [
+        "react",
+        "reactjs",
+        "react.js"
+      ]
+    },
+    {
+      "c": "React Native",
+      "a": [
+        "react native",
+        "expo"
+      ]
+    },
+    {
+      "c": "Next.js",
+      "a": [
+        "next.js",
+        "nextjs"
+      ]
+    },
+    {
+      "c": "Node.js",
+      "a": [
+        "node.js",
+        "nodejs",
+        "node js",
+        "node"
+      ]
+    },
+    {
+      "c": "Express.js",
+      "a": [
+        "express",
+        "express.js",
+        "expressjs"
+      ]
+    },
+    {
+      "c": "Vue.js",
+      "a": [
+        "vue",
+        "vue.js",
+        "vuejs",
+        "nuxt",
+        "nuxt.js"
+      ]
+    },
+    {
+      "c": "Angular",
+      "a": [
+        "angular",
+        "angularjs"
+      ]
+    },
+    {
+      "c": "Django / Flask",
+      "a": [
+        "django",
+        "flask"
+      ]
+    },
+    {
+      "c": "FastAPI",
+      "a": [
+        "fastapi",
+        "fast api"
+      ]
+    },
+    {
+      "c": "Laravel",
+      "a": [
+        "laravel"
+      ]
+    },
+    {
+      "c": "Spring Boot",
+      "a": [
+        "spring",
+        "spring boot"
+      ]
+    },
+    {
+      "c": "Redux",
+      "a": [
+        "redux",
+        "redux toolkit",
+        "rtk"
+      ]
+    },
+    {
+      "c": "Tailwind CSS",
+      "a": [
+        "tailwind",
+        "tailwindcss",
+        "tailwind css"
+      ]
+    },
+    {
+      "c": "HTML / CSS",
+      "a": [
+        "html",
+        "html5",
+        "css",
+        "css3",
+        "sass",
+        "scss"
+      ]
+    },
+    {
+      "c": "React Query",
+      "a": [
+        "react query",
+        "tanstack query",
+        "tanstack"
+      ]
+    },
+    {
+      "c": "GraphQL",
+      "a": [
+        "graphql",
+        "apollo"
+      ]
+    },
+    {
+      "c": "REST APIs",
+      "a": [
+        "rest",
+        "restful",
+        "rest api",
+        "rest apis",
+        "restful api",
+        "restful apis",
+        "api design",
+        "rest api design",
+        "api development",
+        "api integration",
+        "api integrations",
+        "third-party integrations",
+        "integrations"
+      ]
+    },
+    {
+      "c": "Microservices",
+      "a": [
+        "microservice",
+        "microservices",
+        "service-oriented",
+        "distributed systems"
+      ]
+    },
+    {
+      "c": "Event-driven systems",
+      "a": [
+        "event-driven",
+        "event driven",
+        "message queue",
+        "message queues",
+        "pub/sub",
+        "pubsub",
+        "streaming"
+      ],
+      "r": [
+        "kafka/redpanda"
+      ]
+    },
+    {
+      "c": "Kafka",
+      "a": [
+        "kafka",
+        "redpanda",
+        "rabbitmq"
+      ]
+    },
+    {
+      "c": "WebSockets / real-time",
+      "a": [
+        "websocket",
+        "websockets",
+        "real-time",
+        "realtime",
+        "socket.io"
+      ],
+      "r": [
+        "live location tracking",
+        "live chat"
+      ]
+    },
+    {
+      "c": "Authentication",
+      "a": [
+        "jwt",
+        "oauth",
+        "oauth2",
+        "authentication",
+        "sso",
+        "authorization"
+      ]
+    },
+    {
+      "c": "PostgreSQL",
+      "a": [
+        "postgres",
+        "postgresql",
+        "psql"
+      ]
+    },
+    {
+      "c": "MongoDB",
+      "a": [
+        "mongodb",
+        "mongo",
+        "mern"
+      ]
+    },
+    {
+      "c": "SQL",
+      "a": [
+        "sql",
+        "mysql",
+        "relational database",
+        "relational databases",
+        "rdbms"
+      ],
+      "r": [
+        "postgresql",
+        "database design"
+      ]
+    },
+    {
+      "c": "NoSQL",
+      "a": [
+        "nosql",
+        "dynamodb",
+        "cassandra",
+        "firestore"
+      ],
+      "r": [
+        "mongodb",
+        "redis"
+      ]
+    },
+    {
+      "c": "Redis",
+      "a": [
+        "redis",
+        "caching",
+        "cache"
+      ]
+    },
+    {
+      "c": "Supabase / Firebase",
+      "a": [
+        "supabase",
+        "firebase"
+      ]
+    },
+    {
+      "c": "AWS",
+      "a": [
+        "aws",
+        "amazon web services",
+        "ec2",
+        "lambda",
+        "s3"
+      ],
+      "p": true
+    },
+    {
+      "c": "GCP",
+      "a": [
+        "gcp",
+        "google cloud",
+        "google cloud platform"
+      ]
+    },
+    {
+      "c": "Azure",
+      "a": [
+        "azure",
+        "microsoft azure"
+      ],
+      "s": [
+        "azure devops"
+      ]
+    },
+    {
+      "c": "Cloud deployment",
+      "a": [
+        "cloud deployment",
+        "cloud infrastructure",
+        "cloud platforms",
+        "cloud services",
+        "cloud-native",
+        "cloud native",
+        "cloud"
+      ],
+      "r": [
+        "aws s3",
+        "docker",
+        "ci/cd pipelines"
+      ]
+    },
+    {
+      "c": "Docker",
+      "a": [
+        "docker",
+        "containers",
+        "containerization",
+        "containerisation"
+      ]
+    },
+    {
+      "c": "Kubernetes",
+      "a": [
+        "kubernetes",
+        "k8s",
+        "helm"
+      ]
+    },
+    {
+      "c": "CI/CD",
+      "a": [
+        "ci/cd",
+        "cicd",
+        "ci cd",
+        "continuous integration",
+        "continuous delivery",
+        "continuous deployment",
+        "github actions",
+        "jenkins",
+        "gitlab ci"
+      ]
+    },
+    {
+      "c": "Git",
+      "a": [
+        "git",
+        "github",
+        "gitlab",
+        "version control"
+      ]
+    },
+    {
+      "c": "Terraform / IaC",
+      "a": [
+        "terraform",
+        "infrastructure as code",
+        "iac",
+        "ansible",
+        "pulumi"
+      ]
+    },
+    {
+      "c": "Linux",
+      "a": [
+        "linux",
+        "ubuntu",
+        "bash",
+        "shell scripting",
+        "unix"
+      ]
+    },
+    {
+      "c": "Jira / Azure DevOps",
+      "a": [
+        "jira",
+        "azure devops",
+        "confluence"
+      ]
+    },
+    {
+      "c": "Observability",
+      "a": [
+        "observability",
+        "monitoring",
+        "logging",
+        "prometheus",
+        "grafana",
+        "datadog",
+        "opentelemetry"
+      ]
+    },
+    {
+      "c": "Machine learning",
+      "a": [
+        "machine learning",
+        "ml",
+        "ml models",
+        "predictive modeling",
+        "predictive modelling"
+      ]
+    },
+    {
+      "c": "Deep learning",
+      "a": [
+        "deep learning",
+        "neural network",
+        "neural networks",
+        "cnn",
+        "computer vision"
+      ],
+      "r": [
+        "tensorflow/keras"
+      ]
+    },
+    {
+      "c": "TensorFlow / Keras",
+      "a": [
+        "tensorflow",
+        "keras"
+      ]
+    },
+    {
+      "c": "PyTorch",
+      "a": [
+        "pytorch",
+        "torch"
+      ]
+    },
+    {
+      "c": "Scikit-learn",
+      "a": [
+        "scikit-learn",
+        "sklearn",
+        "scikit learn"
+      ]
+    },
+    {
+      "c": "Pandas / NumPy",
+      "a": [
+        "pandas",
+        "numpy"
+      ]
+    },
+    {
+      "c": "Data analysis",
+      "a": [
+        "data analysis",
+        "data analytics",
+        "eda",
+        "exploratory data analysis",
+        "data cleaning",
+        "data wrangling",
+        "data visualization",
+        "data visualisation"
+      ]
+    },
+    {
+      "c": "ETL / data pipelines",
+      "a": [
+        "etl",
+        "elt",
+        "data pipeline",
+        "data pipelines",
+        "data engineering",
+        "airflow",
+        "spark",
+        "dbt",
+        "snowflake",
+        "bigquery"
+      ],
+      "r": [
+        "end-to-end ml pipelines",
+        "agentic pipelines"
+      ]
+    },
+    {
+      "c": "CRM integrations",
+      "a": [
+        "crm",
+        "hubspot",
+        "salesforce",
+        "crm integrations",
+        "sales automation",
+        "sales workflows",
+        "go-to-market",
+        "gtm"
+      ]
+    },
+    {
+      "c": "Slack / chat integrations",
+      "a": [
+        "slack",
+        "slack api",
+        "teams integration",
+        "slack bots"
+      ]
+    },
+    {
+      "c": "SAP",
+      "a": [
+        "sap",
+        "abap",
+        "s/4hana",
+        "sap integration"
+      ]
+    },
+    {
+      "c": "Agile / Scrum",
+      "a": [
+        "agile",
+        "scrum",
+        "kanban",
+        "sprint",
+        "sprints",
+        "sprint planning"
+      ]
+    },
+    {
+      "c": "Testing",
+      "a": [
+        "unit testing",
+        "integration testing",
+        "jest",
+        "pytest",
+        "tdd",
+        "test-driven",
+        "qa",
+        "end-to-end testing",
+        "cypress",
+        "playwright",
+        "testing"
+      ]
+    },
+    {
+      "c": "System design",
+      "a": [
+        "system design",
+        "architecture",
+        "software architecture",
+        "scalable systems",
+        "scalability",
+        "scalable"
+      ],
+      "r": [
+        "microservices",
+        "event-driven systems"
+      ]
+    },
+    {
+      "c": "Security",
+      "a": [
+        "cybersecurity",
+        "security",
+        "owasp",
+        "penetration testing",
+        "soc",
+        "siem"
+      ]
+    },
+    {
+      "c": "Remote / async work",
+      "a": [
+        "remote",
+        "async",
+        "asynchronous",
+        "distributed team",
+        "distributed teams",
+        "timezone",
+        "time zones",
+        "cross-timezone"
+      ]
+    },
+    {
+      "c": "Technical support",
+      "a": [
+        "technical support",
+        "customer support",
+        "troubleshooting",
+        "support tickets",
+        "incident response",
+        "helpdesk",
+        "help desk"
+      ]
+    },
+    {
+      "c": "Written communication",
+      "a": [
+        "written communication",
+        "communication skills",
+        "excellent communication",
+        "strong communication",
+        "writing skills",
+        "copywriting",
+        "content creation",
+        "content writing",
+        "editing",
+        "proofreading",
+        "storytelling"
+      ],
+      "r": [
+        "documentation systems",
+        "structured communications",
+        "sales intelligence reports",
+        "intelligence briefs",
+        "briefings"
+      ]
+    },
+    {
+      "c": "Stakeholder engagement",
+      "a": [
+        "stakeholder engagement",
+        "stakeholder management",
+        "stakeholders",
+        "relationship management",
+        "partner engagement",
+        "liaison"
+      ],
+      "r": [
+        "hubspot",
+        "slack",
+        "cross-timezone"
+      ]
+    },
+    {
+      "c": "Reporting / documentation",
+      "a": [
+        "report writing",
+        "reporting",
+        "documentation",
+        "record keeping",
+        "record-keeping",
+        "minutes"
+      ],
+      "r": [
+        "intelligence reports",
+        "documentation systems",
+        "record-keeping"
+      ]
+    },
+    {
+      "c": "Presentation / training delivery",
+      "a": [
+        "presentation",
+        "presentations",
+        "public speaking",
+        "facilitation",
+        "workshops",
+        "training delivery",
+        "delivering training"
+      ],
+      "r": [
+        "final delivery"
+      ]
+    },
+    {
+      "c": "Teaching / English language",
+      "a": [
+        "english language",
+        "teaching english",
+        "teaching",
+        "lesson planning",
+        "curriculum",
+        "ielts",
+        "tefl",
+        "celta",
+        "tesol",
+        "language assessment"
+      ]
+    },
+    {
+      "c": "Social media",
+      "a": [
+        "social media",
+        "community management",
+        "linkedin content",
+        "instagram",
+        "facebook",
+        "twitter"
+      ]
+    },
+    {
+      "c": "Marketing",
+      "a": [
+        "marketing",
+        "digital marketing",
+        "campaigns",
+        "campaign management",
+        "email marketing",
+        "seo",
+        "brand"
+      ]
+    },
+    {
+      "c": "Programme / project coordination",
+      "a": [
+        "project coordination",
+        "programme coordination",
+        "program coordination",
+        "coordination",
+        "project management",
+        "programme management",
+        "planning and delivery",
+        "event management",
+        "events"
+      ],
+      "r": [
+        "led team development",
+        "final delivery"
+      ]
+    },
+    {
+      "c": "Office / admin tools",
+      "a": [
+        "microsoft office",
+        "ms office",
+        "excel",
+        "word",
+        "powerpoint",
+        "google workspace",
+        "g suite",
+        "sharepoint",
+        "office 365",
+        "microsoft 365"
+      ]
+    },
+    {
+      "c": "Partnerships / fundraising",
+      "a": [
+        "partnerships",
+        "partnership development",
+        "grants",
+        "grant writing",
+        "fundraising",
+        "donor",
+        "proposal writing",
+        "bids",
+        "tenders"
+      ]
+    },
+    {
+      "c": "Cross-cultural working",
+      "a": [
+        "cross-cultural",
+        "intercultural",
+        "multicultural",
+        "international teams",
+        "cultural relations",
+        "diverse teams"
+      ],
+      "r": [
+        "cross-timezone",
+        "remote-first"
+      ]
+    },
+    {
+      "c": "Customer service",
+      "a": [
+        "customer service",
+        "customer support",
+        "client service",
+        "client-facing",
+        "customer success"
+      ],
+      "r": [
+        "structured communications"
+      ]
+    }
+  ],
+  "roleFamilies": [
+    {
+      "id": "general-non-technical",
+      "label": "General non-technical role",
+      "curation": "curate",
+      "signals": {},
+      "transferable": [
+        "communication",
+        "documentation",
+        "stakeholder",
+        "report",
+        "team",
+        "led",
+        "customer",
+        "client",
+        "process",
+        "research",
+        "presentation"
+      ],
+      "recruiterScreens": [
+        "Clear communication and professionalism.",
+        "Reliability, ownership and learning speed.",
+        "Evidence that transferable skills show up in real results."
+      ],
+      "summaryFormula": "Open with who you really are — the title on your résumé, never one you have not held — then the strongest transferable evidence (ownership, communication, process improvement), in plain language with minimal technical vocabulary.",
+      "bulletEmphasis": "What you owned → what you did → who benefited. Plain language; no stack names.",
+      "proofToLead": [
+        "Most transferable result",
+        "Documentation / communication evidence",
+        "Remote and cross-time-zone working"
+      ],
+      "letterAngle": "One concrete result and why this organisation's purpose matters to you.",
+      "commonDealbreakers": [
+        "sector-specific experience",
+        "years of experience"
+      ]
+    },
+    {
+      "id": "marketing-sales",
+      "label": "Marketing / sales / business development",
+      "curation": "curate",
+      "signals": {
+        "marketing": 4,
+        "sales": 3,
+        "business development": 4,
+        "campaign": 2,
+        "campaigns": 2,
+        "seo": 3,
+        "brand": 2,
+        "account manager": 3,
+        "content marketing": 4,
+        "advertising": 3,
+        "email marketing": 3,
+        "lead generation": 3,
+        "growth": 1,
+        "outreach": 2
+      },
+      "transferable": [
+        "sales",
+        "crm",
+        "hubspot",
+        "lead",
+        "leads",
+        "customer",
+        "audience",
+        "campaign",
+        "content",
+        "analytics",
+        "pipeline",
+        "client",
+        "outreach",
+        "communication"
+      ],
+      "recruiterScreens": [
+        "Evidence of generating or qualifying demand, with the channel and the result.",
+        "CRM and pipeline fluency; comfort with numbers.",
+        "Clear writing and audience awareness."
+      ],
+      "summaryFormula": "Open with who you really are — the title on your résumé, never one you have not held — then the strongest example of qualifying leads or supporting sales (CRM-driven workflows, intelligence reports), then communication and ownership.",
+      "bulletEmphasis": "Funnel stage or audience → what you built or ran → effect on sales or the team using it. Keep tooling names that sales teams actually use (CRM, Slack); drop developer stack names.",
+      "proofToLead": [
+        "HubSpot CRM-driven workflows",
+        "Lead qualification that removed manual research",
+        "Sales intelligence reports"
+      ],
+      "letterAngle": "A concrete way you helped a sales team spend time on better leads, and what you would do for this company's market.",
+      "commonDealbreakers": [
+        "quota or revenue numbers",
+        "marketing channel experience",
+        "specific platforms (Ads, SEO tools)",
+        "years of experience"
+      ]
+    },
+    {
+      "id": "programme-ops",
+      "label": "Programme / project coordination / operations / admin",
+      "curation": "curate",
+      "signals": {
+        "programme": 3,
+        "program": 2,
+        "coordinator": 4,
+        "coordination": 3,
+        "operations": 2,
+        "administrator": 3,
+        "administration": 3,
+        "admin": 3,
+        "partnerships": 2,
+        "grants": 3,
+        "ngo": 3,
+        "events": 2,
+        "officer": 2,
+        "project coordinator": 4,
+        "procurement": 2,
+        "logistics": 2,
+        "compliance": 2,
+        "programme manager": 4,
+        "secretary": 3
+      },
+      "transferable": [
+        "coordination",
+        "planning",
+        "delivery",
+        "stakeholder",
+        "reporting",
+        "documentation",
+        "team",
+        "led",
+        "process",
+        "records",
+        "audit",
+        "communication"
+      ],
+      "recruiterScreens": [
+        "Organised delivery: planning, tracking, hand-offs and deadlines.",
+        "Stakeholder communication and clear written reporting.",
+        "Accuracy with records, process and compliance.",
+        "Evidence of improving how something was run."
+      ],
+      "summaryFormula": "Open with who you really are — the title on your résumé, never one you have not held — then the strongest example of coordinating or improving a process end to end, then stakeholder communication and reliability across time zones.",
+      "bulletEmphasis": "Process or programme → what you organised or improved → measurable or visible effect on the people relying on it.",
+      "proofToLead": [
+        "Financial record-keeping reorganised (audit time reduced)",
+        "Internal documentation rebuilt",
+        "Leading a team through to delivery"
+      ],
+      "letterAngle": "A process you made clearer or faster, and why this programme's outcomes matter to you.",
+      "commonDealbreakers": [
+        "programme / grants / NGO experience",
+        "budget management",
+        "event or logistics experience",
+        "years of experience"
+      ]
+    },
+    {
+      "id": "education-culture",
+      "label": "Education / training / cultural relations",
+      "curation": "curate",
+      "signals": {
+        "teaching": 4,
+        "teacher": 4,
+        "english": 2,
+        "education": 3,
+        "learning": 2,
+        "curriculum": 3,
+        "trainer": 3,
+        "training": 2,
+        "british council": 6,
+        "cultural": 3,
+        "exams": 3,
+        "ielts": 4,
+        "academic": 2,
+        "tutor": 3,
+        "instructor": 3,
+        "facilitator": 3,
+        "workshops": 2,
+        "language": 2,
+        "assessment": 2,
+        "examiner": 3,
+        "students": 2,
+        "learners": 3
+      },
+      "transferable": [
+        "training",
+        "teaching",
+        "learning",
+        "mentoring",
+        "workshop",
+        "presentation",
+        "communication",
+        "documentation",
+        "stakeholder",
+        "team",
+        "led",
+        "research"
+      ],
+      "recruiterScreens": [
+        "Evidence of explaining, training or supporting other people to succeed.",
+        "Clear, warm, professional written and spoken English.",
+        "Cross-cultural working and reliability on delivery.",
+        "Formal qualifications the role requires (teaching certificate, degree, subject expertise)."
+      ],
+      "summaryFormula": "Open with who you really are — the title on your résumé, never one you have not held — then the evidence of helping others understand or deliver (documentation, hand-offs, leading a team), then cross-cultural and remote working. Mention technology only where it shows learning-related or digital delivery.",
+      "bulletEmphasis": "Who was helped or served → what was done for them → how it improved their work. Plain language; no stack names.",
+      "proofToLead": [
+        "Documentation rebuilt for stakeholders",
+        "Leading a team through to delivery",
+        "Structured communications to clients"
+      ],
+      "letterAngle": "A moment you helped someone else understand or deliver something, tied to the organisation's mission in its own words.",
+      "commonDealbreakers": [
+        "teaching qualification",
+        "classroom or training-delivery experience",
+        "subject specialism",
+        "years of experience"
+      ]
+    },
+    {
+      "id": "communications",
+      "label": "Communications / content / writing",
+      "curation": "curate",
+      "signals": {
+        "communications": 4,
+        "communication": 2,
+        "comms": 4,
+        "content": 3,
+        "writer": 3,
+        "writing": 2,
+        "editor": 3,
+        "editorial": 3,
+        "copywriter": 4,
+        "copywriting": 4,
+        "public relations": 4,
+        "pr": 2,
+        "media": 2,
+        "journalist": 3,
+        "social media": 4,
+        "storytelling": 3,
+        "newsletter": 2,
+        "press": 2,
+        "messaging": 2,
+        "brand": 1
+      },
+      "transferable": [
+        "communication",
+        "writing",
+        "written",
+        "editorial",
+        "content",
+        "audience",
+        "storytelling",
+        "stakeholder",
+        "presentation",
+        "documentation",
+        "report",
+        "reporting",
+        "brief",
+        "briefing",
+        "translation",
+        "research"
+      ],
+      "recruiterScreens": [
+        "Can they explain complex things plainly, in writing? (Clarity beats credentials here.)",
+        "Audience and channel awareness: who was it for, what did they do after reading it?",
+        "Evidence of producing and shipping communications that real people used.",
+        "Reliability with deadlines and stakeholders."
+      ],
+      "summaryFormula": "Open with who you really are — the title on your résumé, never one you have not held — then the strongest example of making complex work understandable to a non-technical audience (briefs, reports, documentation, structured communications), then collaboration across time zones and stakeholders. Keep technology mentions minimal and in plain language.",
+      "bulletEmphasis": "Audience → what was communicated or produced → outcome for the reader. Translate technical work into its communication and stakeholder terms (briefings, reports, documentation, hand-offs); drop stack names that mean nothing to this reader.",
+      "proofToLead": [
+        "Briefs, reports and documentation produced for stakeholders",
+        "Structured communications delivered to clients",
+        "Async working across time zones"
+      ],
+      "letterAngle": "One concrete piece of communication you produced, who it was for, and what changed for them; then why this organisation's audience matters to you.",
+      "commonDealbreakers": [
+        "published writing portfolio",
+        "communications / PR / media experience",
+        "specific tools (CMS, Adobe, social platforms)",
+        "years of experience"
+      ]
+    },
+    {
+      "id": "ai-automation",
+      "label": "AI automation / agent engineering",
+      "signals": {
+        "ai": 2,
+        "llm": 3,
+        "agent": 3,
+        "agents": 3,
+        "agentic": 4,
+        "automation": 2,
+        "mcp": 4,
+        "claude": 3,
+        "prompt": 2,
+        "workflow": 1,
+        "chatbot": 2,
+        "rag": 3,
+        "genai": 3,
+        "generative": 2,
+        "orchestration": 2,
+        "n8n": 3,
+        "zapier": 3
+      },
+      "recruiterScreens": [
+        "Has this person shipped LLM-driven systems that DO something (not demos)? Look for named integrations, pipelines and who used the output.",
+        "Evidence of agent / tool-use / orchestration design — the mechanism, not the buzzword.",
+        "Production sense: reliability, human-in-the-loop, cost and evaluation awareness.",
+        "Builder velocity: independent delivery, async/remote working."
+      ],
+      "summaryFormula": "Open with your real title from the résumé (never one you have not held), then the strongest shipped system (what it automates, what it connects to), then the stack in the posting's own words, then the working style.",
+      "bulletEmphasis": "System → integration → outcome. Name the data flow (source → LLM step → destination) and who consumed it. Lead with the pipeline that most resembles the posting's use case.",
+      "proofToLead": [
+        "Production agent / automation pipelines",
+        "CRM / Slack integrations",
+        "Anthropic certifications (credibility signal for Claude/MCP roles)"
+      ],
+      "letterAngle": "Show one concrete automation you built and the business process it removed manual work from; connect it to a specific problem the company has.",
+      "commonDealbreakers": [
+        "vector databases / RAG depth when posting is retrieval-heavy",
+        "production scale metrics",
+        "evaluation / observability experience",
+        "years of experience"
+      ],
+      "curation": "keep"
+    },
+    {
+      "id": "ml-data",
+      "label": "ML / data science / data engineering",
+      "signals": {
+        "machine": 2,
+        "learning": 2,
+        "ml": 3,
+        "data": 1,
+        "scientist": 3,
+        "analytics": 2,
+        "pipeline": 1,
+        "model": 1,
+        "etl": 3,
+        "pandas": 2,
+        "statistics": 3,
+        "tensorflow": 3,
+        "pytorch": 3,
+        "spark": 3,
+        "warehouse": 3,
+        "airflow": 3
+      },
+      "recruiterScreens": [
+        "End-to-end ownership: data cleaning → modelling → evaluation → hand-off.",
+        "Tooling match (Python data stack, framework named in the posting).",
+        "Evidence the work was evaluated, not just run."
+      ],
+      "summaryFormula": "Your real title from the résumé, then the end-to-end pipeline experience, the data stack, then how the work reached a business user.",
+      "bulletEmphasis": "Dataset/problem → method → evaluation → consumer of the result.",
+      "proofToLead": [
+        "End-to-end ML pipelines",
+        "Python data stack",
+        "Python for Data Science certification"
+      ],
+      "letterAngle": "One concrete data problem solved, the method chosen and why, and what changed because of it.",
+      "commonDealbreakers": [
+        "production ML / MLOps",
+        "big-data tooling (Spark, warehouse)",
+        "statistics depth",
+        "years of experience"
+      ],
+      "curation": "keep"
+    },
+    {
+      "id": "fullstack",
+      "label": "Full-stack / web application engineering",
+      "signals": {
+        "full-stack": 4,
+        "fullstack": 4,
+        "full": 1,
+        "stack": 1,
+        "mern": 4,
+        "react": 2,
+        "node": 2,
+        "node.js": 2,
+        "web": 1,
+        "developer": 1,
+        "laravel": 3,
+        "vue": 3,
+        "django": 3,
+        "rails": 3,
+        "api": 1,
+        "frontend": 1,
+        "backend": 1
+      },
+      "recruiterScreens": [
+        "Can they build a feature end to end: UI, API, database, deployment?",
+        "Exact framework/stack match to the posting (a framework mismatch is the most common first-pass reject).",
+        "Shipped, linkable work: repositories and live products."
+      ],
+      "summaryFormula": "Your real title from the résumé, then the stack in the posting's order, the most complete shipped product, then collaboration style.",
+      "bulletEmphasis": "Feature → layers touched (UI/API/data) → real-time/auth/caching specifics → outcome. Lead with the project whose stack overlaps the posting most.",
+      "proofToLead": [
+        "Full-stack products with repositories",
+        "React / Node / TypeScript depth",
+        "Redux / React Query certification"
+      ],
+      "letterAngle": "One product built across the stack, a technical decision you owned, and fast ramp-up on the posting's framework.",
+      "commonDealbreakers": [
+        "framework not in résumé (Laravel, Vue, Angular, Django…)",
+        "years of experience",
+        "testing practice",
+        "production traffic/scale"
+      ],
+      "curation": "keep"
+    },
+    {
+      "id": "frontend",
+      "label": "Front-end / UI engineering",
+      "signals": {
+        "front-end": 4,
+        "frontend": 4,
+        "ui": 2,
+        "ux": 2,
+        "react": 3,
+        "css": 2,
+        "tailwind": 2,
+        "design": 1,
+        "accessibility": 3,
+        "responsive": 2,
+        "interface": 2,
+        "typescript": 1
+      },
+      "recruiterScreens": [
+        "Component/state-management competence in the posting's framework.",
+        "Product sense: performance, accessibility, responsive behaviour.",
+        "Linked, viewable work."
+      ],
+      "summaryFormula": "Your real title from the résumé, then framework + language, the strongest UI-facing project, collaboration with design/product.",
+      "bulletEmphasis": "Interface built → state/data handling → user-visible result.",
+      "proofToLead": [
+        "React / Next.js / TypeScript",
+        "Redux Toolkit / React Query",
+        "InDriveClone & SportswearXpress interfaces"
+      ],
+      "letterAngle": "A specific UI you built and one detail of craft (state, real-time updates, perf) that shows care.",
+      "commonDealbreakers": [
+        "design-system / accessibility evidence",
+        "testing",
+        "years of experience",
+        "framework mismatch"
+      ],
+      "curation": "keep"
+    },
+    {
+      "id": "backend",
+      "label": "Backend / API / platform engineering",
+      "signals": {
+        "backend": 4,
+        "back-end": 4,
+        "api": 2,
+        "apis": 2,
+        "microservices": 3,
+        "scalable": 2,
+        "distributed": 3,
+        "database": 1,
+        "python": 1,
+        "go": 1,
+        "golang": 3,
+        "java": 2,
+        "server": 1,
+        "kafka": 3,
+        "systems": 1
+      },
+      "recruiterScreens": [
+        "API design and data-modelling judgement.",
+        "Reliability thinking: caching, queues, idempotency, failure handling.",
+        "Language/framework match; production exposure."
+      ],
+      "summaryFormula": "Your real title from the résumé, then language + framework from the posting, the service/integration with the most backend substance, then reliability/async working style.",
+      "bulletEmphasis": "Service → protocol/data flow (REST, events, caching) → reliability or latency outcome.",
+      "proofToLead": [
+        "HubSpot/Slack API integrations",
+        "Redis caching",
+        "Event-driven / Kafka exposure",
+        "FastAPI / Gin"
+      ],
+      "letterAngle": "One service you designed, the trade-off you made, and how you'd approach the company's scaling problem.",
+      "commonDealbreakers": [
+        "production scale numbers",
+        "language mismatch",
+        "cloud deployment depth",
+        "years of experience"
+      ],
+      "curation": "keep"
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile engineering",
+      "signals": {
+        "mobile": 4,
+        "ios": 4,
+        "android": 4,
+        "react-native": 4,
+        "flutter": 4,
+        "swift": 3,
+        "kotlin": 3,
+        "app": 1,
+        "expo": 3
+      },
+      "recruiterScreens": [
+        "A shipped, installable or demonstrable app in the posting's platform/framework.",
+        "Native-feature handling: location, push, offline, real-time."
+      ],
+      "summaryFormula": "Your real title from the résumé, then the mobile framework, the most complete app (real-time features), then back-end ownership.",
+      "bulletEmphasis": "App → platform features → backend/data layer → result.",
+      "proofToLead": [
+        "InDriveClone (React Native + Expo)",
+        "Supabase real-time",
+        "Redis caching"
+      ],
+      "letterAngle": "The app you built and the real-time/location problem inside it.",
+      "commonDealbreakers": [
+        "native iOS/Android (Swift/Kotlin)",
+        "store-release experience",
+        "years of experience"
+      ],
+      "curation": "keep"
+    },
+    {
+      "id": "devops-cloud",
+      "label": "DevOps / cloud / infrastructure",
+      "signals": {
+        "devops": 4,
+        "sre": 4,
+        "kubernetes": 4,
+        "terraform": 4,
+        "cloud": 2,
+        "aws": 2,
+        "azure": 2,
+        "gcp": 2,
+        "infrastructure": 3,
+        "ci/cd": 2,
+        "docker": 2,
+        "linux": 2,
+        "reliability": 2,
+        "kernel": 3
+      },
+      "recruiterScreens": [
+        "Hands-on deployment and operations, not certifications.",
+        "Infrastructure-as-code, CI/CD ownership, incident handling."
+      ],
+      "summaryFormula": "Your real title from the résumé, then delivery pipeline experience, the platforms actually used, then reliability mindset.",
+      "bulletEmphasis": "Pipeline/infra owned → tooling → reliability or speed result.",
+      "proofToLead": [
+        "Docker, CI/CD, Azure DevOps",
+        "Kafka/Redpanda",
+        "AWS S3"
+      ],
+      "letterAngle": "A delivery pipeline you set up and the manual step it removed.",
+      "commonDealbreakers": [
+        "Kubernetes / Terraform depth",
+        "on-call/production operations",
+        "Linux internals",
+        "years of experience"
+      ],
+      "curation": "keep"
+    },
+    {
+      "id": "support-solutions",
+      "label": "Technical support / solutions / customer engineering",
+      "signals": {
+        "support": 3,
+        "customer": 2,
+        "solutions": 3,
+        "success": 2,
+        "troubleshooting": 3,
+        "ticket": 2,
+        "helpdesk": 3,
+        "implementation": 2,
+        "onboarding": 2,
+        "client": 1
+      },
+      "recruiterScreens": [
+        "Clear written communication and customer empathy.",
+        "Technical triage and troubleshooting method.",
+        "Comfort translating between technical and non-technical people."
+      ],
+      "summaryFormula": "Your real title from the résumé, then technical breadth, how work translated into clear communication for stakeholders.",
+      "bulletEmphasis": "Problem → diagnosis → fix → how it was communicated.",
+      "proofToLead": [
+        "Structured communications agents",
+        "Documentation rebuild",
+        "Cross-timezone async work"
+      ],
+      "letterAngle": "A time you made something complex clear to a non-technical stakeholder.",
+      "commonDealbreakers": [
+        "support-desk tooling",
+        "on-call/shift work",
+        "customer-facing years"
+      ],
+      "curation": "keep"
+    },
+    {
+      "id": "general-software",
+      "label": "General software engineering",
+      "signals": {
+        "software": 2,
+        "engineer": 1,
+        "developer": 1,
+        "programming": 1,
+        "code": 1
+      },
+      "recruiterScreens": [
+        "Can they write and ship working software in the posting's stack?",
+        "Evidence of ownership and learning velocity."
+      ],
+      "summaryFormula": "Your real title from the résumé, then core stack, strongest shipped project, working style.",
+      "bulletEmphasis": "Project/feature → stack → outcome.",
+      "proofToLead": [
+        "Most stack-relevant project",
+        "Most recent role"
+      ],
+      "letterAngle": "One concrete thing built and a specific reason this company's problem interests you.",
+      "commonDealbreakers": [
+        "years of experience",
+        "stack mismatch"
+      ],
+      "curation": "keep"
+    }
+  ],
+  "seniority": {
+    "levels": [
+      {
+        "id": "intern",
+        "re": "\\b(intern|internship|trainee|apprentice|working student)\\b",
+        "rank": 0
+      },
+      {
+        "id": "junior",
+        "re": "\\b(junior|jr\\.?|entry[- ]level|graduate|new grad|fresher|early[- ]career|associate|0\\s*[-–to]+\\s*[12]\\s*years?)\\b",
+        "rank": 1
+      },
+      {
+        "id": "mid",
+        "re": "\\b(mid[- ]level|intermediate|software engineer ii|engineer ii|2\\s*[-–to]+\\s*[45]\\s*years?|3\\+?\\s*years?)\\b",
+        "rank": 2
+      },
+      {
+        "id": "senior",
+        "re": "\\b(senior|sr\\.?|staff|principal|lead|head of|architect|manager|5\\+?\\s*years?|7\\+?\\s*years?|10\\+?\\s*years?)\\b",
+        "rank": 3
+      }
+    ],
+    "behaviour": {
+      "intern": "Lead with learning velocity and shipped projects; certifications and academics are credible here. Keep claims modest and concrete.",
+      "junior": "Hiring risk is the whole game. De-risk it: lead with SHIPPED, running, owned work; show independent delivery and fast ramp-up; keep claims specific and checkable. Do not apologise for tenure and never mention years — let the scope of what was built speak.",
+      "mid": "Show ownership of features end to end and measurable outcomes; the screener expects production exposure and judgement, not just output.",
+      "senior": "Scope, ownership and influence dominate. A junior résumé cannot honestly meet this bar; frame real scope (systems owned, integrations, decisions) without inflating titles or years."
+    }
+  },
+  "knockouts": [
+    {
+      "type": "clearance",
+      "re": "(security clearance|secret clearance|top secret|ts/sci|dod clearance|clearance required|public trust|polygraph)",
+      "risk": "high",
+      "advice": "Clearance/background-vetted roles auto-reject non-citizens at the first gate. Don't spend a tailored application here unless you hold the eligibility."
+    },
+    {
+      "type": "citizenship",
+      "re": "(u\\.?s\\.? citizen|us citizenship|citizens? only|must be (a )?citizen|permanent resident|green card|eu citizen)",
+      "risk": "high",
+      "advice": "A citizenship/residency requirement is a hard filter. Applying anyway is low-yield."
+    },
+    {
+      "type": "work-authorization",
+      "re": "(authori[sz]ed to work|work authori[sz]ation|right to work|eligib\\w+ to work|no sponsorship|without sponsorship|unable to sponsor|visa sponsorship (is )?not|we do not sponsor|cannot sponsor)",
+      "risk": "high",
+      "advice": "States a work-authorization filter. State clearly in the letter that you work remotely as a contractor/employee of record if the company hires internationally; otherwise expect rejection."
+    },
+    {
+      "type": "onsite",
+      "re": "(on[- ]?site|in[- ]office|in[- ]person|hybrid|relocat\\w+|must be (based|located) in|office[- ]based|(\\d) days (a|per) week in (the )?office)",
+      "risk": "medium",
+      "advice": "Candidate is in Lahore and advertises remote. A relocation/on-site requirement is a likely knock-out unless the posting says remote-friendly."
+    },
+    {
+      "type": "timezone",
+      "re": "(us (business )?hours|est hours|pst hours|overlap with (us|eu|europe|uk)|(est|pst|cet|gmt|utc)[^a-z]{0,3}(overlap|hours|timezone)|working hours (in|of) (the )?(us|eu|uk))",
+      "risk": "medium",
+      "advice": "Timezone overlap is required. Candidate is GMT+5: say explicitly what hours you will cover."
+    },
+    {
+      "type": "degree",
+      "re": "(bachelor'?s?|b\\.?sc|b\\.?s\\.?|master'?s?|m\\.?sc|phd|doctorate)( degree)?( in| or)",
+      "risk": "low",
+      "advice": "Degree requirement — candidate holds a Bachelor of Software Engineering; mention it plainly."
+    },
+    {
+      "type": "language",
+      "re": "(fluent (in )?(german|french|spanish|dutch|japanese|arabic)|native (german|french|spanish)|(german|french|dutch) (c1|c2|b2))",
+      "risk": "high",
+      "advice": "A non-English language requirement is a hard filter unless you are fluent."
+    }
+  ],
+  "atsRules": [
+    {
+      "id": "mirror-exact",
+      "rule": "Use the posting's exact phrase for every requirement the résumé genuinely supports — keyword matching is literal, so 'REST APIs' will not satisfy 'RESTful services' in a strict filter. Where both forms are true, use the posting's."
+    },
+    {
+      "id": "acronym-pair",
+      "rule": "Write acronyms with their expansion once and the acronym after (e.g. 'Model Context Protocol (MCP)'), matching whichever form the posting leads with, so both variants are matched."
+    },
+    {
+      "id": "context-not-lists",
+      "rule": "A keyword that appears only in the skills list scores weakly with both recruiters and ATS ranking. Every tier-A term should also appear inside a bullet or the summary, attached to something that was actually built."
+    },
+    {
+      "id": "top-third",
+      "rule": "Parsers and recruiters weight the top of the document. The three highest-weight supported terms belong in the summary's first two sentences."
+    },
+    {
+      "id": "repeat-lightly",
+      "rule": "A top term should appear 2–3 times across different sections (summary, a bullet, skills). More than 4 in the narrative is stuffing and reads as spam to the human who sees it next."
+    },
+    {
+      "id": "title-align",
+      "rule": "The job-title line is the strongest ATS field. The title text is fixed here, so echo the posting's role label in the first words of the summary instead."
+    },
+    {
+      "id": "no-unsupported",
+      "rule": "Never write a term the résumé cannot back. Unsupported keywords cost nothing to add and everything in the interview, and a repository link makes a project claim checkable in seconds."
+    },
+    {
+      "id": "spelling-variant",
+      "rule": "Match the posting's spelling convention (optimize/optimise, organization/organisation) throughout, so literal matching never misses on a variant."
+    },
+    {
+      "id": "dates-and-headings",
+      "rule": "Keep standard section names and one consistent date format ('Mon YYYY'). Non-standard headings and mixed date formats are the most common parsing failures."
+    },
+    {
+      "id": "plain-letter",
+      "rule": "Cover letter: plain prose paragraphs. No tables, bullets, columns, emoji or special glyphs — they break parsing and make the letter look machine-made."
+    }
+  ],
+  "psychologyRules": [
+    {
+      "id": "six-second-scan",
+      "principle": "Recruiters make a keep/reject decision in roughly 6–8 seconds, reading name → summary's first line → current role → skills in an F-shaped path.",
+      "resume": "The first sentence of the summary must contain the target role label plus the two strongest supported requirements. Nothing in the first line may be generic.",
+      "letter": "The first sentence must stand alone as the reason to keep reading."
+    },
+    {
+      "id": "primacy-recency",
+      "principle": "The first and last items in a list are remembered; the middle is skimmed.",
+      "resume": "Put the bullet that best proves the posting's top requirement FIRST in each entry; put the second best LAST. Weakest/least relevant in the middle.",
+      "letter": "Strongest proof in paragraph 2; strongest ask or value statement as the final line."
+    },
+    {
+      "id": "mirroring",
+      "principle": "People rate language that resembles their own as more competent and a better cultural fit (similarity attraction).",
+      "resume": "Echo the posting's vocabulary, verbs and level of formality wherever the work genuinely matches.",
+      "letter": "Match the register of the posting and the company's own published voice; reuse their names for things (their product terms, their values) once, naturally."
+    },
+    {
+      "id": "specificity-credibility",
+      "principle": "Concrete detail (mechanism + object + result) is read as more credible than adjectives; vagueness reads as inflation.",
+      "resume": "Each bullet names WHAT was built, WHAT it connected, and WHO/what consumed the result. Never add a number the base résumé lacks.",
+      "letter": "One real project told with a specific mechanism beats five claims."
+    },
+    {
+      "id": "so-what",
+      "principle": "Hiring managers look for the consequence, not the activity.",
+      "resume": "Result-first phrasing: lead with what changed, then how. 'Replaced manual lead research with…' beats 'Responsible for lead research…'.",
+      "letter": "Every sentence must pass 'so what does that mean for us?'"
+    },
+    {
+      "id": "risk-reduction",
+      "principle": "Hiring is loss-averse: the screener is trying not to make a bad hire more than trying to find a star.",
+      "resume": "Reduce perceived risk: show shipped and running systems, independent delivery, remote/async evidence, and completed credentials. Remove ambiguity about what the candidate did personally vs the team.",
+      "letter": "Address the single most obvious objection in one calm, factual sentence (never defensive, never apologetic) and move on."
+    },
+    {
+      "id": "cognitive-load",
+      "principle": "Skimmers process one idea at a time; long, multi-clause bullets are skipped.",
+      "resume": "One idea per bullet, under ~28 words, key term inside the first five words, parallel grammatical structure.",
+      "letter": "Short paragraphs, 3–4 sentences max; vary sentence length."
+    },
+    {
+      "id": "credibility-anchor",
+      "principle": "A single early credible signal creates a halo that makes later claims easier to believe (anchoring).",
+      "resume": "Anchor with the most credible, most relevant proof early: a named system, a recognised credential, or a linked repository.",
+      "letter": "Open with the specific, verifiable thing you built — not with enthusiasm."
+    },
+    {
+      "id": "contrast",
+      "principle": "Distinctiveness is memorable; the pile is full of identical claims (Von Restorff effect).",
+      "resume": "Avoid the crowded claims every applicant makes (team player, fast learner, passionate). Use the rare combination in the candidate's background as the thread.",
+      "letter": "Say something only this candidate could say about this company."
+    },
+    {
+      "id": "reciprocity-value",
+      "principle": "People respond to being offered value first, not to being asked for something.",
+      "resume": "Frame bullets as value delivered to the employer or its users.",
+      "letter": "Lead with what you would do/bring for their specific problem; the ask for an interview comes last and is a single, confident sentence."
+    },
+    {
+      "id": "effort-signal",
+      "principle": "Specific company knowledge signals effort and genuine interest, which screeners treat as a proxy for retention and motivation.",
+      "resume": "Reflect the company's own terminology only where the work genuinely matches.",
+      "letter": "One researched, recent, verifiable company detail, tied to the candidate's own work — never flattery."
+    },
+    {
+      "id": "consistency",
+      "principle": "Inconsistencies (dates, titles, tenses, spelling variant) create doubt faster than missing keywords create interest.",
+      "resume": "Past tense for finished roles, present for the current one; one date format; one spelling variant; no repeated opening verbs.",
+      "letter": "Letter facts must agree with the résumé to the word (titles, dates, names)."
+    }
+  ],
+  "stopTerms": [
+    "experience",
+    "ability",
+    "skills",
+    "team",
+    "work",
+    "working",
+    "role",
+    "company",
+    "knowledge",
+    "strong",
+    "excellent",
+    "good",
+    "great",
+    "years",
+    "year",
+    "including",
+    "such",
+    "etc",
+    "using",
+    "within",
+    "across",
+    "ensure",
+    "support",
+    "plus",
+    "bonus",
+    "nice",
+    "required",
+    "preferred",
+    "must",
+    "will",
+    "have",
+    "you",
+    "we",
+    "our",
+    "the",
+    "and",
+    "for",
+    "with",
+    "that",
+    "this",
+    "are",
+    "from",
+    "your",
+    "their",
+    "who",
+    "what",
+    "about",
+    "also",
+    "all",
+    "can",
+    "any",
+    "other",
+    "new",
+    "more",
+    "high",
+    "well",
+    "like",
+    "build",
+    "building",
+    "develop",
+    "developing"
+  ],
+  "acronymStop": [
+    "USA",
+    "EEO",
+    "CEO",
+    "CTO",
+    "COO",
+    "HR",
+    "AND",
+    "THE",
+    "FOR",
+    "YOU",
+    "OUR",
+    "ALL",
+    "NOT",
+    "MAY",
+    "PLUS",
+    "ETC",
+    "PM",
+    "AM",
+    "FAQ",
+    "LLC",
+    "INC",
+    "LTD",
+    "GMBH",
+    "PDF",
+    "USD",
+    "EUR",
+    "GBP",
+    "PKR",
+    "FTE",
+    "PTO",
+    "WFH",
+    "ASAP",
+    "URL",
+    "NEW",
+    "WHO",
+    "WHAT",
+    "TBD",
+    "RSVP",
+    "UK",
+    "EU",
+    "US",
+    "NYC",
+    "SF",
+    "AI",
+    "ML",
+    "IT"
+  ],
+  "nonTechnicalCanon": [
+    "Written communication",
+    "Stakeholder engagement",
+    "Reporting / documentation",
+    "Presentation / training delivery",
+    "Teaching / English language",
+    "Social media",
+    "Marketing",
+    "Programme / project coordination",
+    "Office / admin tools",
+    "Partnerships / fundraising",
+    "Cross-cultural working",
+    "Customer service",
+    "Remote / async work",
+    "Technical support",
+    "Agile / Scrum"
+  ]
+}

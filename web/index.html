@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Application Studio — Tailored résumé + cover letter</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --dark:#0f172a; --mid:#1e293b; --sky:#0ea5e9; --sky-dark:#0284c7;
+  --text:#334155; --muted:#64748b; --light:#94a3b8; --border:#e2e8f0;
+  --subtle:#f8fafc; --white:#fff; --bg:#eef2f6;
+}
+* , *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+body {
+  font-family:'Inter',system-ui,Segoe UI,Arial,sans-serif;
+  color:var(--text); background:var(--bg); line-height:1.5; font-size:14px;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* Top bar */
+.topbar {
+  background:var(--dark); color:#fff; padding:16px 28px;
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+}
+.topbar h1 { font-size:16px; font-weight:700; letter-spacing:.3px; }
+.topbar h1 span { color:var(--sky); }
+.topbar .sub { color:#94a3b8; font-size:12px; font-weight:400; margin-top:2px; }
+.pill { font-size:12px; font-weight:600; padding:5px 12px; border-radius:999px; border:1px solid #334155; color:#cbd5e1; white-space:nowrap; }
+.pill.ok { color:#34d399; border-color:#065f46; background:#022c22; }
+.pill.bad { color:#fca5a5; border-color:#7f1d1d; background:#290a0a; }
+
+/* Layout */
+.wrap { max-width:1180px; margin:24px auto; padding:0 24px;
+  display:grid; grid-template-columns:minmax(360px,420px) 1fr; gap:24px; align-items:start; }
+@media (max-width:880px){ .wrap{ grid-template-columns:1fr; } }
+
+.card { background:var(--white); border:1px solid var(--border); border-radius:14px;
+  box-shadow:0 1px 20px rgba(15,23,42,.06); }
+.card-h { padding:16px 20px; border-bottom:1px solid var(--border); display:flex; align-items:center; gap:8px; }
+.card-h .dot { width:8px; height:8px; border-radius:50%; background:var(--sky); }
+.card-h h2 { font-size:13px; font-weight:700; text-transform:uppercase; letter-spacing:1.2px; color:var(--dark); }
+.card-b { padding:20px; }
+
+/* Form */
+.field { margin-bottom:14px; }
+.field label { display:block; font-size:12px; font-weight:600; color:var(--mid); margin-bottom:5px; }
+.field label .req { color:var(--sky); }
+.field .hint { font-size:11px; color:var(--light); font-weight:400; }
+input[type=text], input[type=number], select, textarea {
+  width:100%; font-family:inherit; font-size:13.5px; color:var(--text);
+  padding:9px 11px; border:1px solid var(--border); border-radius:8px; background:var(--subtle);
+  transition:border-color .15s, box-shadow .15s;
+}
+input:focus, select:focus, textarea:focus {
+  outline:none; border-color:var(--sky); background:#fff; box-shadow:0 0 0 3px rgba(14,165,233,.12);
+}
+textarea { resize:vertical; min-height:150px; line-height:1.55; }
+.row { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+
+/* Mode toggle */
+.segmented { display:flex; gap:5px; background:var(--subtle); border:1px solid var(--border);
+  border-radius:9px; padding:4px; }
+.segmented button { flex:1; font-family:inherit; font-size:12.5px; font-weight:600; cursor:pointer;
+  color:var(--muted); background:transparent; border:none; border-radius:6px; padding:8px 6px; transition:all .15s; }
+.segmented button:hover { color:var(--dark); }
+.segmented button.active { color:#fff; background:var(--sky); box-shadow:0 1px 4px rgba(14,165,233,.35); }
+.cover-only.hide { display:none; }
+
+/* Multi-artifact result */
+.artifact { border:1px solid var(--border); border-radius:12px; padding:16px; margin-bottom:18px; }
+.artifact:last-child { margin-bottom:0; }
+.artifact-h { display:flex; align-items:center; gap:8px; font-size:13px; font-weight:700; color:var(--dark);
+  margin-bottom:12px; }
+.artifact-h .ico { font-size:16px; }
+
+.btn {
+  width:100%; font-family:inherit; font-size:14px; font-weight:700; color:#fff; cursor:pointer;
+  background:var(--sky); border:none; border-radius:9px; padding:12px; letter-spacing:.3px;
+  display:flex; align-items:center; justify-content:center; gap:9px; transition:background .15s;
+}
+.btn:hover:not(:disabled){ background:var(--sky-dark); }
+.btn:disabled{ opacity:.65; cursor:progress; }
+.spinner { width:16px; height:16px; border:2.5px solid rgba(255,255,255,.4); border-top-color:#fff;
+  border-radius:50%; animation:spin .7s linear infinite; }
+@keyframes spin { to { transform:rotate(360deg); } }
+
+/* Result */
+.result { min-height:520px; }
+.placeholder { color:var(--light); text-align:center; padding:70px 24px; font-size:13.5px; }
+.placeholder .big { font-size:30px; margin-bottom:10px; }
+
+.status-line { font-size:13px; color:var(--muted); padding:0 0 14px; display:flex; align-items:center; gap:8px; }
+.banner { font-size:12.5px; padding:10px 13px; border-radius:8px; margin-bottom:14px; line-height:1.45; }
+.banner.err { background:#fef2f2; color:#991b1b; border:1px solid #fecaca; }
+.banner.warn { background:#fffbeb; color:#92400e; border:1px solid #fde68a; }
+
+.actions { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px; }
+.action {
+  font-size:13px; font-weight:600; text-decoration:none; padding:9px 15px; border-radius:8px;
+  display:inline-flex; align-items:center; gap:7px;
+}
+.action.primary { background:var(--dark); color:#fff; }
+.action.primary:hover { background:#1e293b; }
+.action.ghost { background:var(--subtle); color:var(--text); border:1px solid var(--border); }
+.action.ghost:hover { border-color:var(--sky); color:var(--sky); }
+
+.preview-frame { width:100%; height:640px; border:1px solid var(--border); border-radius:10px; background:#fff; }
+
+.sources h3 { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:1.2px;
+  color:var(--dark); margin:18px 0 8px; }
+.sources ol { margin:0; padding-left:20px; }
+.sources li { font-size:12.5px; margin-bottom:5px; }
+.sources a { color:var(--sky-dark); text-decoration:none; }
+.sources a:hover { text-decoration:underline; }
+.chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+.chip { font-size:11px; color:var(--muted); background:var(--subtle); border:1px solid var(--border);
+  border-radius:999px; padding:3px 10px; }
+
+/* Reviewer scorecard */
+.review { border:1px solid var(--border); border-radius:10px; background:var(--subtle); padding:14px; margin-bottom:14px; }
+.review-top { display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:4px; }
+.review-score { font-size:26px; font-weight:800; line-height:1; color:var(--dark); }
+.review-score small { font-size:13px; font-weight:600; color:var(--light); }
+.verdict { font-size:12.5px; color:var(--muted); }
+.badge { font-size:11px; font-weight:700; padding:3px 9px; border-radius:999px; }
+.badge.yes { background:#dcfce7; color:#166534; }
+.badge.no  { background:#fee2e2; color:#991b1b; }
+.takeaway { font-size:12.5px; color:var(--text); font-style:italic; border-left:3px solid var(--sky);
+  padding:5px 0 5px 10px; margin:10px 0; }
+
+.dims { display:grid; grid-template-columns:1fr 1fr; gap:5px 16px; margin-top:10px; }
+@media (max-width:520px){ .dims{ grid-template-columns:1fr; } }
+.dim { display:flex; align-items:center; gap:8px; font-size:11.5px; color:var(--muted); }
+.dim .nm { flex:0 0 96px; }
+.meter { flex:1; height:5px; border-radius:3px; background:var(--border); overflow:hidden; }
+.meter i { display:block; height:100%; background:var(--sky); }
+.meter i.low { background:#f59e0b; }
+.meter i.bad { background:#ef4444; }
+.dim .vl { flex:0 0 26px; text-align:right; font-variant-numeric:tabular-nums; }
+
+.metrics { display:flex; flex-wrap:wrap; gap:6px; margin-top:12px; }
+.metric { font-size:11px; padding:4px 9px; border-radius:6px; border:1px solid var(--border); background:#fff; }
+.metric b { font-weight:600; color:var(--muted); }
+.metric.ok { border-color:#bbf7d0; }
+.metric.warn { border-color:#fecaca; background:#fef2f2; color:#991b1b; }
+
+.notelist { margin-top:12px; }
+.notelist h4 { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:1px;
+  color:var(--muted); margin-bottom:5px; }
+.notelist ul { margin:0; padding-left:18px; }
+.notelist li { font-size:12px; margin-bottom:3px; }
+.sev { font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:.5px; }
+.sev.critical { color:#b91c1c; } .sev.major { color:#c2410c; } .sev.minor { color:var(--light); }
+
+.ghost-btn { background:var(--subtle); color:var(--dark); border:1px solid var(--border); margin-top:8px; }
+.ghost-btn:hover:not(:disabled){ background:#fff; border-color:var(--sky); color:var(--sky-dark); }
+.intel { border:1px solid var(--border); border-radius:12px; background:var(--subtle); padding:16px; margin-bottom:18px; }
+.intel h3 { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1.1px; color:var(--dark); margin:0 0 10px; }
+.feas { display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:8px; }
+.feas .tag { font-size:12px; font-weight:800; letter-spacing:.8px; padding:4px 10px; border-radius:999px; text-transform:uppercase; }
+.feas .tag.strong { color:#065f46; background:#d1fae5; } .feas .tag.stretch { color:#92400e; background:#fef3c7; } .feas .tag.long-shot { color:#991b1b; background:#fee2e2; }
+.intel .meta { font-size:12.5px; color:var(--muted); margin-bottom:10px; }
+.ko { font-size:12.5px; border-left:3px solid #f59e0b; background:#fffbeb; padding:7px 10px; margin:6px 0; border-radius:0 8px 8px 0; }
+.ko.high { border-color:#dc2626; background:#fef2f2; }
+.terms { width:100%; border-collapse:collapse; font-size:12.5px; margin-top:8px; }
+.terms td { padding:5px 8px; border-top:1px solid var(--border); vertical-align:top; }
+.terms .t { font-weight:700; color:var(--mid); width:34px; }
+.st { font-weight:600; white-space:nowrap; } .st.ok { color:#059669; } .st.mid { color:#d97706; } .st.no { color:#dc2626; }
+.intel ul { margin:6px 0 0 18px; padding:0; font-size:12.5px; color:var(--text); }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div>
+    <h1>Application <span>Studio</span></h1>
+    <div class="sub">Tailor your résumé to a job and write a researched, ATS-ready cover letter — on your résumé's template.</div>
+  </div>
+  <div id="status" class="pill">checking…</div>
+</div>
+
+<div class="wrap">
+  <!-- ── Form ── -->
+  <form id="form" class="card">
+    <div class="card-h"><span class="dot"></span><h2>Job details</h2></div>
+    <div class="card-b">
+      <div class="field">
+        <label>What to generate</label>
+        <div class="segmented" id="mode">
+          <button type="button" data-mode="cover" class="active">✉️ Cover letter</button>
+          <button type="button" data-mode="resume">📄 Tailored résumé</button>
+          <button type="button" data-mode="both">★ Both</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Job posting link
+          <span class="hint">— Indeed, LinkedIn, a company careers page… the posting is read for you and fills the fields below</span></label>
+        <div style="display:flex;gap:8px">
+          <input type="url" id="jobUrl" placeholder="https://www.indeed.com/viewjob?jk=…" style="flex:1" />
+          <button type="button" id="fetchBtn" class="btn ghost-btn" style="width:auto;margin:0;padding:0 16px">Fetch</button>
+        </div>
+        <div id="fetchNote" class="meta" style="margin-top:6px"></div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label>Company <span class="req">*</span></label>
+          <input type="text" id="company" placeholder="e.g. Anthropic" />
+        </div>
+        <div class="field">
+          <label>Role / title <span class="req">*</span></label>
+          <input type="text" id="role" placeholder="e.g. AI Automation Engineer" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Company research
+          <span class="hint">— a planned, Google-grounded investigation of the employer, reused by both documents</span></label>
+        <select id="depth">
+          <option value="standard" selected>Standard — plan + 5 tracks (about 1–2 min)</option>
+          <option value="deep">Deep — 8+ tracks, follow-up round, hard-filter policy check (about 3–4 min)</option>
+          <option value="quick">Quick — one grounded search</option>
+          <option value="off">Off — use the posting only</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label style="font-weight:500"><input type="checkbox" id="keepAll" style="width:auto;margin-right:6px" />
+          Keep every project, certificate and skill on the résumé
+          <span class="hint">— by default, for a non-technical role (communications, education, programme work…) off-field items are left off the page</span></label>
+      </div>
+
+      <div class="field">
+        <label>Language</label>
+        <select id="lang">
+          <option value="en">English</option>
+          <option value="fr">Français</option>
+          <option value="es">Español</option>
+          <option value="de">Deutsch</option>
+          <option value="ar">العربية</option>
+        </select>
+      </div>
+
+      <!-- Cover-letter-only inputs (hidden when generating only a résumé) -->
+      <div id="coverFields" class="cover-only">
+        <div class="row">
+          <div class="field">
+            <label>Hiring manager <span class="hint">(optional)</span></label>
+            <input type="text" id="manager" placeholder="e.g. Jane Doe" />
+          </div>
+          <div class="field">
+            <label>Location <span class="hint">(optional)</span></label>
+            <input type="text" id="location" placeholder="e.g. Berlin · Remote" />
+          </div>
+        </div>
+        <div class="field">
+          <label>Tone</label>
+          <select id="tone">
+            <option value="professional">Professional</option>
+            <option value="enthusiastic">Enthusiastic</option>
+            <option value="formal">Formal</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Job description <span class="req">*</span>
+          <span class="hint">— paste the full posting; the bot mirrors its exact keywords</span></label>
+        <textarea id="jobDesc" placeholder="Paste the job posting here — or use the link above…"></textarea>
+      </div>
+
+      <button type="submit" id="go" class="btn">Research &amp; write letter</button>
+      <button type="button" id="analyze" class="btn ghost-btn">Analyze posting first — instant, no AI call</button>
+      <button type="button" id="researchBtn" class="btn ghost-btn">Research the company only — deep dossier</button>
+    </div>
+  </form>
+
+  <!-- ── Result ── -->
+  <div class="card result">
+    <div class="card-h"><span class="dot"></span><h2>Your application</h2></div>
+    <div class="card-b" id="result">
+      <div class="placeholder">
+        <div class="big">📄✉️</div>
+        Pick what to generate, fill in the job details, and hit the button.<br />
+        Each one is analysed against the posting, drafted, audited for invented facts,
+        then screened by a hostile reviewer and rewritten until it scores well enough to send.
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) =>
+  ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
+
+// Key status
+fetch('/api/status').then((r) => r.json()).then((s) => {
+  const pill = $('status');
+  if (s.ready) { pill.className = 'pill ok'; pill.textContent = '● Gemini ready'; }
+  else { pill.className = 'pill bad'; pill.textContent = '● Add GEMINI_API_KEY to .env'; }
+}).catch(() => { $('status').textContent = 'server offline'; });
+
+// ── Mode toggle (cover letter / tailored résumé / both) ──
+let mode = 'cover';
+const GO_LABEL = { cover: 'Research & write letter', resume: 'Tailor my résumé', both: 'Tailor résumé + write letter' };
+function setMode(m) {
+  mode = m;
+  document.querySelectorAll('#mode button').forEach((b) => b.classList.toggle('active', b.dataset.mode === m));
+  // Hiring manager / location / tone only matter for the cover letter.
+  $('coverFields').classList.toggle('hide', m === 'resume');
+  $('go').textContent = GO_LABEL[m];
+}
+document.querySelectorAll('#mode button').forEach((b) =>
+  b.addEventListener('click', () => setMode(b.dataset.mode)));
+setMode('cover');
+
+$('form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  // A link with no pasted posting: read the posting first, then carry on.
+  if ($('jobUrl').value.trim() && !$('jobDesc').value.trim()) { if (!(await fetchFromLink())) return; }
+  for (const id of ['company', 'role', 'jobDesc']) if (!$(id).value.trim()) { $(id).focus(); return; }
+  const payload = {
+    company: $('company').value, role: $('role').value, manager: $('manager').value,
+    location: $('location').value, lang: $('lang').value, tone: $('tone').value,
+    jobDesc: $('jobDesc').value, depth: $('depth').value, keepAll: $('keepAll').checked,
+  };
+
+  // One task per artifact the chosen mode produces (résumé first, then letter).
+  const tasks = [];
+  if (mode === 'resume' || mode === 'both')
+    tasks.push({ kind: 'resume', icon: '📄', title: 'Tailored résumé', endpoint: '/api/tailor-resume' });
+  if (mode === 'cover' || mode === 'both')
+    tasks.push({ kind: 'cover', icon: '✉️', title: 'Cover letter', endpoint: '/api/generate' });
+
+  const go = $('go');
+  go.disabled = true;
+  go.innerHTML = '<span class="spinner"></span> Working… (~1–3 min)';
+  $('result').innerHTML =
+    '<div class="status-line"><span class="spinner" style="border-color:rgba(14,165,233,.3);border-top-color:#0ea5e9"></span>' +
+    'Working on <b>&nbsp;' + esc(payload.company) + '&nbsp;</b> — ' +
+    (mode === 'resume' ? 'decoding the posting, mapping your evidence, rewriting and screening…'
+      : mode === 'both' ? 'analysing the posting, then tailoring your résumé and drafting your letter…'
+      : 'researching the company, planning the angle, drafting and reviewing…') +
+    ' Each artefact is scored and rewritten until it clears the bar.</div>';
+
+  // Run sequentially (each renders a PDF through its own browser — kinder on Windows).
+  const results = [];
+  for (const t of tasks) {
+    try {
+      const resp = await fetch(t.endpoint, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload),
+      });
+      const data = await resp.json();
+      if (!resp.ok) throw new Error(data.error || 'Request failed');
+      results.push({ ...t, data });
+    } catch (err) {
+      results.push({ ...t, error: err.message });
+    }
+  }
+
+  renderArtifacts(results);
+  go.disabled = false;
+  go.textContent = GO_LABEL[mode];
+});
+
+/** The hiring-intelligence read: what the posting weighs vs what the résumé can honestly show. */
+function intelHtml(i) {
+  if (!i) return '';
+  const f = i.feasibility;
+  const cls = { exact: 'ok', equivalent: 'ok', partial: 'mid', related: 'no', absent: 'no' };
+  const lbl = { exact: '✓ have it', equivalent: '✓ have it (other words)', partial: '◐ partial', related: '✗ adjacent only', absent: '✗ absent' };
+  let h = '<div class="intel"><h3>Hiring intelligence</h3>' +
+    '<div class="feas"><span class="tag ' + esc(f.label) + '">' + esc(f.label) + ' · ' + f.score + '/100</span>' +
+    '<span class="meta" style="margin:0">' + esc(f.expectation) + '</span></div>' +
+    '<div class="meta">' + esc(i.family) + ' · level <b>' + esc(i.level) + '</b> · posting asks ~' + i.requiredYears +
+    'y, résumé shows ' + i.candidateYears + 'y' + (i.spelling ? ' · spelling: ' + esc(i.spelling) : '') + '</div>';
+  if (i.curation && i.curation.mode === 'curate') h += '<div class="ko" style="border-color:#0ea5e9;background:#f0f9ff"><b>Résumé curated for a non-technical role</b> — left off the page: ' +
+    (i.curation.omitted.length ? i.curation.omitted.map((o) => esc(o.name)).join(', ') : 'nothing') +
+    '.<br><span style="color:var(--muted)">Nothing is edited or invented; tick “Keep every project…” to show everything.</span></div>';
+  (i.knockouts || []).forEach((k) => {
+    h += '<div class="ko ' + esc(k.risk) + '"><b>' + esc(k.type) + ' (' + esc(k.risk) + ')</b> — ' + esc(k.evidence) +
+      '<br><span style="color:var(--muted)">' + esc(k.advice) + '</span></div>';
+  });
+  h += '<table class="terms">' + (i.terms || []).map((t) =>
+    '<tr><td class="t">' + esc(t.tier) + '</td><td>' + esc(t.term) + '</td><td class="st ' + (cls[t.status] || '') + '">' +
+    esc(lbl[t.status] || t.status) + '</td></tr>').join('') + '</table>';
+  if ((i.lessons || []).length) h += '<h3 style="margin-top:14px">Carried forward from earlier runs</h3><ul>' +
+    i.lessons.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>';
+  return h + '</div>';
+}
+
+/** The company dossier: verdict, what the company really does about the posting's hard filters, risks, hooks. */
+function researchHtml(r) {
+  if (!r) return '';
+  const v = r.verdict || {};
+  const tag = { yes: 'strong', conditional: 'stretch', no: 'long-shot' }[v.worthApplying] || 'stretch';
+  let h = '<div class="intel"><h3>Company research · ' + esc(r.depth) + (r.cached ? ' · cached' : '') + '</h3>';
+  if (v.worthApplying) h += '<div class="feas"><span class="tag ' + tag + '">' + esc(v.worthApplying) + '</span>' +
+    '<span class="meta" style="margin:0">' + esc(v.reasoning || '') + '</span></div>';
+  const sn = r.snapshot || {};
+  if (sn.whatTheyDo) h += '<div class="meta"><b>' + esc(sn.whatTheyDo) + '</b>' +
+    [sn.stage, sn.size, sn.hq].filter(Boolean).map((x) => '<br>' + esc(x)).join('') + '</div>';
+  (r.knockoutAnswers || []).forEach((k) => {
+    h += '<div class="ko"><b>' + esc(k.filter) + '</b><br>' + esc(k.finding) + '</div>';
+  });
+  if ((r.risks || []).length) h += '<h3 style="margin-top:12px">Risks</h3><ul>' +
+    r.risks.map((x) => '<li><b>' + esc(x.severity || '') + '</b> ' + esc(x.risk) + '</li>').join('') + '</ul>';
+  if ((r.recentSignals || []).length) h += '<h3 style="margin-top:12px">Recent signals</h3><ul>' +
+    r.recentSignals.map((x) => '<li>' + esc((x.date ? x.date + ' — ' : '') + x.signal) + '</li>').join('') + '</ul>';
+  if ((r.hooks || []).length) h += '<h3 style="margin-top:12px">Hooks for the letter</h3><ul>' +
+    r.hooks.map((x) => '<li>' + esc(x.hook) + '</li>').join('') + '</ul>';
+  const ip = r.interviewPrep || {};
+  if ((ip.questionsToAsk || []).length) h += '<h3 style="margin-top:12px">Questions worth asking them</h3><ul>' +
+    ip.questionsToAsk.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>';
+  const ver = r.verification;
+  h += '<div class="meta" style="margin-top:12px">' + (r.tracks || []).length + ' tracks · ' + r.sources + ' sources' +
+    (ver ? ' · verification: ' + ver.unverifiedFigures.length + ' unmatched figure(s), ' + ver.ungroundedSources.length + ' unmatched source(s)' : '') +
+    (r.dossierUrl ? ' · <a href="' + esc(r.dossierUrl) + '" target="_blank">open the full dossier</a>' : '') + '</div>';
+  (r.warnings || []).forEach((w) => { h += '<div class="ko">' + esc(w) + '</div>'; });
+  if (r.raw) h += '<pre style="white-space:pre-wrap;font-size:12px">' + esc(r.raw) + '</pre>';
+  return h + '</div>';
+}
+
+/** Read the posting behind the link, fill the form, and show the instant analysis. Returns true on success. */
+async function fetchFromLink() {
+  const url = $('jobUrl').value.trim();
+  if (!url) return false;
+  const btn = $('fetchBtn');
+  btn.disabled = true;
+  $('fetchNote').textContent = 'Opening the link and reading the posting…';
+  try {
+    const resp = await fetch('/api/fetch-posting', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url }),
+    });
+    const data = await resp.json();
+    if (!resp.ok) throw new Error(data.error || 'Could not read that link');
+    const p = data.posting;
+    $('company').value = p.company || $('company').value;
+    $('role').value = p.role || $('role').value;
+    if (p.location) $('location').value = p.location;
+    $('jobDesc').value = p.description;
+    const viaLabel = { 'json-ld': 'the page’s embedded job data', browser: 'the page text', 'vertex-url-context': 'Vertex AI search grounding' }[p.via] || p.via;
+    $('fetchNote').innerHTML = '✓ Read from ' + esc(viaLabel) + ' · ' + esc(p.confidence) + ' confidence · ' +
+      p.description.length + ' characters. Check the fields, then generate.' +
+      (p.warnings || []).map((w) => '<br>⚠ ' + esc(w)).join('');
+    $('result').innerHTML = intelHtml(data.intel);
+    btn.disabled = false;
+    return true;
+  } catch (err) {
+    $('fetchNote').innerHTML = '<span style="color:#b91c1c">' + esc(err.message) + '</span>';
+    btn.disabled = false;
+    return false;
+  }
+}
+$('fetchBtn').addEventListener('click', fetchFromLink);
+
+$('researchBtn').addEventListener('click', async () => {
+  const company = $('company').value.trim();
+  const role = $('role').value.trim();
+  if (!company || !role) { (company ? $('role') : $('company')).focus(); return; }
+  const btn = $('researchBtn');
+  btn.disabled = true;
+  $('result').innerHTML = '<div class="status-line"><span class="spinner"></span>Researching <b>&nbsp;' + esc(company) +
+    '&nbsp;</b> — planning the investigation, running the grounded tracks, verifying the findings…</div>';
+  try {
+    const resp = await fetch('/api/research', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ company, role, location: $('location').value, jobDesc: $('jobDesc').value,
+        depth: $('depth').value === 'off' ? 'standard' : $('depth').value }),
+    });
+    const data = await resp.json();
+    if (!resp.ok) throw new Error(data.error || 'Research failed');
+    $('result').innerHTML = intelHtml(data.intel) + researchHtml(data.research);
+  } catch (err) {
+    $('result').innerHTML = '<div class="placeholder">' + esc(err.message) + '</div>';
+  }
+  btn.disabled = false;
+});
+
+$('analyze').addEventListener('click', async () => {
+  const jobDesc = $('jobDesc').value.trim();
+  if (!jobDesc) { $('jobDesc').focus(); return; }
+  const btn = $('analyze');
+  btn.disabled = true;
+  try {
+    const resp = await fetch('/api/analyze', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ company: $('company').value.trim(), role: $('role').value.trim(), jobDesc, lang: $('lang').value }),
+    });
+    const data = await resp.json();
+    if (!resp.ok) throw new Error(data.error || 'Analysis failed');
+    $('result').innerHTML = intelHtml(data.intel);
+  } catch (err) {
+    $('result').innerHTML = '<div class="placeholder">' + esc(err.message) + '</div>';
+  }
+  btn.disabled = false;
+});
+
+function renderArtifacts(list) {
+  const withIntel = list.find((a) => a.data && a.data.intel);
+  const withResearch = list.find((a) => a.data && a.data.research);
+  $('result').innerHTML = (withIntel ? intelHtml(withIntel.data.intel) : '') +
+    (withResearch ? researchHtml(withResearch.data.research) : '') + list.map((a, i) => artifactHtml(a, i)).join('');
+  // Fill iframes via srcdoc (avoids escaping issues with the full HTML document).
+  list.forEach((a, i) => { if (a.data && a.data.html) { const f = $('frame' + i); if (f) f.srcdoc = a.data.html; } });
+}
+
+/**
+ * The reviewer's scorecard. Both pipelines end with a hostile review over a
+ * mechanical audit, so this renders the same shape for the letter and the
+ * résumé — what it scored, what a screener takes away, and which mechanical
+ * checks passed.
+ */
+function reviewHtml(r, kind) {
+  if (!r || r.score == null) return '';
+
+  const cls = (v) => (v >= 7 ? '' : v >= 5 ? ' low' : ' bad');
+  let h = '<div class="review"><div class="review-top">' +
+    '<span class="review-score">' + r.score + '<small>/100</small></span>' +
+    (r.accepted == null ? '' :
+      '<span class="badge ' + (r.accepted ? 'yes' : 'no') + '">' +
+      esc(r.acceptedLabel) + ': ' + (r.accepted ? 'yes' : 'no') + '</span>') +
+    (r.verdict ? '<span class="verdict">' + esc(r.verdict) + '</span>' : '') +
+    '</div>';
+
+  if (r.fitScore != null)
+    h += '<div class="verdict">Honest fit before rewriting: <b>' + r.fitScore + '/100</b>' +
+         (r.fitVerdict ? ' — ' + esc(r.fitVerdict) : '') + '</div>';
+
+  if (r.takeaway && r.takeaway !== r.verdict)
+    h += '<div class="takeaway">“' + esc(r.takeaway) + '”</div>';
+
+  if (r.dimensions && r.dimensions.length)
+    h += '<div class="dims">' + r.dimensions.map((d) =>
+      '<div class="dim"><span class="nm">' + esc(d.label) + '</span>' +
+      '<span class="meter"><i class="' + cls(d.value).trim() + '" style="width:' + (d.value * 10) + '%"></i></span>' +
+      '<span class="vl">' + d.value + '/10</span></div>').join('') + '</div>';
+
+  if (r.metrics && r.metrics.length)
+    h += '<div class="metrics">' + r.metrics.map((m) =>
+      '<span class="metric ' + (m.ok ? 'ok' : 'warn') + '"><b>' + esc(m.label) + ':</b> ' +
+      esc(m.value) + '</span>').join('') + '</div>';
+
+  // Résumé only: what the fit stage refused to claim, and what to prepare for.
+  if (kind === 'resume' && r.notClaimed && r.notClaimed.length)
+    h += '<div class="notelist"><h4>Asked for, but not claimed (your résumé doesn’t support it)</h4><ul>' +
+      r.notClaimed.map((k) => '<li>' + esc(k) + '</li>').join('') + '</ul></div>';
+  if (kind === 'resume' && r.gaps && r.gaps.length)
+    h += '<div class="notelist"><h4>Expect to be asked about</h4><ul>' +
+      r.gaps.map((g) => '<li>' + esc(g) + '</li>').join('') + '</ul></div>';
+
+  if (r.notes && r.notes.length)
+    h += '<div class="notelist"><h4>Reviewer’s remaining notes</h4><ul>' +
+      r.notes.map((n) => '<li><span class="sev ' + esc(n.severity) + '">' + esc(n.severity) +
+        '</span> — ' + esc(n.issue) + '</li>').join('') + '</ul></div>';
+
+  if (r.passes > 1)
+    h += '<div class="verdict" style="margin-top:10px">Rewritten ' + (r.passes - 1) +
+         ' time' + (r.passes - 1 === 1 ? '' : 's') + ' to clear the bar.</div>';
+
+  return h + '</div>';
+}
+
+function artifactHtml(a, i) {
+  let h = '<div class="artifact"><div class="artifact-h"><span class="ico">' + a.icon + '</span>' + a.title + '</div>';
+
+  if (a.error)
+    return h + '<div class="banner err"><b>Could not generate this.</b><br>' + esc(a.error) + '</div></div>';
+
+  const d = a.data;
+  if (d.researchError)
+    h += '<div class="banner warn">Live research was unavailable (' + esc(d.researchError) +
+         '). Written from your résumé and the job description.</div>';
+  if (d.resumeFallback)
+    h += '<div class="banner warn">No <code>resume-' + esc(d.resumeFallback) +
+         '.json</code> found — used the English résumé as the source.</div>';
+  (d.warnings || []).forEach((w) => { h += '<div class="banner warn">' + esc(w) + '</div>'; });
+
+  h += reviewHtml(d.review, a.kind);
+
+  h += '<div class="actions">' +
+    '<a class="action primary" href="' + d.pdfUrl + '" download>⬇ Download PDF</a>' +
+    '<a class="action ghost" href="' + d.pdfUrl + '" target="_blank">Open PDF</a>' +
+    (d.notesUrl ? '<a class="action ghost" href="' + d.notesUrl + '" target="_blank">' +
+       (a.kind === 'resume' ? 'Tailoring notes' : 'Research notes') + '</a>' : '') +
+    (d.jsonUrl ? '<a class="action ghost" href="' + d.jsonUrl + '" target="_blank">JSON</a>' : '') +
+    '</div>';
+
+  h += '<iframe class="preview-frame" id="frame' + i + '"></iframe>';
+
+  // Résumé: list what was tailored. Cover letter: list the cited sources.
+  if (a.kind === 'resume' && d.changes && d.changes.length) {
+    h += '<div class="sources"><h3>What was tailored</h3><ol>' +
+      d.changes.map((c) => '<li>' + esc(c) + '</li>').join('') + '</ol></div>';
+  }
+  if (a.kind === 'cover' && d.sources && d.sources.length) {
+    h += '<div class="sources"><h3>Sources (' + d.sources.length + ')</h3><ol>' +
+      d.sources.map((s) => '<li><a href="' + esc(s.uri) + '" target="_blank" rel="noopener">' +
+        esc(s.title) + '</a></li>').join('') + '</ol>';
+    if (d.queries && d.queries.length)
+      h += '<div class="chips">' + d.queries.map((q) => '<span class="chip">🔎 ' + esc(q) + '</span>').join('') + '</div>';
+    h += '</div>';
+  }
+
+  return h + '</div>';
+}
+</script>
+</body>
+</html>

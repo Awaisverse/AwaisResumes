@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="{{#if meta.lang}}{{meta.lang}}{{else}}en{{/if}}" dir="{{#if meta.dir}}{{meta.dir}}{{else}}ltr{{/if}}">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{{personal.name}} – Cover Letter</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap');
+
+/* ── Tokens (identical to resume.hbs so the letter matches the resume) ── */
+:root {
+  --dark:    #0f172a;
+  --mid:     #1e293b;
+  --sky:     #0ea5e9;
+  --text:    #334155;
+  --muted:   #64748b;
+  --light:   #94a3b8;
+  --border:  #e2e8f0;
+  --subtle:  #f8fafc;
+  --white:   #ffffff;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', 'Segoe UI', system-ui, Arial, sans-serif;
+  font-size: 10pt;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page { width: 100%; }
+
+/* ═══════════════════════════════════════
+   LETTER BODY
+   No letterhead: this is a plain business letter, not the resume header
+   pasted onto a letter. Left-aligned prose, ATS-friendly — no tables,
+   columns or graphics. The sender is identified by the signature block.
+═══════════════════════════════════════ */
+.letter { padding: 46px 52px 48px; }
+
+.letter-date {
+  text-align: right;
+  font-size: 9.5pt;
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+
+.letter-recipient {
+  font-size: 9.5pt;
+  color: var(--text);
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+.letter-recipient .r-name    { font-weight: 700; color: var(--dark); display: block; }
+.letter-recipient .r-title   { display: block; }
+.letter-recipient .r-company { font-weight: 600; color: var(--sky); display: block; }
+.letter-recipient .r-loc     { display: block; }
+
+.letter-subject {
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 18px;
+}
+
+.letter-greeting { margin-bottom: 13px; }
+
+.letter-para {
+  text-align: left;
+  margin-bottom: 13px;
+  color: #475569;
+}
+
+.letter-signoff { margin-top: 20px; }
+
+.letter-signature {
+  font-weight: 700;
+  color: var(--dark);
+  margin-top: 2px;
+}
+
+/* ═══════════════════════════════════════
+   RIGHT-TO-LEFT (Arabic)
+═══════════════════════════════════════ */
+html[dir="rtl"] body {
+  font-family: 'Noto Naskh Arabic', 'Inter', 'Segoe UI', system-ui, Arial, sans-serif;
+}
+[dir="rtl"] .letter-date { text-align: right; }
+[dir="rtl"] .letter-para { text-align: right; }
+
+/* ═══════════════════════════════════════
+   SINGLE CONTINUOUS PAGE (no pagination)
+   Height is sized to content in generate.js → one clean page.
+═══════════════════════════════════════ */
+@page { margin: 0; }
+
+@media print {
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 100%; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- ══════════════ LETTER ══════════════ -->
+<div class="letter">
+
+  {{#if letter.date}}<div class="letter-date">{{letter.date}}</div>{{/if}}
+
+  {{#if letter.recipient}}
+  <div class="letter-recipient">
+    {{#if letter.recipient.name}}<span class="r-name">{{letter.recipient.name}}</span>{{/if}}
+    {{#if letter.recipient.title}}<span class="r-title">{{letter.recipient.title}}</span>{{/if}}
+    {{#if letter.recipient.company}}<span class="r-company">{{letter.recipient.company}}</span>{{/if}}
+    {{#if letter.recipient.location}}<span class="r-loc">{{letter.recipient.location}}</span>{{/if}}
+  </div>
+  {{/if}}
+
+  {{#if letter.subject}}<div class="letter-subject">{{letter.subject}}</div>{{/if}}
+
+  {{#if letter.greeting}}<p class="letter-greeting">{{letter.greeting}}</p>{{/if}}
+
+  {{#each letter.paragraphs}}
+  <p class="letter-para">{{this}}</p>
+  {{/each}}
+
+  <div class="letter-signoff">
+    <div>{{letter.signoff}}</div>
+    <div class="letter-signature">{{letter.signatureName}}</div>
+  </div>
+
+</div>
+</div>
+</body>
+</html>

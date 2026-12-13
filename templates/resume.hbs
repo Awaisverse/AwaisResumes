@@ -514,6 +514,26 @@ html[dir="rtl"] body,
   </section>
   {{/if}}
 
+  <!-- LANGUAGES (optional) -->
+  {{#if languages.length}}
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">{{t "languages"}}</span>
+      <hr class="section-line" />
+    </div>
+    {{#each languages}}
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">{{language}}{{#if level}} — {{level}}{{/if}}</div>
+        {{#if evidence}}<div class="cert-issuer-row"><span class="cert-issuer">{{evidence}}</span></div>{{/if}}
+      </div>
+      {{#if date}}<div class="cert-right"><div class="cert-date">{{date}}</div></div>{{/if}}
+    </div>
+    {{/each}}
+  </section>
+  {{/if}}
+
   <!-- TECHNICAL SKILLS -->
   {{#if skills.length}}
   <section class="section">
