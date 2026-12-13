@@ -19,6 +19,7 @@ const DEFAULT_LABELS = {
   skills: 'Technical Skills',
   projects: 'Key Projects',
   certifications: 'Certifications',
+  languages: 'Languages',
 };
 
 // {{t "summary"}} → meta.labels.summary, else English default, else the key.

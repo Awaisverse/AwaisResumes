@@ -20,11 +20,11 @@
     "availability": "متاح للعمل عن بُعد · GMT+5",
     "linkedin": {
       "label": "LinkedIn",
-      "url": "https://linkedin.com/in/awaisverse"
+      "url": "https://linkedin.com/in/awaisakram7869"
     },
     "github": {
       "label": "GitHub",
-      "url": "https://github.com/awaisverse"
+      "url": "https://github.com/Awaisverse"
     }
   },
   "summary": "مهندس برمجيات حاصل على معدل تراكمي 3.51 من 4 ويتمتع بخبرة مهنية فعّالة تشمل أتمتة الذكاء الاصطناعي وتطوير الويب المتكامل (Full-Stack) وعلم البيانات. أعمل حاليًا على هندسة أنظمة أتمتة مدعومة بالذكاء الاصطناعي تعمل على تحسين سير عمل المبيعات ودمج روبوتات المحادثة الذكية وتبسيط العمليات التجارية من خلال معماريات ذكاء اصطناعي متعددة الوكلاء باستخدام واجهة Claude API وبروتوكول MCP. سبق لي بناء مسارات تعلّم آلي بصفتي متدربًا في علم البيانات لدى Programmers Force. حاصل على شهادات في Claude Code وModel Context Protocol وأنظمة الذكاء الاصطناعي الوكيلة. أمتلك خبرة في سير العمل غير المتزامن القائم على العمل عن بُعد والتعاون عبر المناطق الزمنية المختلفة. أبحث عن فرص عمل عن بُعد في أوروبا أو على المستوى العالمي لبناء منتجات قابلة للتوسّع ومدعومة بالذكاء الاصطناعي ضمن فرق هندسية عالية الأداء.",
@@ -59,7 +59,7 @@
       "company": "Sky Engineering Cotex (Pvt.) Ltd.",
       "location": "غوجرات، باكستان",
       "startDate": "يوليو 2023",
-      "endDate": "أكتوبر 2023",
+      "endDate": "ديسمبر 2025",
       "bullets": [
         "تطوير وصيانة الموقع الإلكتروني الرسمي للشركة مع ضمان أداء كامل وتجربة مستخدم مثالية",
         "تحسين أنظمة التوثيق بما يعزّز الدقة وسهولة الوصول لأصحاب المصلحة",
@@ -75,13 +75,6 @@
       "startDate": "مارس 2021",
       "endDate": "يوليو 2025",
       "detail": "المعدل التراكمي: 3.51/4.0"
-    },
-    {
-      "degree": "الشهادة الثانوية (FSc)",
-      "institution": "Punjab College, Gujrat",
-      "startDate": "أغسطس 2018",
-      "endDate": "أكتوبر 2020",
-      "detail": "التقدير: A"
     }
   ],
   "skills": [
@@ -132,7 +125,7 @@
     {
       "name": "Priority Engine",
       "tagline": "من HubSpot CRM إلى تحديد أولويات المهام بالذكاء الاصطناعي ثم أتمتة Slack",
-      "url": "https://github.com/awaisverse/priortizeAI1",
+      "url": "https://github.com/Awaisverse/priortizeAI1",
       "bullets": [
         "هندسة نظام أتمتة يُفعَّل عند بدء المناوبة يستخرج بيانات HubSpot CRM ويقيّم مدى إلحاح المهام لإنشاء قوائم أولويات يومية مرتّبة بالذكاء الاصطناعي",
         "دمج واجهة HubSpot API وSlack لتسليم ملخصات مهام مخصّصة ومرتّبة حسب الأولوية للموظفين تلقائيًا عند بداية كل مناوبة",
@@ -152,7 +145,7 @@
     {
       "name": "InDriveClone",
       "tagline": "تطبيق لطلب سيارات الأجرة",
-      "url": "https://github.com/awaisverse/InDriveClone",
+      "url": "https://github.com/Awaisverse/InDriveClone",
       "bullets": [
         "تطوير تطبيق جوّال متكامل لطلب سيارات الأجرة باستخدام React Native وإطار عمل Expo",
         "دمج Supabase لخدمات الخلفية والمصادقة وعمليات قاعدة البيانات في الوقت الفعلي",
@@ -172,7 +165,7 @@
     {
       "name": "MNIST CNN Model Training",
       "tagline": "مشروع تعلّم عميق",
-      "url": "https://github.com/awaisverse/mnist-cnn",
+      "url": "https://github.com/Awaisverse/mnist-cnn",
       "bullets": [
         "تنفيذ شبكة عصبية التفافية (CNN) للتعرّف على الأرقام المكتوبة بخط اليد باستخدام مجموعة بيانات MNIST",
         "تحقيق دقة عالية في تصنيف الأرقام من خلال معمارية CNN محسّنة وضبط المعاملات الفائقة"
@@ -180,6 +173,13 @@
     }
   ],
   "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect – Professional (SAP-C02): Exam Preparation Course",
+      "issuer": "Udemy — Neal Davis, Digital Cloud Training · 22.5 hours",
+      "startDate": null,
+      "endDate": "نوفمبر 2026",
+      "url": "https://ude.my/UC-b57e17f7-a248-4be7-9e3f-871887b2ae5e"
+    },
     {
       "name": "Claude Code 101",
       "issuer": "Anthropic",

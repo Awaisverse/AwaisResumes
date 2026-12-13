@@ -20,11 +20,11 @@
     "availability": "Disponible para teletrabajo · GMT+5",
     "linkedin": {
       "label": "LinkedIn",
-      "url": "https://linkedin.com/in/awaisverse"
+      "url": "https://linkedin.com/in/awaisakram7869"
     },
     "github": {
       "label": "GitHub",
-      "url": "https://github.com/awaisverse"
+      "url": "https://github.com/Awaisverse"
     }
   },
   "summary": "Ingeniero de software con un promedio de 3,51/4 y experiencia profesional activa que abarca la automatización con IA, el desarrollo full-stack y la ciencia de datos. Actualmente desarrollo sistemas de automatización impulsados por IA que optimizan los flujos de trabajo de ventas, integran chatbots inteligentes y agilizan las operaciones empresariales mediante arquitecturas de IA multiagente basadas en la API de Claude y el MCP. Anteriormente construí pipelines de machine learning como becario en ciencia de datos en Programmers Force. Certificado en Claude Code, Model Context Protocol y sistemas de IA agéntica. Con experiencia en flujos de trabajo asíncronos, centrados en el trabajo remoto, y en la colaboración entre zonas horarias. Busco oportunidades de teletrabajo en Europa o a nivel global para crear productos escalables impulsados por IA dentro de equipos de ingeniería de alto rendimiento.",
@@ -59,7 +59,7 @@
       "company": "Sky Engineering Cotex (Pvt.) Ltd.",
       "location": "Gujrat, Pakistán",
       "startDate": "jul. 2023",
-      "endDate": "oct. 2023",
+      "endDate": "dic. 2025",
       "bullets": [
         "Desarrollo y mantenimiento del sitio web oficial de la empresa, garantizando una funcionalidad total y una experiencia de usuario óptima",
         "Mejora de los sistemas de documentación, aumentando la precisión y la accesibilidad para las partes interesadas",
@@ -75,13 +75,6 @@
       "startDate": "mar. 2021",
       "endDate": "jul. 2025",
       "detail": "Promedio: 3,51/4,0"
-    },
-    {
-      "degree": "Bachillerato (FSc)",
-      "institution": "Punjab College, Gujrat",
-      "startDate": "ago. 2018",
-      "endDate": "oct. 2020",
-      "detail": "Calificación: A"
     }
   ],
   "skills": [
@@ -132,7 +125,7 @@
     {
       "name": "Priority Engine",
       "tagline": "CRM de HubSpot → Priorización de tareas con IA → Automatización en Slack",
-      "url": "https://github.com/awaisverse/priortizeAI1",
+      "url": "https://github.com/Awaisverse/priortizeAI1",
       "bullets": [
         "Desarrollo de un sistema de automatización activado al inicio del turno que extrae datos del CRM de HubSpot y evalúa la urgencia de las tareas para generar listas de prioridades diarias clasificadas por IA",
         "Integración de la API de HubSpot y Slack para entregar automáticamente a los empleados informes de tareas personalizados y ordenados por prioridad al comienzo de cada turno",
@@ -152,7 +145,7 @@
     {
       "name": "InDriveClone",
       "tagline": "Aplicación de transporte privado",
-      "url": "https://github.com/awaisverse/InDriveClone",
+      "url": "https://github.com/Awaisverse/InDriveClone",
       "bullets": [
         "Desarrollo de una aplicación móvil full-stack de transporte privado con React Native y el framework Expo",
         "Integración de Supabase para los servicios de backend, la autenticación y las operaciones de base de datos en tiempo real",
@@ -172,7 +165,7 @@
     {
       "name": "MNIST CNN Model Training",
       "tagline": "Proyecto de aprendizaje profundo",
-      "url": "https://github.com/awaisverse/mnist-cnn",
+      "url": "https://github.com/Awaisverse/mnist-cnn",
       "bullets": [
         "Implementación de una red neuronal convolucional (CNN) para el reconocimiento de dígitos manuscritos con el conjunto de datos MNIST",
         "Obtención de una alta precisión en la clasificación de dígitos mediante una arquitectura CNN optimizada y el ajuste de hiperparámetros"
@@ -180,6 +173,13 @@
     }
   ],
   "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect – Professional (SAP-C02): Exam Preparation Course",
+      "issuer": "Udemy — Neal Davis, Digital Cloud Training · 22.5 hours",
+      "startDate": null,
+      "endDate": "nov. 2026",
+      "url": "https://ude.my/UC-b57e17f7-a248-4be7-9e3f-871887b2ae5e"
+    },
     {
       "name": "Claude Code 101",
       "issuer": "Anthropic",

@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>M. AWAIS AKRAM – Resume</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap');
+
+/* ── Tokens ── */
+:root {
+  --dark:    #0f172a;
+  --mid:     #1e293b;
+  --sky:     #0ea5e9;
+  --text:    #1e293b;
+  --muted:   #475569;
+  --light:   #64748b;
+  --border:  #e2e8f0;
+  --subtle:  #f8fafc;
+  --white:   #ffffff;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', 'Segoe UI', system-ui, Arial, sans-serif;
+  font-size: 11.5pt;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page { width: 100%; }
+
+/* ═══════════════════════════════════════
+   HEADER – clean white, no background
+═══════════════════════════════════════ */
+.header {
+  padding: 26px 52px 18px;
+  text-align: center;
+  border-bottom: 1.5px solid var(--border);
+}
+
+.header-name {
+  font-size: 27.5pt;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--dark);
+  line-height: 1.1;
+}
+
+.header-title {
+  font-size: 12pt;
+  font-weight: 500;
+  color: var(--sky);
+  margin-top: 4px;
+  letter-spacing: 0.8px;
+}
+
+.header-contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10pt;
+  color: var(--muted);
+}
+
+/* email is a clickable Gmail-compose link, but stays visually
+   uniform with the rest of the contact row (no blue, no underline) */
+a.contact-email {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.contact-sep {
+  color: var(--light);
+  font-size: 10pt;
+}
+
+.header-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-top: 6px;
+}
+
+.header-links a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10pt;
+  font-weight: 500;
+  color: var(--sky);
+  text-decoration: none;
+}
+
+.link-sep { color: var(--light); font-size: 10pt; }
+
+.header-avail {
+  font-size: 9pt;
+  color: var(--light);
+  margin-top: 6px;
+  letter-spacing: 0.3px;
+}
+
+/* ═══════════════════════════════════════
+   BODY
+═══════════════════════════════════════ */
+.body { padding: 20px 52px 36px; }
+
+/* ═══════════════════════════════════════
+   SECTIONS
+═══════════════════════════════════════ */
+.section { margin-top: 17px; }
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 9px;
+}
+
+.section-accent {
+  width: 22px;
+  height: 2px;
+  background: var(--sky);
+  border-radius: 1px;
+  flex-shrink: 0;
+}
+
+.section-title {
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+  color: var(--dark);
+  white-space: nowrap;
+}
+
+.section-line {
+  flex: 1;
+  border: none;
+  border-top: 1px solid var(--border);
+}
+
+/* ═══════════════════════════════════════
+   SUMMARY
+═══════════════════════════════════════ */
+.summary-text {
+  font-size: 11pt;
+  color: #475569;
+  line-height: 1.7;
+}
+
+/* ═══════════════════════════════════════
+   EXPERIENCE / EDUCATION
+═══════════════════════════════════════ */
+.entry {
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.entry:last-child  { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+.entry-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.entry-left  { flex: 1; min-width: 0; }
+.entry-right { text-align: right; flex-shrink: 0; }
+
+.entry-role {
+  font-size: 12pt;
+  font-weight: 700;
+  color: var(--dark);
+  line-height: 1.3;
+}
+
+.entry-company {
+  font-size: 11pt;
+  font-weight: 600;
+  color: var(--sky);
+  margin-top: 1px;
+}
+
+.entry-meta {
+  font-size: 9.5pt;
+  color: var(--muted);
+  margin-top: 1px;
+}
+
+.entry-date {
+  font-size: 10pt;
+  font-weight: 600;
+  color: var(--mid);
+  white-space: nowrap;
+}
+
+/* ── Bullets ── */
+ul.bullets {
+  margin-top: 6px;
+  padding-left: 0;
+  list-style: none;
+}
+
+ul.bullets li {
+  font-size: 11pt;
+  color: var(--text);
+  margin-bottom: 3px;
+  padding-left: 14px;
+  position: relative;
+  line-height: 1.5;
+}
+
+ul.bullets li::before {
+  content: '–';
+  position: absolute;
+  left: 0;
+  color: var(--sky);
+  font-weight: 600;
+}
+
+/* ═══════════════════════════════════════
+   TECHNICAL SKILLS – plain grid, no decorations
+═══════════════════════════════════════ */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 40px;
+}
+
+.skill-category {
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 1px;
+}
+
+.skill-items {
+  font-size: 9.5pt;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* ═══════════════════════════════════════
+   PROJECTS
+═══════════════════════════════════════ */
+.project {
+  margin-bottom: 11px;
+  padding-bottom: 11px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.project:last-child  { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+.project-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.project-title-left {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.project-name {
+  font-size: 11.5pt;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.project-sep {
+  color: var(--light);
+  margin: 0 5px;
+  font-weight: 300;
+}
+
+.project-tagline {
+  font-size: 11pt;
+  color: var(--muted);
+}
+
+/* plain arrow link – no button, no background */
+.project-link {
+  font-size: 11pt;
+  color: var(--sky);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+/* ═══════════════════════════════════════
+   CERTIFICATIONS
+═══════════════════════════════════════ */
+.cert {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.cert:last-child  { border-bottom: none; }
+
+.cert-left  { flex: 1; min-width: 0; }
+.cert-right { text-align: right; flex-shrink: 0; }
+
+.cert-name {
+  font-size: 11.5pt;
+  font-weight: 700;
+  color: var(--dark);
+  line-height: 1.3;
+}
+
+.cert-issuer-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 2px;
+  flex-wrap: wrap;
+}
+
+.cert-issuer {
+  font-size: 10pt;
+  color: var(--muted);
+}
+
+/* bare link icon – no button, no border */
+.cert-link {
+  font-size: 11pt;
+  color: var(--sky);
+  text-decoration: none;
+  line-height: 1;
+}
+
+.cert-date {
+  font-size: 9.5pt;
+  font-weight: 600;
+  color: var(--mid);
+  white-space: nowrap;
+}
+
+/* ═══════════════════════════════════════
+   RIGHT-TO-LEFT (Arabic)
+   dir="rtl" on <html> (single-lang file) or .lang-pane
+   (switchable file) flips text flow + flex rows automatically;
+   these rules fix the few things direction alone doesn't.
+═══════════════════════════════════════ */
+html[dir="rtl"] body,
+.lang-pane[dir="rtl"] {
+  font-family: 'Noto Naskh Arabic', 'Inter', 'Segoe UI', system-ui, Arial, sans-serif;
+}
+[dir="rtl"] .entry-right { text-align: left; }
+[dir="rtl"] .cert-right  { text-align: left; }
+[dir="rtl"] ul.bullets li { padding-left: 0; padding-right: 14px; }
+[dir="rtl"] ul.bullets li::before { left: auto; right: 0; }
+
+/* ═══════════════════════════════════════
+   SINGLE CONTINUOUS PAGE (no pagination)
+   The PDF height is sized to the full content in generate.js,
+   so the document renders as one long scrollable page with no
+   page breaks. Margin 0 here — the header/body padding owns
+   the whitespace around the edges.
+═══════════════════════════════════════ */
+@page { size: A4; }
+.project, .cert, .skill-cell, .entry-top, ul.bullets li { break-inside: avoid; page-break-inside: avoid; }
+.entry-top { break-after: avoid; page-break-after: avoid; }
+.section-heading { break-after: avoid; page-break-after: avoid; }
+
+@media print {
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 100%; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- ══════════════ HEADER ══════════════ -->
+<header class="header">
+  <div class="header-name">M. AWAIS AKRAM</div>
+  <div class="header-title">مهندس أتمتة الذكاء الاصطناعي  ·  مهندس برمجيات</div>
+
+  <div class="header-contact">
+    <span class="contact-item">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+      </svg>
+      لاهور، باكستان
+    </span>
+    <span class="contact-sep">·</span>
+    <span class="contact-item">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.49 12 19.79 19.79 0 0 1 1.35 3.38 2 2 0 0 1 3.18 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      +92 307 3951 686
+    </span>
+    <span class="contact-sep">·</span>
+    <a class="contact-item contact-email" href="https://mail.google.com/mail/?view=cm&fs=1&to=awaisverse@gmail.com" target="_blank">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+      </svg>
+      awaisverse@gmail.com
+    </a>
+  </div>
+
+  <div class="header-links">
+    <a href="https://linkedin.com/in/awaisakram7869" target="_blank">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="#0ea5e9">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+        <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+      </svg>
+      LinkedIn
+    </a>
+    <span class="link-sep">·</span>
+    <a href="https://github.com/Awaisverse" target="_blank">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="#0ea5e9">
+        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+      </svg>
+      GitHub
+    </a>
+  </div>
+
+  <div class="header-avail">متاح للعمل عن بُعد · GMT+5</div>
+</header>
+
+<!-- ══════════════ BODY ══════════════ -->
+<div class="body">
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">الملخص المهني</span>
+      <hr class="section-line" />
+    </div>
+    <p class="summary-text">مهندس برمجيات حاصل على معدل تراكمي 3.51 من 4 ويتمتع بخبرة مهنية فعّالة تشمل أتمتة الذكاء الاصطناعي وتطوير الويب المتكامل (Full-Stack) وعلم البيانات. أعمل حاليًا على هندسة أنظمة أتمتة مدعومة بالذكاء الاصطناعي تعمل على تحسين سير عمل المبيعات ودمج روبوتات المحادثة الذكية وتبسيط العمليات التجارية من خلال معماريات ذكاء اصطناعي متعددة الوكلاء باستخدام واجهة Claude API وبروتوكول MCP. سبق لي بناء مسارات تعلّم آلي بصفتي متدربًا في علم البيانات لدى Programmers Force. حاصل على شهادات في Claude Code وModel Context Protocol وأنظمة الذكاء الاصطناعي الوكيلة. أمتلك خبرة في سير العمل غير المتزامن القائم على العمل عن بُعد والتعاون عبر المناطق الزمنية المختلفة. أبحث عن فرص عمل عن بُعد في أوروبا أو على المستوى العالمي لبناء منتجات قابلة للتوسّع ومدعومة بالذكاء الاصطناعي ضمن فرق هندسية عالية الأداء.</p>
+  </section>
+
+  <!-- PROFESSIONAL EXPERIENCE -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">الخبرة المهنية</span>
+      <hr class="section-line" />
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">مهندس أتمتة الذكاء الاصطناعي</div>
+          <div class="entry-company">Programmers Force</div>
+          <div class="entry-meta">لاهور، البنجاب، باكستان</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">يونيو 2026 – حتى الآن</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>بناء مسارات أتمتة بالذكاء الاصطناعي تعمل على تحسين سير عمل المبيعات والعمليات التجارية باستخدام واجهة Claude API والمعماريات متعددة الوكلاء وبروتوكول MCP</li><li>تطوير روبوتات محادثة ذكية ووكلاء أذكياء لتتبّع أدلة العملاء بشكل مستقل وإيصال رسائل منظّمة إليهم</li><li>هندسة عمليات تكامل مع HubSpot وSlack لتحديد أولويات المهام في الوقت الفعلي استنادًا إلى نظام إدارة علاقات العملاء (CRM) وإرسال ملخصات للموظفين عند بدء مناوبتهم</li><li>أتمتة عمليات تأهيل العملاء المحتملين باستخدام وكلاء استخراج بيانات الويب المدعومين بنماذج اللغة الكبيرة (LLM) التي تُنتج تقارير ذكاء مبيعات دون أي تدخّل يدوي</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">متدرب في علم البيانات</div>
+          <div class="entry-company">Programmers Force</div>
+          <div class="entry-meta">لاهور، البنجاب، باكستان</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">يناير 2026 – يونيو 2026</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>تنظيف البيانات والتحليل الاستكشافي للبيانات والتصوير المرئي باستخدام Python وPandas وNumPy وMatplotlib وSeaborn</li><li>بناء وتقييم نماذج تعلّم آلي باستخدام Scikit-learn لتقديم حلول قائمة على البيانات</li><li>التعاون مع كبار علماء البيانات لتصميم وتسليم مسارات تعلّم آلي متكاملة من البداية إلى النهاية</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">مطور ويب</div>
+          <div class="entry-company">Sky Engineering Cotex (Pvt.) Ltd.</div>
+          <div class="entry-meta">غوجرات، باكستان</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">يوليو 2023 – ديسمبر 2025</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>تطوير وصيانة الموقع الإلكتروني الرسمي للشركة مع ضمان أداء كامل وتجربة مستخدم مثالية</li><li>تحسين أنظمة التوثيق بما يعزّز الدقة وسهولة الوصول لأصحاب المصلحة</li><li>تبسيط تنظيم السجلات المالية مما قلّل من وقت معالجة التدقيق</li><li>تعزيز الحضور الرقمي للشركة من خلال جهود تطوير مخصّصة</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">التعليم</span>
+      <hr class="section-line" />
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">بكالوريوس هندسة البرمجيات</div>
+          <div class="entry-company">University of Central Punjab</div>
+          <div class="entry-meta">المعدل التراكمي: 3.51/4.0</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">مارس 2021 – يوليو 2025</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGES (optional) -->
+
+  <!-- TECHNICAL SKILLS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">المهارات التقنية</span>
+      <hr class="section-line" />
+    </div>
+    <div class="skills-grid">
+      <div class="skill-cell">
+        <div class="skill-category">الذكاء الاصطناعي والأتمتة</div>
+        <div class="skill-items">Claude API, Model Context Protocol (MCP), Multi-Agent Systems, Agentic Pipelines, LLM Integration, OpenAI API, Web Scraping &amp; Automation</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">الحوسبة السحابية والبنية التحتية</div>
+        <div class="skill-items">AWS Solutions Architect Professional, Microservices Architecture, Docker, Event-Driven Systems</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">تطوير الويب المتكامل (Full-Stack)</div>
+        <div class="skill-items">MERN Stack (MongoDB, Express.js, React, Node.js), Next.js, TypeScript</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">تقنيات الواجهة الأمامية</div>
+        <div class="skill-items">React (Advanced), Redux Toolkit, Context API, React Query, Tailwind CSS</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">الخلفية وواجهات البرمجة (APIs)</div>
+        <div class="skill-items">RESTful APIs, GraphQL, JWT Authentication, HubSpot API, Slack API, Python (FastAPI), Go (Gin)</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">قواعد البيانات والتخزين</div>
+        <div class="skill-items">MongoDB, PostgreSQL, Redis, AWS S3, Database Design &amp; Optimization</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">DevOps والأدوات</div>
+        <div class="skill-items">Azure DevOps, JIRA, Git, CI/CD Pipelines, Kafka/Redpanda</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">علم البيانات والتعلّم الآلي</div>
+        <div class="skill-items">Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn, Jupyter</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY PROJECTS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">المشاريع الرئيسية</span>
+      <hr class="section-line" />
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">AI Discovery Call Agent</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">وكيل مستقل لاستخبارات العملاء المحتملين وإحاطات المبيعات</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>بناء وكيل ذكاء اصطناعي مستقل يقوم باستخراج وتحليل مواقع الشركات المحتملة لإنشاء ملخصات استخباراتية قبل المكالمة لفرق المبيعات</li><li>إلغاء البحث اليدوي عن العملاء المحتملين من خلال إنتاج نقاط اكتشاف منظّمة ورؤى عن الشركة وأسئلة متابعة مخصّصة لكل عميل محتمل دون أي تدخّل بشري</li><li>تنفيذ مسار استخراج بيانات ويب متعدد المراحل مع تلخيص قائم على نماذج اللغة الكبيرة لتقديم استخبارات مبيعات قابلة للتنفيذ وجاهزة للاجتماعات عند الطلب</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">Priority Engine</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">من HubSpot CRM إلى تحديد أولويات المهام بالذكاء الاصطناعي ثم أتمتة Slack</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/priortizeAI1" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>هندسة نظام أتمتة يُفعَّل عند بدء المناوبة يستخرج بيانات HubSpot CRM ويقيّم مدى إلحاح المهام لإنشاء قوائم أولويات يومية مرتّبة بالذكاء الاصطناعي</li><li>دمج واجهة HubSpot API وSlack لتسليم ملخصات مهام مخصّصة ومرتّبة حسب الأولوية للموظفين تلقائيًا عند بداية كل مناوبة</li><li>تطبيق تحليل قائم على معالجة اللغة الطبيعية (NLP) على البيانات الوصفية للمهام لإبراز العناصر عالية التأثير والحسّاسة زمنيًا وتوجيه الإجراءات الحرجة إلى الأشخاص المناسبين</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">SportswearXpress</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">منصة ملابس رياضية مخصّصة مدعومة بالذكاء الاصطناعي</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>تطوير منصة شاملة مع إرشادات تصميم بالذكاء الاصطناعي في الوقت الفعلي وخوارزميات تسعير ديناميكية</li><li>دمج خاصية الدردشة المباشرة التي تربط المستخدمين بالموردين لتواصل سلس</li><li>قيادة تطوير الفريق وتقديم عرض ختامي ناجح</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">InDriveClone</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">تطبيق لطلب سيارات الأجرة</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/InDriveClone" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>تطوير تطبيق جوّال متكامل لطلب سيارات الأجرة باستخدام React Native وإطار عمل Expo</li><li>دمج Supabase لخدمات الخلفية والمصادقة وعمليات قاعدة البيانات في الوقت الفعلي</li><li>تنفيذ Redis للتخزين المؤقت وإدارة الجلسات؛ وبناء ميزات تتبّع الموقع في الوقت الفعلي ومطابقة الرحلات</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">TraceMate</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">منصة للإبلاغ عن الأشخاص المفقودين</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>بناء نظام للتعرّف على الوجه مدعوم بالذكاء الاصطناعي مع إمكانات بحث قائمة على الموقع</li><li>تنفيذ تنبيهات مجتمعية في الوقت الفعلي وأدوات لتنسيق المتطوعين</li><li>إنشاء وحدات شاملة لإدارة البلاغات وإشعارات الطوارئ</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">MNIST CNN Model Training</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">مشروع تعلّم عميق</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/mnist-cnn" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>تنفيذ شبكة عصبية التفافية (CNN) للتعرّف على الأرقام المكتوبة بخط اليد باستخدام مجموعة بيانات MNIST</li><li>تحقيق دقة عالية في تصنيف الأرقام من خلال معمارية CNN محسّنة وضبط المعاملات الفائقة</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">الشهادات</span>
+      <hr class="section-line" />
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">AWS Certified Solutions Architect – Professional (SAP-C02): Exam Preparation Course</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy — Neal Davis, Digital Cloud Training · 22.5 hours</span>
+          <a class="cert-link" href="https://ude.my/UC-b57e17f7-a248-4be7-9e3f-871887b2ae5e" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">نوفمبر 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Claude Code 101</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">يونيو 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Introduction to Model Context Protocol (MCP)</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">يونيو 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Advanced Model Context Protocol (MCP)</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">يونيو 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">What are Agents, Subagents and Skills in Claude?</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">يونيو 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Python for Data Science, AI &amp; Development</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Coursera – IBM</span>
+          <a class="cert-link" href="https://www.coursera.org/account/accomplishments/certificate/SXPED89G6RA1" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">أبريل 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Master Modern React: Next.js, Context API, React Query, Redux, Tailwind</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy</span>
+          <a class="cert-link" href="https://www.udemy.com/certificate/UC-f737bf4e-3f0a-40f8-9774-9b8b5dc7f4c8/" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">22 فبراير 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">AWS Certified Solutions Architect Professional</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy – [2025] Video Course with Practice Test</span>
+          
+        </div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Foundation of Cybersecurity</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Coursera – Google</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">أبريل 2025 – مايو 2025</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</div>
+</body>
+</html>

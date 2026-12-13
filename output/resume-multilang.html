@@ -1,0 +1,2298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>M. Awais Akram – Résumé (Multilingual)</title>
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap');
+
+/* ── Tokens ── */
+:root {
+  --dark:    #0f172a;
+  --mid:     #1e293b;
+  --sky:     #0ea5e9;
+  --text:    #1e293b;
+  --muted:   #475569;
+  --light:   #64748b;
+  --border:  #e2e8f0;
+  --subtle:  #f8fafc;
+  --white:   #ffffff;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', 'Segoe UI', system-ui, Arial, sans-serif;
+  font-size: 11.5pt;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page { width: 100%; }
+
+/* ═══════════════════════════════════════
+   HEADER – clean white, no background
+═══════════════════════════════════════ */
+.header {
+  padding: 26px 52px 18px;
+  text-align: center;
+  border-bottom: 1.5px solid var(--border);
+}
+
+.header-name {
+  font-size: 27.5pt;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--dark);
+  line-height: 1.1;
+}
+
+.header-title {
+  font-size: 12pt;
+  font-weight: 500;
+  color: var(--sky);
+  margin-top: 4px;
+  letter-spacing: 0.8px;
+}
+
+.header-contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10pt;
+  color: var(--muted);
+}
+
+/* email is a clickable Gmail-compose link, but stays visually
+   uniform with the rest of the contact row (no blue, no underline) */
+a.contact-email {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.contact-sep {
+  color: var(--light);
+  font-size: 10pt;
+}
+
+.header-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-top: 6px;
+}
+
+.header-links a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10pt;
+  font-weight: 500;
+  color: var(--sky);
+  text-decoration: none;
+}
+
+.link-sep { color: var(--light); font-size: 10pt; }
+
+.header-avail {
+  font-size: 9pt;
+  color: var(--light);
+  margin-top: 6px;
+  letter-spacing: 0.3px;
+}
+
+/* ═══════════════════════════════════════
+   BODY
+═══════════════════════════════════════ */
+.body { padding: 20px 52px 36px; }
+
+/* ═══════════════════════════════════════
+   SECTIONS
+═══════════════════════════════════════ */
+.section { margin-top: 17px; }
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 9px;
+}
+
+.section-accent {
+  width: 22px;
+  height: 2px;
+  background: var(--sky);
+  border-radius: 1px;
+  flex-shrink: 0;
+}
+
+.section-title {
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+  color: var(--dark);
+  white-space: nowrap;
+}
+
+.section-line {
+  flex: 1;
+  border: none;
+  border-top: 1px solid var(--border);
+}
+
+/* ═══════════════════════════════════════
+   SUMMARY
+═══════════════════════════════════════ */
+.summary-text {
+  font-size: 11pt;
+  color: #475569;
+  line-height: 1.7;
+}
+
+/* ═══════════════════════════════════════
+   EXPERIENCE / EDUCATION
+═══════════════════════════════════════ */
+.entry {
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.entry:last-child  { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+.entry-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.entry-left  { flex: 1; min-width: 0; }
+.entry-right { text-align: right; flex-shrink: 0; }
+
+.entry-role {
+  font-size: 12pt;
+  font-weight: 700;
+  color: var(--dark);
+  line-height: 1.3;
+}
+
+.entry-company {
+  font-size: 11pt;
+  font-weight: 600;
+  color: var(--sky);
+  margin-top: 1px;
+}
+
+.entry-meta {
+  font-size: 9.5pt;
+  color: var(--muted);
+  margin-top: 1px;
+}
+
+.entry-date {
+  font-size: 10pt;
+  font-weight: 600;
+  color: var(--mid);
+  white-space: nowrap;
+}
+
+/* ── Bullets ── */
+ul.bullets {
+  margin-top: 6px;
+  padding-left: 0;
+  list-style: none;
+}
+
+ul.bullets li {
+  font-size: 11pt;
+  color: var(--text);
+  margin-bottom: 3px;
+  padding-left: 14px;
+  position: relative;
+  line-height: 1.5;
+}
+
+ul.bullets li::before {
+  content: '–';
+  position: absolute;
+  left: 0;
+  color: var(--sky);
+  font-weight: 600;
+}
+
+/* ═══════════════════════════════════════
+   TECHNICAL SKILLS – plain grid, no decorations
+═══════════════════════════════════════ */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 40px;
+}
+
+.skill-category {
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 1px;
+}
+
+.skill-items {
+  font-size: 9.5pt;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* ═══════════════════════════════════════
+   PROJECTS
+═══════════════════════════════════════ */
+.project {
+  margin-bottom: 11px;
+  padding-bottom: 11px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.project:last-child  { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+.project-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.project-title-left {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.project-name {
+  font-size: 11.5pt;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.project-sep {
+  color: var(--light);
+  margin: 0 5px;
+  font-weight: 300;
+}
+
+.project-tagline {
+  font-size: 11pt;
+  color: var(--muted);
+}
+
+/* plain arrow link – no button, no background */
+.project-link {
+  font-size: 11pt;
+  color: var(--sky);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+/* ═══════════════════════════════════════
+   CERTIFICATIONS
+═══════════════════════════════════════ */
+.cert {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.cert:last-child  { border-bottom: none; }
+
+.cert-left  { flex: 1; min-width: 0; }
+.cert-right { text-align: right; flex-shrink: 0; }
+
+.cert-name {
+  font-size: 11.5pt;
+  font-weight: 700;
+  color: var(--dark);
+  line-height: 1.3;
+}
+
+.cert-issuer-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 2px;
+  flex-wrap: wrap;
+}
+
+.cert-issuer {
+  font-size: 10pt;
+  color: var(--muted);
+}
+
+/* bare link icon – no button, no border */
+.cert-link {
+  font-size: 11pt;
+  color: var(--sky);
+  text-decoration: none;
+  line-height: 1;
+}
+
+.cert-date {
+  font-size: 9.5pt;
+  font-weight: 600;
+  color: var(--mid);
+  white-space: nowrap;
+}
+
+/* ═══════════════════════════════════════
+   RIGHT-TO-LEFT (Arabic)
+   dir="rtl" on <html> (single-lang file) or .lang-pane
+   (switchable file) flips text flow + flex rows automatically;
+   these rules fix the few things direction alone doesn't.
+═══════════════════════════════════════ */
+html[dir="rtl"] body,
+.lang-pane[dir="rtl"] {
+  font-family: 'Noto Naskh Arabic', 'Inter', 'Segoe UI', system-ui, Arial, sans-serif;
+}
+[dir="rtl"] .entry-right { text-align: left; }
+[dir="rtl"] .cert-right  { text-align: left; }
+[dir="rtl"] ul.bullets li { padding-left: 0; padding-right: 14px; }
+[dir="rtl"] ul.bullets li::before { left: auto; right: 0; }
+
+/* ═══════════════════════════════════════
+   SINGLE CONTINUOUS PAGE (no pagination)
+   The PDF height is sized to the full content in generate.js,
+   so the document renders as one long scrollable page with no
+   page breaks. Margin 0 here — the header/body padding owns
+   the whitespace around the edges.
+═══════════════════════════════════════ */
+@page { size: A4; }
+.project, .cert, .skill-cell, .entry-top, ul.bullets li { break-inside: avoid; page-break-inside: avoid; }
+.entry-top { break-after: avoid; page-break-after: avoid; }
+.section-heading { break-after: avoid; page-break-after: avoid; }
+
+@media print {
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 100%; }
+}
+
+/* ── Language switcher (screen only — hidden when printing) ── */
+.lang-switcher {
+  position: sticky; top: 0; z-index: 50;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 6px;
+  padding: 12px; background: #0f172a;
+}
+.lang-switcher button {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 9pt; font-weight: 600; cursor: pointer;
+  color: #cbd5e1; background: transparent;
+  border: 1px solid #334155; border-radius: 999px;
+  padding: 6px 16px; transition: all .15s ease;
+}
+.lang-switcher button:hover { color: #fff; border-color: #0ea5e9; }
+.lang-switcher button.active { color: #fff; background: #0ea5e9; border-color: #0ea5e9; }
+body { background: #e2e8f0; }
+.lang-pane {
+  max-width: 794px; margin: 24px auto; background: #fff;
+  box-shadow: 0 1px 24px rgba(15, 23, 42, .12);
+}
+@media print {
+  .lang-switcher { display: none; }
+  body { background: #fff; }
+  .lang-pane { box-shadow: none; max-width: none; margin: 0; }
+  .lang-pane[hidden] { display: none; }
+}
+</style>
+</head>
+<body>
+  <nav class="lang-switcher" aria-label="Resume language">
+      <button type="button" data-target="en" class="active">English</button>
+      <button type="button" data-target="fr">Français</button>
+      <button type="button" data-target="es">Español</button>
+      <button type="button" data-target="de">Deutsch</button>
+      <button type="button" data-target="ar">العربية</button>
+  </nav>
+  <section class="lang-pane" data-lang="en" dir="ltr">
+<div class="page">
+
+<!-- ══════════════ HEADER ══════════════ -->
+<header class="header">
+  <div class="header-name">M. AWAIS AKRAM</div>
+  <div class="header-title">AI Automation Engineer  ·  Software Engineer</div>
+
+  <div class="header-contact">
+    <span class="contact-item">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+      </svg>
+      Lahore, Pakistan
+    </span>
+    <span class="contact-sep">·</span>
+    <span class="contact-item">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.49 12 19.79 19.79 0 0 1 1.35 3.38 2 2 0 0 1 3.18 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      +92 307 3951 686
+    </span>
+    <span class="contact-sep">·</span>
+    <a class="contact-item contact-email" href="https://mail.google.com/mail/?view=cm&fs=1&to=awaisverse@gmail.com" target="_blank">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+      </svg>
+      awaisverse@gmail.com
+    </a>
+  </div>
+
+  <div class="header-links">
+    <a href="https://linkedin.com/in/awaisakram7869" target="_blank">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="#0ea5e9">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+        <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+      </svg>
+      linkedin.com/in/awaisakram7869
+    </a>
+    <span class="link-sep">·</span>
+    <a href="https://github.com/Awaisverse" target="_blank">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="#0ea5e9">
+        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+      </svg>
+      github.com/Awaisverse
+    </a>
+  </div>
+
+  <div class="header-avail">Open to Remote · GMT+5</div>
+</header>
+
+<!-- ══════════════ BODY ══════════════ -->
+<div class="body">
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Professional Summary</span>
+      <hr class="section-line" />
+    </div>
+    <p class="summary-text">AI Automation Engineer with a Bachelor of Software Engineering, building systems that keep information accurate and work moving. Currently builds n8n workflow automations and tunes RAG chatbots for business clients. Designs multi-agent automations on the Claude API and Model Context Protocol (MCP), including HubSpot CRM and Slack integrations that prioritise tasks and deliver shift briefings, and web-scraping agents that produce sales intelligence reports. Earlier work rebuilding internal documentation and reorganising financial records, which reduced audit processing time, shows the same focus on clear, accurate, repeatable process. Experienced in async, remote-first delivery across time zones.</p>
+  </section>
+
+  <!-- PROFESSIONAL EXPERIENCE -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Professional Experience</span>
+      <hr class="section-line" />
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">AI Automation Consultant (Freelance)</div>
+          <div class="entry-company">Self-employed</div>
+          <div class="entry-meta">Remote</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">Jul 2026 – Present</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>Design and deploy n8n workflow automations for businesses, connecting the tools they already use and removing repetitive manual work from daily operations</li><li>Build and tune retrieval-augmented generation (RAG) chatbots on client documents and knowledge bases, refining retrieval and prompts so answers stay accurate and grounded in source material</li><li>Own each engagement end to end, from scoping requirements with business owners to deployment and handover</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">AI Automation Engineer</div>
+          <div class="entry-company">Programmers Force</div>
+          <div class="entry-meta">Lahore, Punjab, Pakistan</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">Jan 2026 – Jul 2026</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>Advanced from Data Science Intern to AI Automation Engineer, moving from ML pipeline work to owning production AI automation</li><li>Built AI automation pipelines that optimized sales workflows and business operations using Claude API, multi-agent architectures, and Model Context Protocol (MCP)</li><li>Developed conversational AI agents and chatbots that autonomously track client directories and deliver structured communications</li><li>Engineered HubSpot and Slack integrations for real-time CRM-driven task prioritization and shift-triggered employee briefings</li><li>Automated lead qualification using LLM-powered web scraping agents that produce sales intelligence reports with no manual research</li><li>Delivered end-to-end ML pipelines in Python, Pandas and Scikit-learn, from data cleaning and exploratory analysis through model evaluation</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">Web Developer</div>
+          <div class="entry-company">Sky Engineering Cotex (Pvt.) Ltd.</div>
+          <div class="entry-meta">Gujrat, Pakistan</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">Jul 2023 – Dec 2025</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>Developed and maintained the company&#x27;s official website, ensuring full functionality and cross-browser reliability</li><li>Rebuilt internal documentation systems, improving accuracy and accessibility for stakeholders</li><li>Reorganised financial record-keeping, reducing audit processing time</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Education</span>
+      <hr class="section-line" />
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">Bachelor of Software Engineering</div>
+          <div class="entry-company">University of Central Punjab</div>
+          <div class="entry-meta">CGPA: 3.51/4.0</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">Mar 2021 – Jul 2025</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGES (optional) -->
+
+  <!-- TECHNICAL SKILLS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Technical Skills</span>
+      <hr class="section-line" />
+    </div>
+    <div class="skills-grid">
+      <div class="skill-cell">
+        <div class="skill-category">AI &amp; Automation</div>
+        <div class="skill-items">n8n, Retrieval-Augmented Generation (RAG), RAG Chatbot Tuning, Claude API, Model Context Protocol (MCP), Multi-Agent Systems, Agentic Pipelines, LLM Integration, OpenAI API, Web Scraping &amp; Automation</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Languages &amp; Frameworks</div>
+        <div class="skill-items">TypeScript, JavaScript, Python, Go, React, Next.js, Node.js, Express.js, Redux Toolkit, React Query, Tailwind CSS</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Backend &amp; APIs</div>
+        <div class="skill-items">RESTful APIs, GraphQL, JWT Authentication, FastAPI, Gin, HubSpot API, Slack API, Microservices, Event-Driven Systems</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Data &amp; Storage</div>
+        <div class="skill-items">MongoDB, PostgreSQL, Redis, AWS S3, Database Design &amp; Optimization</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Machine Learning</div>
+        <div class="skill-items">Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn, Jupyter</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Infrastructure &amp; Tooling</div>
+        <div class="skill-items">Docker, CI/CD Pipelines, Git, Azure DevOps, JIRA, Kafka/Redpanda</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY PROJECTS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Key Projects</span>
+      <hr class="section-line" />
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">AI Discovery Call Agent</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Autonomous Lead Intelligence &amp; Sales Briefing Bot</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>Autonomous agent that scrapes prospect websites into pre-call intelligence briefs</li><li>Replaced manual lead research with auto-generated discovery points and follow-up questions</li><li>Multi-stage scraping pipeline with LLM synthesis delivers meeting-ready intel on demand</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">Priority Engine</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">HubSpot CRM → AI Task Prioritization → Slack Automation</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/priortizeAI1" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>Scrapes HubSpot CRM and ranks task urgency into AI-sorted daily priority lists</li><li>Delivers priority-sorted task briefs to employees via Slack at each shift start</li><li>NLP analysis on task metadata surfaces high-impact items and routes them to the right owners</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">SportswearXpress</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">AI-Powered Custom Sportswear Platform</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>Platform with real-time AI design guidance and dynamic pricing</li><li>Live chat connecting users directly with vendors</li><li>Led team development through to final delivery</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">InDriveClone</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Ride-Hailing Application</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/InDriveClone" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>Full-stack ride-hailing app built in React Native with Expo</li><li>Supabase for auth, backend services, and real-time database</li><li>Redis caching plus live location tracking and ride matching</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Certifications</span>
+      <hr class="section-line" />
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">AWS Certified Solutions Architect – Professional (SAP-C02): Exam Preparation Course</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy — Neal Davis, Digital Cloud Training · 22.5 hours</span>
+          <a class="cert-link" href="https://ude.my/UC-b57e17f7-a248-4be7-9e3f-871887b2ae5e" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">Nov 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Claude Code, MCP &amp; Agentic AI Systems</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic — Claude Code 101 · Introduction to MCP · Advanced MCP · Agents, Subagents &amp; Skills</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">Jun 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Python for Data Science, AI &amp; Development</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Coursera – IBM</span>
+          <a class="cert-link" href="https://www.coursera.org/account/accomplishments/certificate/SXPED89G6RA1" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">Apr 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Master Modern React: Next.js, Context API, React Query, Redux, Tailwind</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy</span>
+          <a class="cert-link" href="https://www.udemy.com/certificate/UC-f737bf4e-3f0a-40f8-9774-9b8b5dc7f4c8/" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">Feb 2026</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</div>
+  </section>
+  <section class="lang-pane" data-lang="fr" dir="ltr" hidden>
+<div class="page">
+
+<!-- ══════════════ HEADER ══════════════ -->
+<header class="header">
+  <div class="header-name">M. AWAIS AKRAM</div>
+  <div class="header-title">Ingénieur en automatisation IA  ·  Ingénieur logiciel</div>
+
+  <div class="header-contact">
+    <span class="contact-item">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+      </svg>
+      Lahore, Pakistan
+    </span>
+    <span class="contact-sep">·</span>
+    <span class="contact-item">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.49 12 19.79 19.79 0 0 1 1.35 3.38 2 2 0 0 1 3.18 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      +92 307 3951 686
+    </span>
+    <span class="contact-sep">·</span>
+    <a class="contact-item contact-email" href="https://mail.google.com/mail/?view=cm&fs=1&to=awaisverse@gmail.com" target="_blank">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+      </svg>
+      awaisverse@gmail.com
+    </a>
+  </div>
+
+  <div class="header-links">
+    <a href="https://linkedin.com/in/awaisakram7869" target="_blank">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="#0ea5e9">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+        <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+      </svg>
+      LinkedIn
+    </a>
+    <span class="link-sep">·</span>
+    <a href="https://github.com/Awaisverse" target="_blank">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="#0ea5e9">
+        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+      </svg>
+      GitHub
+    </a>
+  </div>
+
+  <div class="header-avail">Ouvert au télétravail · GMT+5</div>
+</header>
+
+<!-- ══════════════ BODY ══════════════ -->
+<div class="body">
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Résumé professionnel</span>
+      <hr class="section-line" />
+    </div>
+    <p class="summary-text">Ingénieur logiciel titulaire d&#x27;une moyenne de 3,51/4 et doté d&#x27;une expérience professionnelle active couvrant l&#x27;automatisation par IA, le développement full-stack et la science des données. Je conçois actuellement des systèmes d&#x27;automatisation pilotés par l&#x27;IA qui optimisent les processus commerciaux, intègrent des chatbots intelligents et rationalisent les opérations métier grâce à des architectures multi-agents reposant sur l&#x27;API Claude et le MCP. J&#x27;ai auparavant développé des pipelines de machine learning en tant que stagiaire en science des données chez Programmers Force. Certifié en Claude Code, Model Context Protocol et systèmes d&#x27;IA agentiques. Expérimenté dans les flux de travail asynchrones, à distance avant tout, et la collaboration entre fuseaux horaires. À la recherche d&#x27;opportunités en télétravail en Europe ou à l&#x27;international pour créer des produits évolutifs basés sur l&#x27;IA au sein d&#x27;équipes d&#x27;ingénierie performantes.</p>
+  </section>
+
+  <!-- PROFESSIONAL EXPERIENCE -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Expérience professionnelle</span>
+      <hr class="section-line" />
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">Ingénieur en automatisation IA</div>
+          <div class="entry-company">Programmers Force</div>
+          <div class="entry-meta">Lahore, Punjab, Pakistan</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">juin 2026 – Présent</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>Conception de pipelines d&#x27;automatisation par IA qui optimisent les processus commerciaux et les opérations métier à l&#x27;aide de l&#x27;API Claude, d&#x27;architectures multi-agents et du MCP</li><li>Développement de chatbots conversationnels et d&#x27;agents intelligents capables de suivre de façon autonome les répertoires clients et de transmettre des communications structurées</li><li>Intégration de HubSpot et Slack pour la priorisation des tâches en temps réel pilotée par le CRM et l&#x27;envoi de briefings aux employés au début de leur service</li><li>Automatisation des flux de qualification des prospects à l&#x27;aide d&#x27;agents de web scraping propulsés par LLM, générant des rapports de veille commerciale sans aucune intervention manuelle</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">Stagiaire en science des données</div>
+          <div class="entry-company">Programmers Force</div>
+          <div class="entry-meta">Lahore, Punjab, Pakistan</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">janv. 2026 – juin 2026</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>Nettoyage des données, analyse exploratoire et visualisation avec Python, Pandas, NumPy, Matplotlib et Seaborn</li><li>Conception et évaluation de modèles de machine learning avec Scikit-learn pour des solutions axées sur les données</li><li>Collaboration avec des data scientists seniors pour concevoir et livrer des pipelines de ML de bout en bout</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">Développeur web</div>
+          <div class="entry-company">Sky Engineering Cotex (Pvt.) Ltd.</div>
+          <div class="entry-meta">Gujrat, Pakistan</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">juil. 2023 – déc. 2025</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>Développement et maintenance du site web officiel de l&#x27;entreprise, garantissant une fonctionnalité totale et une expérience utilisateur optimale</li><li>Amélioration des systèmes de documentation, renforçant la précision et l&#x27;accessibilité pour les parties prenantes</li><li>Optimisation de l&#x27;organisation des dossiers financiers, réduisant le temps de traitement des audits</li><li>Renforcement de la présence numérique de l&#x27;entreprise grâce à un travail de développement dédié</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Formation</span>
+      <hr class="section-line" />
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">Licence en génie logiciel</div>
+          <div class="entry-company">University of Central Punjab</div>
+          <div class="entry-meta">Moyenne : 3,51/4,0</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">mars 2021 – juil. 2025</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGES (optional) -->
+
+  <!-- TECHNICAL SKILLS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Compétences techniques</span>
+      <hr class="section-line" />
+    </div>
+    <div class="skills-grid">
+      <div class="skill-cell">
+        <div class="skill-category">IA et automatisation</div>
+        <div class="skill-items">Claude API, Model Context Protocol (MCP), Multi-Agent Systems, Agentic Pipelines, LLM Integration, OpenAI API, Web Scraping &amp; Automation</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Cloud et infrastructure</div>
+        <div class="skill-items">AWS Solutions Architect Professional, Microservices Architecture, Docker, Event-Driven Systems</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Développement full-stack</div>
+        <div class="skill-items">MERN Stack (MongoDB, Express.js, React, Node.js), Next.js, TypeScript</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Technologies front-end</div>
+        <div class="skill-items">React (Advanced), Redux Toolkit, Context API, React Query, Tailwind CSS</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Back-end et API</div>
+        <div class="skill-items">RESTful APIs, GraphQL, JWT Authentication, HubSpot API, Slack API, Python (FastAPI), Go (Gin)</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Bases de données et stockage</div>
+        <div class="skill-items">MongoDB, PostgreSQL, Redis, AWS S3, Database Design &amp; Optimization</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">DevOps et outils</div>
+        <div class="skill-items">Azure DevOps, JIRA, Git, CI/CD Pipelines, Kafka/Redpanda</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Science des données et ML</div>
+        <div class="skill-items">Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn, Jupyter</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY PROJECTS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Projets clés</span>
+      <hr class="section-line" />
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">AI Discovery Call Agent</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Agent autonome de veille commerciale et de briefing des ventes</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>Création d&#x27;un agent IA autonome qui explore et analyse les sites web des entreprises prospectes pour générer des dossiers de veille avant appel destinés aux équipes commerciales</li><li>Suppression de la recherche manuelle de prospects en produisant des points de découverte structurés, des informations sur l&#x27;entreprise et des questions de suivi personnalisées pour chaque prospect, sans aucune intervention humaine</li><li>Mise en œuvre d&#x27;un pipeline de web scraping multi-étapes avec synthèse par LLM pour fournir à la demande une veille commerciale exploitable et prête pour les réunions</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">Priority Engine</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">CRM HubSpot → Priorisation des tâches par IA → Automatisation Slack</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/priortizeAI1" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>Conception d&#x27;un système d&#x27;automatisation déclenché au début du service qui extrait les données du CRM HubSpot et évalue l&#x27;urgence des tâches pour générer des listes de priorités quotidiennes classées par IA</li><li>Intégration de l&#x27;API HubSpot et de Slack pour transmettre automatiquement aux employés des briefings de tâches personnalisés et triés par priorité au début de chaque service</li><li>Application d&#x27;une analyse par NLP sur les métadonnées des tâches pour faire ressortir les éléments à fort impact et sensibles au temps, et orienter les actions critiques vers les bonnes personnes</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">SportswearXpress</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Plateforme de vêtements de sport personnalisés propulsée par l&#x27;IA</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>Développement d&#x27;une plateforme complète avec conseils de conception par IA en temps réel et algorithmes de tarification dynamique</li><li>Intégration d&#x27;une fonctionnalité de chat en direct reliant les utilisateurs aux fournisseurs pour une communication fluide</li><li>Direction du développement de l&#x27;équipe et présentation finale réussie</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">InDriveClone</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Application de VTC</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/InDriveClone" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>Développement d&#x27;une application mobile de VTC full-stack avec React Native et le framework Expo</li><li>Intégration de Supabase pour les services back-end, l&#x27;authentification et les opérations de base de données en temps réel</li><li>Mise en œuvre de Redis pour la mise en cache et la gestion des sessions ; développement du suivi de localisation en temps réel et de l&#x27;appariement des courses</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">TraceMate</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Plateforme de signalement de personnes disparues</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>Création d&#x27;un système de reconnaissance faciale par IA doté de capacités de recherche géolocalisée</li><li>Mise en œuvre d&#x27;alertes communautaires en temps réel et d&#x27;outils de coordination des bénévoles</li><li>Création de modules complets pour la gestion des signalements et les notifications d&#x27;urgence</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">MNIST CNN Model Training</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Projet d&#x27;apprentissage profond</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/mnist-cnn" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>Implémentation d&#x27;un réseau de neurones convolutifs (CNN) pour la reconnaissance de chiffres manuscrits à partir du jeu de données MNIST</li><li>Obtention d&#x27;une grande précision de classification des chiffres grâce à une architecture CNN optimisée et au réglage des hyperparamètres</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Certifications</span>
+      <hr class="section-line" />
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">AWS Certified Solutions Architect – Professional (SAP-C02): Exam Preparation Course</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy — Neal Davis, Digital Cloud Training · 22.5 hours</span>
+          <a class="cert-link" href="https://ude.my/UC-b57e17f7-a248-4be7-9e3f-871887b2ae5e" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">nov. 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Claude Code 101</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">juin 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Introduction to Model Context Protocol (MCP)</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">juin 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Advanced Model Context Protocol (MCP)</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">juin 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">What are Agents, Subagents and Skills in Claude?</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">juin 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Python for Data Science, AI &amp; Development</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Coursera – IBM</span>
+          <a class="cert-link" href="https://www.coursera.org/account/accomplishments/certificate/SXPED89G6RA1" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">avr. 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Master Modern React: Next.js, Context API, React Query, Redux, Tailwind</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy</span>
+          <a class="cert-link" href="https://www.udemy.com/certificate/UC-f737bf4e-3f0a-40f8-9774-9b8b5dc7f4c8/" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">22 févr. 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">AWS Certified Solutions Architect Professional</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy – [2025] Video Course with Practice Test</span>
+          
+        </div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Foundation of Cybersecurity</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Coursera – Google</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">avr. 2025 – mai 2025</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</div>
+  </section>
+  <section class="lang-pane" data-lang="es" dir="ltr" hidden>
+<div class="page">
+
+<!-- ══════════════ HEADER ══════════════ -->
+<header class="header">
+  <div class="header-name">M. AWAIS AKRAM</div>
+  <div class="header-title">Ingeniero de Automatización con IA  ·  Ingeniero de Software</div>
+
+  <div class="header-contact">
+    <span class="contact-item">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+      </svg>
+      Lahore, Pakistán
+    </span>
+    <span class="contact-sep">·</span>
+    <span class="contact-item">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.49 12 19.79 19.79 0 0 1 1.35 3.38 2 2 0 0 1 3.18 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      +92 307 3951 686
+    </span>
+    <span class="contact-sep">·</span>
+    <a class="contact-item contact-email" href="https://mail.google.com/mail/?view=cm&fs=1&to=awaisverse@gmail.com" target="_blank">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+      </svg>
+      awaisverse@gmail.com
+    </a>
+  </div>
+
+  <div class="header-links">
+    <a href="https://linkedin.com/in/awaisakram7869" target="_blank">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="#0ea5e9">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+        <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+      </svg>
+      LinkedIn
+    </a>
+    <span class="link-sep">·</span>
+    <a href="https://github.com/Awaisverse" target="_blank">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="#0ea5e9">
+        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+      </svg>
+      GitHub
+    </a>
+  </div>
+
+  <div class="header-avail">Disponible para teletrabajo · GMT+5</div>
+</header>
+
+<!-- ══════════════ BODY ══════════════ -->
+<div class="body">
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Resumen profesional</span>
+      <hr class="section-line" />
+    </div>
+    <p class="summary-text">Ingeniero de software con un promedio de 3,51/4 y experiencia profesional activa que abarca la automatización con IA, el desarrollo full-stack y la ciencia de datos. Actualmente desarrollo sistemas de automatización impulsados por IA que optimizan los flujos de trabajo de ventas, integran chatbots inteligentes y agilizan las operaciones empresariales mediante arquitecturas de IA multiagente basadas en la API de Claude y el MCP. Anteriormente construí pipelines de machine learning como becario en ciencia de datos en Programmers Force. Certificado en Claude Code, Model Context Protocol y sistemas de IA agéntica. Con experiencia en flujos de trabajo asíncronos, centrados en el trabajo remoto, y en la colaboración entre zonas horarias. Busco oportunidades de teletrabajo en Europa o a nivel global para crear productos escalables impulsados por IA dentro de equipos de ingeniería de alto rendimiento.</p>
+  </section>
+
+  <!-- PROFESSIONAL EXPERIENCE -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Experiencia profesional</span>
+      <hr class="section-line" />
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">Ingeniero de Automatización con IA</div>
+          <div class="entry-company">Programmers Force</div>
+          <div class="entry-meta">Lahore, Punjab, Pakistán</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">jun. 2026 – Presente</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>Desarrollo de pipelines de automatización con IA que optimizan los flujos de trabajo de ventas y las operaciones empresariales mediante la API de Claude, arquitecturas multiagente y el MCP</li><li>Desarrollo de chatbots conversacionales y agentes inteligentes que rastrean de forma autónoma los directorios de clientes y entregan comunicaciones estructuradas</li><li>Integración de HubSpot y Slack para la priorización de tareas en tiempo real basada en el CRM y el envío de informes a los empleados al inicio de su turno</li><li>Automatización de los flujos de cualificación de leads mediante agentes de web scraping impulsados por LLM que generan informes de inteligencia comercial sin intervención manual</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">Becario en Ciencia de Datos</div>
+          <div class="entry-company">Programmers Force</div>
+          <div class="entry-meta">Lahore, Punjab, Pakistán</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">ene. 2026 – jun. 2026</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>Limpieza de datos, análisis exploratorio y visualización con Python, Pandas, NumPy, Matplotlib y Seaborn</li><li>Construcción y evaluación de modelos de machine learning con Scikit-learn para soluciones basadas en datos</li><li>Colaboración con científicos de datos senior para diseñar y entregar pipelines de ML de extremo a extremo</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">Desarrollador web</div>
+          <div class="entry-company">Sky Engineering Cotex (Pvt.) Ltd.</div>
+          <div class="entry-meta">Gujrat, Pakistán</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">jul. 2023 – dic. 2025</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>Desarrollo y mantenimiento del sitio web oficial de la empresa, garantizando una funcionalidad total y una experiencia de usuario óptima</li><li>Mejora de los sistemas de documentación, aumentando la precisión y la accesibilidad para las partes interesadas</li><li>Optimización de la organización de los registros financieros, reduciendo el tiempo de procesamiento de auditorías</li><li>Fortalecimiento de la presencia digital de la empresa mediante un trabajo de desarrollo dedicado</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Formación académica</span>
+      <hr class="section-line" />
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">Grado en Ingeniería de Software</div>
+          <div class="entry-company">University of Central Punjab</div>
+          <div class="entry-meta">Promedio: 3,51/4,0</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">mar. 2021 – jul. 2025</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGES (optional) -->
+
+  <!-- TECHNICAL SKILLS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Habilidades técnicas</span>
+      <hr class="section-line" />
+    </div>
+    <div class="skills-grid">
+      <div class="skill-cell">
+        <div class="skill-category">IA y Automatización</div>
+        <div class="skill-items">Claude API, Model Context Protocol (MCP), Multi-Agent Systems, Agentic Pipelines, LLM Integration, OpenAI API, Web Scraping &amp; Automation</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Nube e Infraestructura</div>
+        <div class="skill-items">AWS Solutions Architect Professional, Microservices Architecture, Docker, Event-Driven Systems</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Desarrollo Full-Stack</div>
+        <div class="skill-items">MERN Stack (MongoDB, Express.js, React, Node.js), Next.js, TypeScript</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Tecnologías Front-end</div>
+        <div class="skill-items">React (Advanced), Redux Toolkit, Context API, React Query, Tailwind CSS</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Back-end y API</div>
+        <div class="skill-items">RESTful APIs, GraphQL, JWT Authentication, HubSpot API, Slack API, Python (FastAPI), Go (Gin)</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Bases de Datos y Almacenamiento</div>
+        <div class="skill-items">MongoDB, PostgreSQL, Redis, AWS S3, Database Design &amp; Optimization</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">DevOps y Herramientas</div>
+        <div class="skill-items">Azure DevOps, JIRA, Git, CI/CD Pipelines, Kafka/Redpanda</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Ciencia de Datos y ML</div>
+        <div class="skill-items">Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn, Jupyter</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY PROJECTS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Proyectos destacados</span>
+      <hr class="section-line" />
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">AI Discovery Call Agent</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Bot autónomo de inteligencia de leads y briefing de ventas</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>Creación de un agente de IA autónomo que rastrea y analiza los sitios web de las empresas prospecto para generar informes de inteligencia previos a la llamada para los equipos de ventas</li><li>Eliminación de la investigación manual de leads al producir puntos de descubrimiento estructurados, información de la empresa y preguntas de seguimiento personalizadas para cada prospecto, sin intervención humana</li><li>Implementación de un pipeline de web scraping de varias etapas con síntesis basada en LLM para ofrecer inteligencia comercial accionable y lista para reuniones bajo demanda</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">Priority Engine</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">CRM de HubSpot → Priorización de tareas con IA → Automatización en Slack</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/priortizeAI1" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>Desarrollo de un sistema de automatización activado al inicio del turno que extrae datos del CRM de HubSpot y evalúa la urgencia de las tareas para generar listas de prioridades diarias clasificadas por IA</li><li>Integración de la API de HubSpot y Slack para entregar automáticamente a los empleados informes de tareas personalizados y ordenados por prioridad al comienzo de cada turno</li><li>Aplicación de análisis basado en NLP sobre los metadatos de las tareas para destacar los elementos de alto impacto y urgentes, y dirigir las acciones críticas a las personas adecuadas</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">SportswearXpress</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Plataforma de ropa deportiva personalizada impulsada por IA</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>Desarrollo de una plataforma integral con orientación de diseño por IA en tiempo real y algoritmos de precios dinámicos</li><li>Integración de una función de chat en vivo que conecta a los usuarios con los proveedores para una comunicación fluida</li><li>Liderazgo del desarrollo del equipo y presentación final exitosa</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">InDriveClone</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Aplicación de transporte privado</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/InDriveClone" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>Desarrollo de una aplicación móvil full-stack de transporte privado con React Native y el framework Expo</li><li>Integración de Supabase para los servicios de backend, la autenticación y las operaciones de base de datos en tiempo real</li><li>Implementación de Redis para el almacenamiento en caché y la gestión de sesiones; desarrollo del seguimiento de ubicación en tiempo real y el emparejamiento de viajes</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">TraceMate</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Plataforma de denuncia de personas desaparecidas</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>Creación de un sistema de reconocimiento facial con IA con capacidades de búsqueda basadas en la ubicación</li><li>Implementación de alertas comunitarias en tiempo real y herramientas de coordinación de voluntarios</li><li>Creación de módulos integrales para la gestión de denuncias y las notificaciones de emergencia</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">MNIST CNN Model Training</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Proyecto de aprendizaje profundo</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/mnist-cnn" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>Implementación de una red neuronal convolucional (CNN) para el reconocimiento de dígitos manuscritos con el conjunto de datos MNIST</li><li>Obtención de una alta precisión en la clasificación de dígitos mediante una arquitectura CNN optimizada y el ajuste de hiperparámetros</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Certificaciones</span>
+      <hr class="section-line" />
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">AWS Certified Solutions Architect – Professional (SAP-C02): Exam Preparation Course</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy — Neal Davis, Digital Cloud Training · 22.5 hours</span>
+          <a class="cert-link" href="https://ude.my/UC-b57e17f7-a248-4be7-9e3f-871887b2ae5e" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">nov. 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Claude Code 101</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">jun. 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Introduction to Model Context Protocol (MCP)</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">jun. 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Advanced Model Context Protocol (MCP)</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">jun. 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">What are Agents, Subagents and Skills in Claude?</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">jun. 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Python for Data Science, AI &amp; Development</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Coursera – IBM</span>
+          <a class="cert-link" href="https://www.coursera.org/account/accomplishments/certificate/SXPED89G6RA1" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">abr. 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Master Modern React: Next.js, Context API, React Query, Redux, Tailwind</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy</span>
+          <a class="cert-link" href="https://www.udemy.com/certificate/UC-f737bf4e-3f0a-40f8-9774-9b8b5dc7f4c8/" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">22 feb. 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">AWS Certified Solutions Architect Professional</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy – [2025] Video Course with Practice Test</span>
+          
+        </div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Foundation of Cybersecurity</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Coursera – Google</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">abr. 2025 – may. 2025</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</div>
+  </section>
+  <section class="lang-pane" data-lang="de" dir="ltr" hidden>
+<div class="page">
+
+<!-- ══════════════ HEADER ══════════════ -->
+<header class="header">
+  <div class="header-name">M. AWAIS AKRAM</div>
+  <div class="header-title">KI-Automatisierungsingenieur  ·  Softwareingenieur</div>
+
+  <div class="header-contact">
+    <span class="contact-item">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+      </svg>
+      Lahore, Pakistan
+    </span>
+    <span class="contact-sep">·</span>
+    <span class="contact-item">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.49 12 19.79 19.79 0 0 1 1.35 3.38 2 2 0 0 1 3.18 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      +92 307 3951 686
+    </span>
+    <span class="contact-sep">·</span>
+    <a class="contact-item contact-email" href="https://mail.google.com/mail/?view=cm&fs=1&to=awaisverse@gmail.com" target="_blank">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+      </svg>
+      awaisverse@gmail.com
+    </a>
+  </div>
+
+  <div class="header-links">
+    <a href="https://linkedin.com/in/awaisakram7869" target="_blank">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="#0ea5e9">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+        <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+      </svg>
+      LinkedIn
+    </a>
+    <span class="link-sep">·</span>
+    <a href="https://github.com/Awaisverse" target="_blank">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="#0ea5e9">
+        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+      </svg>
+      GitHub
+    </a>
+  </div>
+
+  <div class="header-avail">Offen für Remote-Arbeit · GMT+5</div>
+</header>
+
+<!-- ══════════════ BODY ══════════════ -->
+<div class="body">
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Berufsprofil</span>
+      <hr class="section-line" />
+    </div>
+    <p class="summary-text">Softwareingenieur mit einem Notendurchschnitt von 3,51/4 und aktiver Berufserfahrung in den Bereichen KI-Automatisierung, Full-Stack-Entwicklung und Data Science. Derzeit entwickle ich KI-gestützte Automatisierungssysteme, die Vertriebsabläufe optimieren, intelligente Chatbots integrieren und Geschäftsprozesse durch Multi-Agenten-KI-Architekturen auf Basis der Claude-API und des MCP optimieren. Zuvor habe ich als Praktikant im Bereich Data Science bei Programmers Force ML-Pipelines aufgebaut. Zertifiziert in Claude Code, Model Context Protocol und agentenbasierten KI-Systemen. Erfahren in asynchronen, remote-orientierten Arbeitsabläufen und der Zusammenarbeit über Zeitzonen hinweg. Auf der Suche nach Remote-Möglichkeiten in Europa oder weltweit, um skalierbare, KI-gestützte Produkte in leistungsstarken Engineering-Teams zu entwickeln.</p>
+  </section>
+
+  <!-- PROFESSIONAL EXPERIENCE -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Berufserfahrung</span>
+      <hr class="section-line" />
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">KI-Automatisierungsingenieur</div>
+          <div class="entry-company">Programmers Force</div>
+          <div class="entry-meta">Lahore, Punjab, Pakistan</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">Juni 2026 – Heute</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>Entwicklung von KI-Automatisierungs-Pipelines, die Vertriebsabläufe und Geschäftsprozesse mithilfe der Claude-API, Multi-Agenten-Architekturen und des MCP optimieren</li><li>Entwicklung dialogorientierter KI-Chatbots und intelligenter Agenten, die Kundenverzeichnisse autonom verfolgen und strukturierte Kommunikation bereitstellen</li><li>Entwicklung von HubSpot- und Slack-Integrationen für die CRM-gesteuerte Aufgabenpriorisierung in Echtzeit und schichtbezogene Mitarbeiter-Briefings</li><li>Automatisierung von Lead-Qualifizierungsprozessen mithilfe von LLM-gestützten Web-Scraping-Agenten, die Vertriebsanalysen ohne manuellen Aufwand erstellen</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">Praktikant Data Science</div>
+          <div class="entry-company">Programmers Force</div>
+          <div class="entry-meta">Lahore, Punjab, Pakistan</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">Jan. 2026 – Juni 2026</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>Datenbereinigung, explorative Datenanalyse und Visualisierung mit Python, Pandas, NumPy, Matplotlib und Seaborn</li><li>Erstellung und Bewertung von Machine-Learning-Modellen mit Scikit-learn für datengetriebene Lösungen</li><li>Zusammenarbeit mit erfahrenen Data Scientists zur Konzeption und Bereitstellung durchgängiger ML-Pipelines</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">Webentwickler</div>
+          <div class="entry-company">Sky Engineering Cotex (Pvt.) Ltd.</div>
+          <div class="entry-meta">Gujrat, Pakistan</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">Juli 2023 – Dez. 2025</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>Entwicklung und Pflege der offiziellen Unternehmenswebsite mit voller Funktionalität und optimaler Benutzererfahrung</li><li>Verbesserung der Dokumentationssysteme zur Steigerung von Genauigkeit und Zugänglichkeit für Stakeholder</li><li>Optimierung der Organisation von Finanzunterlagen zur Verkürzung der Prüfungsbearbeitungszeit</li><li>Stärkung der digitalen Präsenz des Unternehmens durch gezielte Entwicklungsarbeit</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Ausbildung</span>
+      <hr class="section-line" />
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">Bachelor in Software-Engineering</div>
+          <div class="entry-company">University of Central Punjab</div>
+          <div class="entry-meta">Notendurchschnitt: 3,51/4,0</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">März 2021 – Juli 2025</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGES (optional) -->
+
+  <!-- TECHNICAL SKILLS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Technische Fähigkeiten</span>
+      <hr class="section-line" />
+    </div>
+    <div class="skills-grid">
+      <div class="skill-cell">
+        <div class="skill-category">KI &amp; Automatisierung</div>
+        <div class="skill-items">Claude API, Model Context Protocol (MCP), Multi-Agent Systems, Agentic Pipelines, LLM Integration, OpenAI API, Web Scraping &amp; Automation</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Cloud &amp; Infrastruktur</div>
+        <div class="skill-items">AWS Solutions Architect Professional, Microservices Architecture, Docker, Event-Driven Systems</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Full-Stack-Entwicklung</div>
+        <div class="skill-items">MERN Stack (MongoDB, Express.js, React, Node.js), Next.js, TypeScript</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Frontend-Technologien</div>
+        <div class="skill-items">React (Advanced), Redux Toolkit, Context API, React Query, Tailwind CSS</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Backend &amp; APIs</div>
+        <div class="skill-items">RESTful APIs, GraphQL, JWT Authentication, HubSpot API, Slack API, Python (FastAPI), Go (Gin)</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Datenbanken &amp; Speicher</div>
+        <div class="skill-items">MongoDB, PostgreSQL, Redis, AWS S3, Database Design &amp; Optimization</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">DevOps &amp; Tools</div>
+        <div class="skill-items">Azure DevOps, JIRA, Git, CI/CD Pipelines, Kafka/Redpanda</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Data Science &amp; ML</div>
+        <div class="skill-items">Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn, Jupyter</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY PROJECTS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Wichtige Projekte</span>
+      <hr class="section-line" />
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">AI Discovery Call Agent</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Autonomer Bot für Lead-Intelligence und Vertriebs-Briefings</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>Entwicklung eines autonomen KI-Agenten, der die Websites potenzieller Kunden durchsucht und analysiert, um Intelligence-Briefings vor dem Anruf für Vertriebsteams zu erstellen</li><li>Wegfall manueller Lead-Recherche durch die Erstellung strukturierter Discovery-Punkte, Unternehmenseinblicke und maßgeschneiderter Follow-up-Fragen pro Interessent – ganz ohne menschliches Zutun</li><li>Implementierung einer mehrstufigen Web-Scraping-Pipeline mit LLM-gestützter Synthese, um auf Abruf umsetzbare, besprechungsreife Vertriebsanalysen zu liefern</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">Priority Engine</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">HubSpot-CRM → KI-Aufgabenpriorisierung → Slack-Automatisierung</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/priortizeAI1" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>Entwicklung eines schichtgesteuerten Automatisierungssystems, das HubSpot-CRM-Daten ausliest und die Dringlichkeit von Aufgaben bewertet, um KI-bewertete tägliche Prioritätenlisten zu erstellen</li><li>Integration der HubSpot-API und von Slack, um Mitarbeitern zu Schichtbeginn automatisch personalisierte, nach Priorität sortierte Aufgaben-Briefings zu liefern</li><li>Anwendung NLP-basierter Analysen auf Aufgaben-Metadaten, um Aufgaben mit hoher Wirkung und Zeitkritik hervorzuheben und kritische Maßnahmen an die richtigen Personen weiterzuleiten</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">SportswearXpress</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">KI-gestützte Plattform für individuelle Sportbekleidung</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>Entwicklung einer umfassenden Plattform mit KI-Designberatung in Echtzeit und dynamischen Preisalgorithmen</li><li>Integration einer Live-Chat-Funktion, die Nutzer für eine nahtlose Kommunikation mit Anbietern verbindet</li><li>Leitung der Teamentwicklung und erfolgreiche Abschlusspräsentation</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">InDriveClone</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Mitfahr-App</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/InDriveClone" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>Entwicklung einer Full-Stack-Mitfahr-App mit React Native und dem Expo-Framework</li><li>Integration von Supabase für Backend-Dienste, Authentifizierung und Echtzeit-Datenbankoperationen</li><li>Implementierung von Redis für Caching und Sitzungsverwaltung; Entwicklung von Echtzeit-Standortverfolgung und Fahrtvermittlung</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">TraceMate</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Plattform zur Meldung vermisster Personen</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>Entwicklung eines KI-gestützten Gesichtserkennungssystems mit standortbasierter Suche</li><li>Implementierung von Community-Warnungen in Echtzeit und Tools zur Koordination von Freiwilligen</li><li>Erstellung umfassender Module für die Meldungsverwaltung und Notfallbenachrichtigungen</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">MNIST CNN Model Training</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Deep-Learning-Projekt</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/mnist-cnn" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>Implementierung eines Convolutional Neural Network (CNN) zur Erkennung handgeschriebener Ziffern mit dem MNIST-Datensatz</li><li>Erzielung hoher Genauigkeit bei der Ziffernklassifizierung durch eine optimierte CNN-Architektur und Hyperparameter-Tuning</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Zertifizierungen</span>
+      <hr class="section-line" />
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">AWS Certified Solutions Architect – Professional (SAP-C02): Exam Preparation Course</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy — Neal Davis, Digital Cloud Training · 22.5 hours</span>
+          <a class="cert-link" href="https://ude.my/UC-b57e17f7-a248-4be7-9e3f-871887b2ae5e" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">Nov. 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Claude Code 101</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">Juni 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Introduction to Model Context Protocol (MCP)</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">Juni 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Advanced Model Context Protocol (MCP)</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">Juni 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">What are Agents, Subagents and Skills in Claude?</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">Juni 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Python for Data Science, AI &amp; Development</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Coursera – IBM</span>
+          <a class="cert-link" href="https://www.coursera.org/account/accomplishments/certificate/SXPED89G6RA1" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">Apr. 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Master Modern React: Next.js, Context API, React Query, Redux, Tailwind</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy</span>
+          <a class="cert-link" href="https://www.udemy.com/certificate/UC-f737bf4e-3f0a-40f8-9774-9b8b5dc7f4c8/" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">22. Feb. 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">AWS Certified Solutions Architect Professional</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy – [2025] Video Course with Practice Test</span>
+          
+        </div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Foundation of Cybersecurity</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Coursera – Google</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">Apr. 2025 – Mai 2025</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</div>
+  </section>
+  <section class="lang-pane" data-lang="ar" dir="rtl" hidden>
+<div class="page">
+
+<!-- ══════════════ HEADER ══════════════ -->
+<header class="header">
+  <div class="header-name">M. AWAIS AKRAM</div>
+  <div class="header-title">مهندس أتمتة الذكاء الاصطناعي  ·  مهندس برمجيات</div>
+
+  <div class="header-contact">
+    <span class="contact-item">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+      </svg>
+      لاهور، باكستان
+    </span>
+    <span class="contact-sep">·</span>
+    <span class="contact-item">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.49 12 19.79 19.79 0 0 1 1.35 3.38 2 2 0 0 1 3.18 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      +92 307 3951 686
+    </span>
+    <span class="contact-sep">·</span>
+    <a class="contact-item contact-email" href="https://mail.google.com/mail/?view=cm&fs=1&to=awaisverse@gmail.com" target="_blank">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+      </svg>
+      awaisverse@gmail.com
+    </a>
+  </div>
+
+  <div class="header-links">
+    <a href="https://linkedin.com/in/awaisakram7869" target="_blank">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="#0ea5e9">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+        <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+      </svg>
+      LinkedIn
+    </a>
+    <span class="link-sep">·</span>
+    <a href="https://github.com/Awaisverse" target="_blank">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="#0ea5e9">
+        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+      </svg>
+      GitHub
+    </a>
+  </div>
+
+  <div class="header-avail">متاح للعمل عن بُعد · GMT+5</div>
+</header>
+
+<!-- ══════════════ BODY ══════════════ -->
+<div class="body">
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">الملخص المهني</span>
+      <hr class="section-line" />
+    </div>
+    <p class="summary-text">مهندس برمجيات حاصل على معدل تراكمي 3.51 من 4 ويتمتع بخبرة مهنية فعّالة تشمل أتمتة الذكاء الاصطناعي وتطوير الويب المتكامل (Full-Stack) وعلم البيانات. أعمل حاليًا على هندسة أنظمة أتمتة مدعومة بالذكاء الاصطناعي تعمل على تحسين سير عمل المبيعات ودمج روبوتات المحادثة الذكية وتبسيط العمليات التجارية من خلال معماريات ذكاء اصطناعي متعددة الوكلاء باستخدام واجهة Claude API وبروتوكول MCP. سبق لي بناء مسارات تعلّم آلي بصفتي متدربًا في علم البيانات لدى Programmers Force. حاصل على شهادات في Claude Code وModel Context Protocol وأنظمة الذكاء الاصطناعي الوكيلة. أمتلك خبرة في سير العمل غير المتزامن القائم على العمل عن بُعد والتعاون عبر المناطق الزمنية المختلفة. أبحث عن فرص عمل عن بُعد في أوروبا أو على المستوى العالمي لبناء منتجات قابلة للتوسّع ومدعومة بالذكاء الاصطناعي ضمن فرق هندسية عالية الأداء.</p>
+  </section>
+
+  <!-- PROFESSIONAL EXPERIENCE -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">الخبرة المهنية</span>
+      <hr class="section-line" />
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">مهندس أتمتة الذكاء الاصطناعي</div>
+          <div class="entry-company">Programmers Force</div>
+          <div class="entry-meta">لاهور، البنجاب، باكستان</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">يونيو 2026 – حتى الآن</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>بناء مسارات أتمتة بالذكاء الاصطناعي تعمل على تحسين سير عمل المبيعات والعمليات التجارية باستخدام واجهة Claude API والمعماريات متعددة الوكلاء وبروتوكول MCP</li><li>تطوير روبوتات محادثة ذكية ووكلاء أذكياء لتتبّع أدلة العملاء بشكل مستقل وإيصال رسائل منظّمة إليهم</li><li>هندسة عمليات تكامل مع HubSpot وSlack لتحديد أولويات المهام في الوقت الفعلي استنادًا إلى نظام إدارة علاقات العملاء (CRM) وإرسال ملخصات للموظفين عند بدء مناوبتهم</li><li>أتمتة عمليات تأهيل العملاء المحتملين باستخدام وكلاء استخراج بيانات الويب المدعومين بنماذج اللغة الكبيرة (LLM) التي تُنتج تقارير ذكاء مبيعات دون أي تدخّل يدوي</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">متدرب في علم البيانات</div>
+          <div class="entry-company">Programmers Force</div>
+          <div class="entry-meta">لاهور، البنجاب، باكستان</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">يناير 2026 – يونيو 2026</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>تنظيف البيانات والتحليل الاستكشافي للبيانات والتصوير المرئي باستخدام Python وPandas وNumPy وMatplotlib وSeaborn</li><li>بناء وتقييم نماذج تعلّم آلي باستخدام Scikit-learn لتقديم حلول قائمة على البيانات</li><li>التعاون مع كبار علماء البيانات لتصميم وتسليم مسارات تعلّم آلي متكاملة من البداية إلى النهاية</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">مطور ويب</div>
+          <div class="entry-company">Sky Engineering Cotex (Pvt.) Ltd.</div>
+          <div class="entry-meta">غوجرات، باكستان</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">يوليو 2023 – ديسمبر 2025</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>تطوير وصيانة الموقع الإلكتروني الرسمي للشركة مع ضمان أداء كامل وتجربة مستخدم مثالية</li><li>تحسين أنظمة التوثيق بما يعزّز الدقة وسهولة الوصول لأصحاب المصلحة</li><li>تبسيط تنظيم السجلات المالية مما قلّل من وقت معالجة التدقيق</li><li>تعزيز الحضور الرقمي للشركة من خلال جهود تطوير مخصّصة</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">التعليم</span>
+      <hr class="section-line" />
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">بكالوريوس هندسة البرمجيات</div>
+          <div class="entry-company">University of Central Punjab</div>
+          <div class="entry-meta">المعدل التراكمي: 3.51/4.0</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">مارس 2021 – يوليو 2025</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGES (optional) -->
+
+  <!-- TECHNICAL SKILLS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">المهارات التقنية</span>
+      <hr class="section-line" />
+    </div>
+    <div class="skills-grid">
+      <div class="skill-cell">
+        <div class="skill-category">الذكاء الاصطناعي والأتمتة</div>
+        <div class="skill-items">Claude API, Model Context Protocol (MCP), Multi-Agent Systems, Agentic Pipelines, LLM Integration, OpenAI API, Web Scraping &amp; Automation</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">الحوسبة السحابية والبنية التحتية</div>
+        <div class="skill-items">AWS Solutions Architect Professional, Microservices Architecture, Docker, Event-Driven Systems</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">تطوير الويب المتكامل (Full-Stack)</div>
+        <div class="skill-items">MERN Stack (MongoDB, Express.js, React, Node.js), Next.js, TypeScript</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">تقنيات الواجهة الأمامية</div>
+        <div class="skill-items">React (Advanced), Redux Toolkit, Context API, React Query, Tailwind CSS</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">الخلفية وواجهات البرمجة (APIs)</div>
+        <div class="skill-items">RESTful APIs, GraphQL, JWT Authentication, HubSpot API, Slack API, Python (FastAPI), Go (Gin)</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">قواعد البيانات والتخزين</div>
+        <div class="skill-items">MongoDB, PostgreSQL, Redis, AWS S3, Database Design &amp; Optimization</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">DevOps والأدوات</div>
+        <div class="skill-items">Azure DevOps, JIRA, Git, CI/CD Pipelines, Kafka/Redpanda</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">علم البيانات والتعلّم الآلي</div>
+        <div class="skill-items">Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn, Jupyter</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY PROJECTS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">المشاريع الرئيسية</span>
+      <hr class="section-line" />
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">AI Discovery Call Agent</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">وكيل مستقل لاستخبارات العملاء المحتملين وإحاطات المبيعات</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>بناء وكيل ذكاء اصطناعي مستقل يقوم باستخراج وتحليل مواقع الشركات المحتملة لإنشاء ملخصات استخباراتية قبل المكالمة لفرق المبيعات</li><li>إلغاء البحث اليدوي عن العملاء المحتملين من خلال إنتاج نقاط اكتشاف منظّمة ورؤى عن الشركة وأسئلة متابعة مخصّصة لكل عميل محتمل دون أي تدخّل بشري</li><li>تنفيذ مسار استخراج بيانات ويب متعدد المراحل مع تلخيص قائم على نماذج اللغة الكبيرة لتقديم استخبارات مبيعات قابلة للتنفيذ وجاهزة للاجتماعات عند الطلب</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">Priority Engine</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">من HubSpot CRM إلى تحديد أولويات المهام بالذكاء الاصطناعي ثم أتمتة Slack</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/priortizeAI1" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>هندسة نظام أتمتة يُفعَّل عند بدء المناوبة يستخرج بيانات HubSpot CRM ويقيّم مدى إلحاح المهام لإنشاء قوائم أولويات يومية مرتّبة بالذكاء الاصطناعي</li><li>دمج واجهة HubSpot API وSlack لتسليم ملخصات مهام مخصّصة ومرتّبة حسب الأولوية للموظفين تلقائيًا عند بداية كل مناوبة</li><li>تطبيق تحليل قائم على معالجة اللغة الطبيعية (NLP) على البيانات الوصفية للمهام لإبراز العناصر عالية التأثير والحسّاسة زمنيًا وتوجيه الإجراءات الحرجة إلى الأشخاص المناسبين</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">SportswearXpress</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">منصة ملابس رياضية مخصّصة مدعومة بالذكاء الاصطناعي</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>تطوير منصة شاملة مع إرشادات تصميم بالذكاء الاصطناعي في الوقت الفعلي وخوارزميات تسعير ديناميكية</li><li>دمج خاصية الدردشة المباشرة التي تربط المستخدمين بالموردين لتواصل سلس</li><li>قيادة تطوير الفريق وتقديم عرض ختامي ناجح</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">InDriveClone</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">تطبيق لطلب سيارات الأجرة</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/InDriveClone" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>تطوير تطبيق جوّال متكامل لطلب سيارات الأجرة باستخدام React Native وإطار عمل Expo</li><li>دمج Supabase لخدمات الخلفية والمصادقة وعمليات قاعدة البيانات في الوقت الفعلي</li><li>تنفيذ Redis للتخزين المؤقت وإدارة الجلسات؛ وبناء ميزات تتبّع الموقع في الوقت الفعلي ومطابقة الرحلات</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">TraceMate</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">منصة للإبلاغ عن الأشخاص المفقودين</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>بناء نظام للتعرّف على الوجه مدعوم بالذكاء الاصطناعي مع إمكانات بحث قائمة على الموقع</li><li>تنفيذ تنبيهات مجتمعية في الوقت الفعلي وأدوات لتنسيق المتطوعين</li><li>إنشاء وحدات شاملة لإدارة البلاغات وإشعارات الطوارئ</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">MNIST CNN Model Training</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">مشروع تعلّم عميق</span>
+        </div>
+        <a class="project-link" href="https://github.com/Awaisverse/mnist-cnn" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>تنفيذ شبكة عصبية التفافية (CNN) للتعرّف على الأرقام المكتوبة بخط اليد باستخدام مجموعة بيانات MNIST</li><li>تحقيق دقة عالية في تصنيف الأرقام من خلال معمارية CNN محسّنة وضبط المعاملات الفائقة</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">الشهادات</span>
+      <hr class="section-line" />
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">AWS Certified Solutions Architect – Professional (SAP-C02): Exam Preparation Course</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy — Neal Davis, Digital Cloud Training · 22.5 hours</span>
+          <a class="cert-link" href="https://ude.my/UC-b57e17f7-a248-4be7-9e3f-871887b2ae5e" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">نوفمبر 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Claude Code 101</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">يونيو 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Introduction to Model Context Protocol (MCP)</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">يونيو 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Advanced Model Context Protocol (MCP)</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">يونيو 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">What are Agents, Subagents and Skills in Claude?</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">يونيو 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Python for Data Science, AI &amp; Development</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Coursera – IBM</span>
+          <a class="cert-link" href="https://www.coursera.org/account/accomplishments/certificate/SXPED89G6RA1" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">أبريل 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Master Modern React: Next.js, Context API, React Query, Redux, Tailwind</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy</span>
+          <a class="cert-link" href="https://www.udemy.com/certificate/UC-f737bf4e-3f0a-40f8-9774-9b8b5dc7f4c8/" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">22 فبراير 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">AWS Certified Solutions Architect Professional</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy – [2025] Video Course with Practice Test</span>
+          
+        </div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Foundation of Cybersecurity</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Coursera – Google</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">أبريل 2025 – مايو 2025</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</div>
+  </section>
+<script>
+  (function () {
+    var panes = document.querySelectorAll('.lang-pane');
+    var btns = document.querySelectorAll('.lang-switcher button');
+    function show(lang) {
+      panes.forEach(function (p) { p.hidden = p.dataset.lang !== lang; });
+      btns.forEach(function (b) { b.classList.toggle('active', b.dataset.target === lang); });
+      document.documentElement.lang = lang;
+    }
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () { show(b.dataset.target); });
+    });
+    show('en');
+  })();
+</script>
+</body>
+</html>

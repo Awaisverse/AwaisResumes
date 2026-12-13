@@ -20,11 +20,11 @@
     "availability": "Offen für Remote-Arbeit · GMT+5",
     "linkedin": {
       "label": "LinkedIn",
-      "url": "https://linkedin.com/in/awaisverse"
+      "url": "https://linkedin.com/in/awaisakram7869"
     },
     "github": {
       "label": "GitHub",
-      "url": "https://github.com/awaisverse"
+      "url": "https://github.com/Awaisverse"
     }
   },
   "summary": "Softwareingenieur mit einem Notendurchschnitt von 3,51/4 und aktiver Berufserfahrung in den Bereichen KI-Automatisierung, Full-Stack-Entwicklung und Data Science. Derzeit entwickle ich KI-gestützte Automatisierungssysteme, die Vertriebsabläufe optimieren, intelligente Chatbots integrieren und Geschäftsprozesse durch Multi-Agenten-KI-Architekturen auf Basis der Claude-API und des MCP optimieren. Zuvor habe ich als Praktikant im Bereich Data Science bei Programmers Force ML-Pipelines aufgebaut. Zertifiziert in Claude Code, Model Context Protocol und agentenbasierten KI-Systemen. Erfahren in asynchronen, remote-orientierten Arbeitsabläufen und der Zusammenarbeit über Zeitzonen hinweg. Auf der Suche nach Remote-Möglichkeiten in Europa oder weltweit, um skalierbare, KI-gestützte Produkte in leistungsstarken Engineering-Teams zu entwickeln.",
@@ -59,7 +59,7 @@
       "company": "Sky Engineering Cotex (Pvt.) Ltd.",
       "location": "Gujrat, Pakistan",
       "startDate": "Juli 2023",
-      "endDate": "Okt. 2023",
+      "endDate": "Dez. 2025",
       "bullets": [
         "Entwicklung und Pflege der offiziellen Unternehmenswebsite mit voller Funktionalität und optimaler Benutzererfahrung",
         "Verbesserung der Dokumentationssysteme zur Steigerung von Genauigkeit und Zugänglichkeit für Stakeholder",
@@ -75,13 +75,6 @@
       "startDate": "März 2021",
       "endDate": "Juli 2025",
       "detail": "Notendurchschnitt: 3,51/4,0"
-    },
-    {
-      "degree": "Sekundarabschluss (FSc)",
-      "institution": "Punjab College, Gujrat",
-      "startDate": "Aug. 2018",
-      "endDate": "Okt. 2020",
-      "detail": "Note: A"
     }
   ],
   "skills": [
@@ -132,7 +125,7 @@
     {
       "name": "Priority Engine",
       "tagline": "HubSpot-CRM → KI-Aufgabenpriorisierung → Slack-Automatisierung",
-      "url": "https://github.com/awaisverse/priortizeAI1",
+      "url": "https://github.com/Awaisverse/priortizeAI1",
       "bullets": [
         "Entwicklung eines schichtgesteuerten Automatisierungssystems, das HubSpot-CRM-Daten ausliest und die Dringlichkeit von Aufgaben bewertet, um KI-bewertete tägliche Prioritätenlisten zu erstellen",
         "Integration der HubSpot-API und von Slack, um Mitarbeitern zu Schichtbeginn automatisch personalisierte, nach Priorität sortierte Aufgaben-Briefings zu liefern",
@@ -152,7 +145,7 @@
     {
       "name": "InDriveClone",
       "tagline": "Mitfahr-App",
-      "url": "https://github.com/awaisverse/InDriveClone",
+      "url": "https://github.com/Awaisverse/InDriveClone",
       "bullets": [
         "Entwicklung einer Full-Stack-Mitfahr-App mit React Native und dem Expo-Framework",
         "Integration von Supabase für Backend-Dienste, Authentifizierung und Echtzeit-Datenbankoperationen",
@@ -172,7 +165,7 @@
     {
       "name": "MNIST CNN Model Training",
       "tagline": "Deep-Learning-Projekt",
-      "url": "https://github.com/awaisverse/mnist-cnn",
+      "url": "https://github.com/Awaisverse/mnist-cnn",
       "bullets": [
         "Implementierung eines Convolutional Neural Network (CNN) zur Erkennung handgeschriebener Ziffern mit dem MNIST-Datensatz",
         "Erzielung hoher Genauigkeit bei der Ziffernklassifizierung durch eine optimierte CNN-Architektur und Hyperparameter-Tuning"
@@ -180,6 +173,13 @@
     }
   ],
   "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect – Professional (SAP-C02): Exam Preparation Course",
+      "issuer": "Udemy — Neal Davis, Digital Cloud Training · 22.5 hours",
+      "startDate": null,
+      "endDate": "Nov. 2026",
+      "url": "https://ude.my/UC-b57e17f7-a248-4be7-9e3f-871887b2ae5e"
+    },
     {
       "name": "Claude Code 101",
       "issuer": "Anthropic",

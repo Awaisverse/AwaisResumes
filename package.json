@@ -8,12 +8,21 @@
     "translate": "node src/translate.js",
     "enhance": "node src/ai-enhance.js",
     "ats": "node src/ai-enhance.js --ats",
+    "cover": "node src/cover-letter.js",
+    "tailor": "node src/tailor-resume.js",
+    "web": "node src/server.js",
     "preview": "node src/generate.js && start output/resume.html",
-    "preview:all": "node src/build-all.js && start output/resume-multilang.html"
+    "preview:all": "node src/build-all.js && start output/resume-multilang.html",
+    "analyze": "node src/analyze.js",
+    "learn": "node src/learn.js",
+    "research": "node src/research.js",
+    "apply": "node src/apply.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.30.0",
+    "@google/genai": "^2.9.0",
     "dotenv": "^16.4.5",
+    "express": "^5.2.1",
     "handlebars": "^4.7.8",
     "puppeteer": "^22.0.0"
   }
