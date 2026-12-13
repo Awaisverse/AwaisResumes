@@ -36,7 +36,7 @@ async function launchBrowser() {
 }
 
 /**
- * Render an HTML string to a single-continuous-page PDF using an open browser.
+ * Render an HTML string to an A4 PDF using an open browser.
  * Shared by the resume pipeline (renderToPdf) and the cover-letter bot, so both
  * get the identical print settings, font-loading wait, and Windows retry logic.
  */
@@ -67,29 +67,18 @@ async function htmlToPdf(browser, html, pdfOut, { writeHtml = true } = {}) {
       // Wait for web fonts (Inter / Noto Naskh Arabic) before capturing
       await page.evaluateHandle('document.fonts.ready');
 
-      // ── Single continuous page (no pagination) ──
-      // Measure the full rendered height at A4 width and emit one tall page,
-      // so the PDF is one long scrollable document with no page breaks.
-      const contentHeight = await page.evaluate(() => {
-        const b = document.body;
-        const h = document.documentElement;
-        return Math.ceil(Math.max(
-          b.scrollHeight, b.offsetHeight,
-          h.clientHeight, h.scrollHeight, h.offsetHeight
-        ));
-      });
-
-      // Let layout/paint fully flush before asking Chrome to print.
+      // ── Standard A4 pagination ──
+      // Recruiters and ATS parsers expect A4 pages; the template marks entries,
+      // projects and certificates break-inside: avoid so none splits across pages.
+      // Side whitespace comes from the template padding; top/bottom margins give
+      // continuation pages breathing room.
       await new Promise((r) => setTimeout(r, 120));
 
       await page.pdf({
         path: pdfOut,
-        width: `${PAGE_WIDTH}px`,
-        height: `${contentHeight}px`,
-        // @page margin is 0 — body/header padding owns the edges
-        margin: { top: '0', bottom: '0', left: '0', right: '0' },
+        format: 'A4',
+        margin: { top: '10mm', bottom: '12mm', left: '0', right: '0' },
         printBackground: true,
-        pageRanges: '1', // safety net against a stray rounding page
       });
       console.log(`PDF generated  → ${pdfOut}`);
       await page.close();
@@ -106,7 +95,7 @@ async function htmlToPdf(browser, html, pdfOut, { writeHtml = true } = {}) {
   );
 }
 
-/** Render one resume data file to a single-continuous-page PDF using an open browser. */
+/** Render one resume data file to an A4 PDF using an open browser. */
 async function renderToPdf(browser, dataFile, pdfOut) {
   if (!fs.existsSync(dataFile)) throw new Error(`Data file not found: ${dataFile}`);
   const data = JSON.parse(fs.readFileSync(dataFile, 'utf8'));

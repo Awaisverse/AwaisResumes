@@ -384,7 +384,10 @@ html[dir="rtl"] body,
    page breaks. Margin 0 here — the header/body padding owns
    the whitespace around the edges.
 ═══════════════════════════════════════ */
-@page { margin: 0; }
+@page { size: A4; }
+.project, .cert, .skill-cell, .entry-top, ul.bullets li { break-inside: avoid; page-break-inside: avoid; }
+.entry-top { break-after: avoid; page-break-after: avoid; }
+.section-heading { break-after: avoid; page-break-after: avoid; }
 
 @media print {
   body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }

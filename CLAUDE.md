@@ -2,7 +2,7 @@
 
 ## What this project does
 Converts `data/resume.json` into a pixel-accurate PDF via an HTML intermediate.
-The PDF is a **single continuous page** (no pagination — height sized to content).
+The PDF is **standard A4, paginated** — entries, projects and certificates never split mid-item (`break-inside: avoid` in `resume.hbs`).
 Claude AI (via `src/ai-enhance.js`) can tailor the resume for any job posting.
 Ships in **5 languages** (English, French, Spanish, German, Arabic) — separate
 PDFs plus one switchable HTML.
@@ -45,7 +45,7 @@ Resume generator/
 │   └── cover-letter.hbs       ← Cover-letter template (reuses resume's letterhead/tokens)
 ├── src/
 │   ├── render.js              ← Shared HBS compile + {{t}} label helper (one source of truth)
-│   ├── generate.js            ← JSON + HBS → single-page PDF (launchBrowser/renderToPdf/htmlToPdf exported)
+│   ├── generate.js            ← JSON + HBS → A4 PDF (launchBrowser/renderToPdf/htmlToPdf exported)
 │   ├── build-all.js           ← Build every language PDF + the switchable multilang HTML
 │   ├── translate.js           ← Claude translates resume.json → resume-{lang}.json
 │   ├── ai-enhance.js          ← Claude tailor / ATS analysis
@@ -87,7 +87,7 @@ Resume generator/
 ## Commands
 | Command | What it does |
 |---|---|
-| `npm run generate` | Build single-page PDF from `data/resume.json` |
+| `npm run generate` | Build the A4 PDF from `data/resume.json` |
 | `npm run generate -- data/tailored.json` | Build PDF from a specific JSON |
 | `npm run generate:all` | Build all 5 language PDFs + `resume-multilang.html` |
 | `npm run preview:all` | Build all + open the switchable multilang HTML |
