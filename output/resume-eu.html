@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>M. AWAIS AKRAM – Resume</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap');
+
+/* ── Tokens ── */
+:root {
+  --dark:    #0f172a;
+  --mid:     #1e293b;
+  --sky:     #0ea5e9;
+  --text:    #334155;
+  --muted:   #64748b;
+  --light:   #94a3b8;
+  --border:  #e2e8f0;
+  --subtle:  #f8fafc;
+  --white:   #ffffff;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', 'Segoe UI', system-ui, Arial, sans-serif;
+  font-size: 9.5pt;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page { width: 100%; }
+
+/* ═══════════════════════════════════════
+   HEADER – clean white, no background
+═══════════════════════════════════════ */
+.header {
+  padding: 26px 52px 18px;
+  text-align: center;
+  border-bottom: 1.5px solid var(--border);
+}
+
+.header-name {
+  font-size: 23pt;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--dark);
+  line-height: 1.1;
+}
+
+.header-title {
+  font-size: 10pt;
+  font-weight: 500;
+  color: var(--sky);
+  margin-top: 4px;
+  letter-spacing: 0.8px;
+}
+
+.header-contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 8.5pt;
+  color: var(--muted);
+}
+
+/* email is a clickable Gmail-compose link, but stays visually
+   uniform with the rest of the contact row (no blue, no underline) */
+a.contact-email {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.contact-sep {
+  color: var(--light);
+  font-size: 8.5pt;
+}
+
+.header-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-top: 6px;
+}
+
+.header-links a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 8.5pt;
+  font-weight: 500;
+  color: var(--sky);
+  text-decoration: none;
+}
+
+.link-sep { color: var(--light); font-size: 8.5pt; }
+
+.header-avail {
+  font-size: 7.5pt;
+  color: var(--light);
+  margin-top: 6px;
+  letter-spacing: 0.3px;
+}
+
+/* ═══════════════════════════════════════
+   BODY
+═══════════════════════════════════════ */
+.body { padding: 20px 52px 36px; }
+
+/* ═══════════════════════════════════════
+   SECTIONS
+═══════════════════════════════════════ */
+.section { margin-top: 17px; }
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 9px;
+}
+
+.section-accent {
+  width: 22px;
+  height: 2px;
+  background: var(--sky);
+  border-radius: 1px;
+  flex-shrink: 0;
+}
+
+.section-title {
+  font-size: 7pt;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+  color: var(--dark);
+  white-space: nowrap;
+}
+
+.section-line {
+  flex: 1;
+  border: none;
+  border-top: 1px solid var(--border);
+}
+
+/* ═══════════════════════════════════════
+   SUMMARY
+═══════════════════════════════════════ */
+.summary-text {
+  font-size: 9pt;
+  color: #475569;
+  line-height: 1.7;
+}
+
+/* ═══════════════════════════════════════
+   EXPERIENCE / EDUCATION
+═══════════════════════════════════════ */
+.entry {
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.entry:last-child  { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+.entry-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.entry-left  { flex: 1; min-width: 0; }
+.entry-right { text-align: right; flex-shrink: 0; }
+
+.entry-role {
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--dark);
+  line-height: 1.3;
+}
+
+.entry-company {
+  font-size: 9pt;
+  font-weight: 600;
+  color: var(--sky);
+  margin-top: 1px;
+}
+
+.entry-meta {
+  font-size: 8pt;
+  color: var(--muted);
+  margin-top: 1px;
+}
+
+.entry-date {
+  font-size: 8.5pt;
+  font-weight: 600;
+  color: var(--mid);
+  white-space: nowrap;
+}
+
+/* ── Bullets ── */
+ul.bullets {
+  margin-top: 6px;
+  padding-left: 0;
+  list-style: none;
+}
+
+ul.bullets li {
+  font-size: 9pt;
+  color: var(--text);
+  margin-bottom: 3px;
+  padding-left: 14px;
+  position: relative;
+  line-height: 1.5;
+}
+
+ul.bullets li::before {
+  content: '–';
+  position: absolute;
+  left: 0;
+  color: var(--sky);
+  font-weight: 600;
+}
+
+/* ═══════════════════════════════════════
+   TECHNICAL SKILLS – plain grid, no decorations
+═══════════════════════════════════════ */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 40px;
+}
+
+.skill-category {
+  font-size: 8.5pt;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 1px;
+}
+
+.skill-items {
+  font-size: 8pt;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* ═══════════════════════════════════════
+   PROJECTS
+═══════════════════════════════════════ */
+.project {
+  margin-bottom: 11px;
+  padding-bottom: 11px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.project:last-child  { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+.project-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.project-title-left {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.project-name {
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.project-sep {
+  color: var(--light);
+  margin: 0 5px;
+  font-weight: 300;
+}
+
+.project-tagline {
+  font-size: 9pt;
+  color: var(--muted);
+}
+
+/* plain arrow link – no button, no background */
+.project-link {
+  font-size: 9pt;
+  color: var(--sky);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+/* ═══════════════════════════════════════
+   CERTIFICATIONS
+═══════════════════════════════════════ */
+.cert {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.cert:last-child  { border-bottom: none; }
+
+.cert-left  { flex: 1; min-width: 0; }
+.cert-right { text-align: right; flex-shrink: 0; }
+
+.cert-name {
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: var(--dark);
+  line-height: 1.3;
+}
+
+.cert-issuer-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 2px;
+  flex-wrap: wrap;
+}
+
+.cert-issuer {
+  font-size: 8.5pt;
+  color: var(--muted);
+}
+
+/* bare link icon – no button, no border */
+.cert-link {
+  font-size: 9pt;
+  color: var(--sky);
+  text-decoration: none;
+  line-height: 1;
+}
+
+.cert-date {
+  font-size: 8pt;
+  font-weight: 600;
+  color: var(--mid);
+  white-space: nowrap;
+}
+
+/* ═══════════════════════════════════════
+   RIGHT-TO-LEFT (Arabic)
+   dir="rtl" on <html> (single-lang file) or .lang-pane
+   (switchable file) flips text flow + flex rows automatically;
+   these rules fix the few things direction alone doesn't.
+═══════════════════════════════════════ */
+html[dir="rtl"] body,
+.lang-pane[dir="rtl"] {
+  font-family: 'Noto Naskh Arabic', 'Inter', 'Segoe UI', system-ui, Arial, sans-serif;
+}
+[dir="rtl"] .entry-right { text-align: left; }
+[dir="rtl"] .cert-right  { text-align: left; }
+[dir="rtl"] ul.bullets li { padding-left: 0; padding-right: 14px; }
+[dir="rtl"] ul.bullets li::before { left: auto; right: 0; }
+
+/* ═══════════════════════════════════════
+   SINGLE CONTINUOUS PAGE (no pagination)
+   The PDF height is sized to the full content in generate.js,
+   so the document renders as one long scrollable page with no
+   page breaks. Margin 0 here — the header/body padding owns
+   the whitespace around the edges.
+═══════════════════════════════════════ */
+@page { margin: 0; }
+
+@media print {
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 100%; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- ══════════════ HEADER ══════════════ -->
+<header class="header">
+  <div class="header-name">M. AWAIS AKRAM</div>
+  <div class="header-title">AI Automation Engineer  ·  Software Engineer</div>
+
+  <div class="header-contact">
+    <span class="contact-item">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+      </svg>
+      Lahore, Pakistan
+    </span>
+    <span class="contact-sep">·</span>
+    <span class="contact-item">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.49 12 19.79 19.79 0 0 1 1.35 3.38 2 2 0 0 1 3.18 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      +92 307 3951 686
+    </span>
+    <span class="contact-sep">·</span>
+    <a class="contact-item contact-email" href="https://mail.google.com/mail/?view=cm&fs=1&to=awaisverse@gmail.com" target="_blank">
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+      </svg>
+      awaisverse@gmail.com
+    </a>
+  </div>
+
+  <div class="header-links">
+    <a href="https://linkedin.com/in/awaisakram7869" target="_blank">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="#0ea5e9">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+        <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+      </svg>
+      linkedin.com/in/awaisakram7869
+    </a>
+    <span class="link-sep">·</span>
+    <a href="https://github.com/awaisverse" target="_blank">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="#0ea5e9">
+        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+      </svg>
+      github.com/awaisverse
+    </a>
+  </div>
+
+  <div class="header-avail">Open to remote roles across Europe · CET-overlap working hours</div>
+</header>
+
+<!-- ══════════════ BODY ══════════════ -->
+<div class="body">
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Profile</span>
+      <hr class="section-line" />
+    </div>
+    <p class="summary-text">AI Automation Engineer and Software Engineer helping businesses automate operations and put their knowledge to work with AI. Currently delivering n8n workflow automations and tuned retrieval-augmented generation (RAG) chatbots for business clients, following production work at Programmers Force building multi-agent systems on the Claude API and Model Context Protocol (MCP), including HubSpot CRM and Slack integrations and LLM-powered sales intelligence agents. Bachelor of Software Engineering (CGPA 3.51/4.0), professional experience since 2023, and a consistent focus on accurate, maintainable and well-documented systems. Comfortable with asynchronous, remote-first collaboration across European time zones.</p>
+  </section>
+
+  <!-- PROFESSIONAL EXPERIENCE -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Professional Experience</span>
+      <hr class="section-line" />
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">AI Automation Consultant (Freelance)</div>
+          <div class="entry-company">Self-employed</div>
+          <div class="entry-meta">Remote</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">Jul 2026 – Present</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>Design and deploy n8n workflow automations for businesses, connecting the tools they already use and removing repetitive manual work from daily operations</li><li>Build and tune retrieval-augmented generation (RAG) chatbots on client documents and knowledge bases, refining retrieval and prompts so answers stay accurate and grounded in source material</li><li>Own each engagement end to end, from scoping requirements with business owners to deployment and handover</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">AI Automation Engineer</div>
+          <div class="entry-company">Programmers Force</div>
+          <div class="entry-meta">Lahore, Punjab, Pakistan</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">Jan 2026 – Jul 2026</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>Advanced from Data Science Intern to AI Automation Engineer, moving from ML pipeline work to owning production AI automation</li><li>Built AI automation pipelines that optimized sales workflows and business operations using Claude API, multi-agent architectures, and Model Context Protocol (MCP)</li><li>Developed conversational AI agents and chatbots that autonomously track client directories and deliver structured communications</li><li>Engineered HubSpot and Slack integrations for real-time CRM-driven task prioritization and shift-triggered employee briefings</li><li>Automated lead qualification using LLM-powered web scraping agents that produce sales intelligence reports with no manual research</li><li>Delivered end-to-end ML pipelines in Python, Pandas and Scikit-learn, from data cleaning and exploratory analysis through model evaluation</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">Web Developer</div>
+          <div class="entry-company">Sky Engineering Cotex (Pvt.) Ltd.</div>
+          <div class="entry-meta">Gujrat, Pakistan</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">Jul 2023 – Dec 2025</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li>Developed and maintained the company website, ensuring full functionality and cross-browser reliability</li><li>Rebuilt internal documentation systems, improving accuracy and accessibility for stakeholders</li><li>Reorganised financial record-keeping, reducing audit processing time</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Education</span>
+      <hr class="section-line" />
+    </div>
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-left">
+          <div class="entry-role">Bachelor of Software Engineering</div>
+          <div class="entry-company">University of Central Punjab</div>
+          <div class="entry-meta">CGPA: 3.51/4.0</div>
+        </div>
+        <div class="entry-right">
+          <div class="entry-date">Mar 2021 – Jul 2025</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGES (optional) -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Languages</span>
+      <hr class="section-line" />
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">English — C1 (CEFR)</div>
+        <div class="cert-issuer-row"><span class="cert-issuer">TOEFL iBT 100/120</span></div>
+      </div>
+      <div class="cert-right"><div class="cert-date">Sep 2026</div></div>
+    </div>
+  </section>
+
+  <!-- TECHNICAL SKILLS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Technical Skills</span>
+      <hr class="section-line" />
+    </div>
+    <div class="skills-grid">
+      <div class="skill-cell">
+        <div class="skill-category">AI &amp; Automation</div>
+        <div class="skill-items">n8n, Retrieval-Augmented Generation (RAG), RAG Chatbot Tuning, Claude API, Model Context Protocol (MCP), Multi-Agent Systems, Agentic Pipelines, LLM Integration, OpenAI API, Web Scraping &amp; Automation</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Languages &amp; Frameworks</div>
+        <div class="skill-items">TypeScript, JavaScript, Python, Go, React, Next.js, Node.js, Express.js, Redux Toolkit, React Query, Tailwind CSS</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Backend &amp; APIs</div>
+        <div class="skill-items">RESTful APIs, GraphQL, JWT Authentication, FastAPI, Gin, HubSpot API, Slack API, Microservices, Event-Driven Systems</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Data &amp; Storage</div>
+        <div class="skill-items">MongoDB, PostgreSQL, Redis, AWS S3, Database Design &amp; Optimization</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Machine Learning</div>
+        <div class="skill-items">Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn, Jupyter</div>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-category">Infrastructure &amp; Tooling</div>
+        <div class="skill-items">Docker, CI/CD Pipelines, Git, Azure DevOps, JIRA, Kafka/Redpanda</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY PROJECTS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Key Projects</span>
+      <hr class="section-line" />
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">AI Discovery Call Agent</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Autonomous Lead Intelligence &amp; Sales Briefing Bot</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>Autonomous agent that scrapes prospect websites into pre-call intelligence briefs</li><li>Replaced manual lead research with auto-generated discovery points and follow-up questions</li><li>Multi-stage scraping pipeline with LLM synthesis delivers meeting-ready intel on demand</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">Priority Engine</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">HubSpot CRM → AI Task Prioritization → Slack Automation</span>
+        </div>
+        <a class="project-link" href="https://github.com/awaisverse/priortizeAI1" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>Scrapes HubSpot CRM and ranks task urgency into AI-sorted daily priority lists</li><li>Delivers priority-sorted task briefs to employees via Slack at each shift start</li><li>NLP analysis on task metadata surfaces high-impact items and routes them to the right owners</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">SportswearXpress</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">AI-Powered Custom Sportswear Platform</span>
+        </div>
+        
+      </div>
+      <ul class="bullets">
+        <li>Platform with real-time AI design guidance and dynamic pricing</li><li>Live chat connecting users directly with vendors</li><li>Led team development through to final delivery</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="project-title-row">
+        <div class="project-title-left">
+          <span class="project-name">InDriveClone</span>
+          <span class="project-sep">—</span>
+          <span class="project-tagline">Ride-Hailing Application</span>
+        </div>
+        <a class="project-link" href="https://github.com/awaisverse/InDriveClone" target="_blank">↗</a>
+      </div>
+      <ul class="bullets">
+        <li>Full-stack ride-hailing app built in React Native with Expo</li><li>Supabase for auth, backend services, and real-time database</li><li>Redis caching plus live location tracking and ride matching</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section">
+    <div class="section-heading">
+      <div class="section-accent"></div>
+      <span class="section-title">Certifications</span>
+      <hr class="section-line" />
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Claude Code, MCP &amp; Agentic AI Systems</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Anthropic — Claude Code 101 · Introduction to MCP · Advanced MCP · Agents, Subagents &amp; Skills</span>
+          
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">Jun 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Python for Data Science, AI &amp; Development</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Coursera – IBM</span>
+          <a class="cert-link" href="https://www.coursera.org/account/accomplishments/certificate/SXPED89G6RA1" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">Apr 2026</div>
+      </div>
+    </div>
+    <div class="cert">
+      <div class="cert-left">
+        <div class="cert-name">Master Modern React: Next.js, Context API, React Query, Redux, Tailwind</div>
+        <div class="cert-issuer-row">
+          <span class="cert-issuer">Udemy</span>
+          <a class="cert-link" href="https://www.udemy.com/certificate/UC-f737bf4e-3f0a-40f8-9774-9b8b5dc7f4c8/" target="_blank">↗</a>
+        </div>
+      </div>
+      <div class="cert-right">
+        <div class="cert-date">Feb 2026</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</div>
+</body>
+</html>

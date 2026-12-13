@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "lang": "en",
+    "dir": "ltr",
+    "labels": {
+      "summary": "Profile",
+      "experience": "Professional Experience",
+      "education": "Education",
+      "skills": "Technical Skills",
+      "projects": "Key Projects",
+      "certifications": "Certifications"
+    }
+  },
+  "personal": {
+    "name": "M. AWAIS AKRAM",
+    "title": "AI Automation Engineer  ·  Software Engineer",
+    "location": "Lahore, Pakistan",
+    "phone": "+92 307 3951 686",
+    "email": "awaisverse@gmail.com",
+    "availability": "Open to remote roles across Europe · CET-overlap working hours",
+    "linkedin": {
+      "label": "linkedin.com/in/awaisakram7869",
+      "url": "https://linkedin.com/in/awaisakram7869"
+    },
+    "github": {
+      "label": "github.com/awaisverse",
+      "url": "https://github.com/awaisverse"
+    }
+  },
+  "summary": "AI Automation Engineer and Software Engineer helping businesses automate operations and put their knowledge to work with AI. Currently delivering n8n workflow automations and tuned retrieval-augmented generation (RAG) chatbots for business clients, following production work at Programmers Force building multi-agent systems on the Claude API and Model Context Protocol (MCP), including HubSpot CRM and Slack integrations and LLM-powered sales intelligence agents. Bachelor of Software Engineering (CGPA 3.51/4.0), professional experience since 2023, and a consistent focus on accurate, maintainable and well-documented systems. Comfortable with asynchronous, remote-first collaboration across European time zones.",
+  "experience": [
+    {
+      "role": "AI Automation Consultant (Freelance)",
+      "company": "Self-employed",
+      "location": "Remote",
+      "startDate": "Jul 2026",
+      "endDate": "Present",
+      "bullets": [
+        "Design and deploy n8n workflow automations for businesses, connecting the tools they already use and removing repetitive manual work from daily operations",
+        "Build and tune retrieval-augmented generation (RAG) chatbots on client documents and knowledge bases, refining retrieval and prompts so answers stay accurate and grounded in source material",
+        "Own each engagement end to end, from scoping requirements with business owners to deployment and handover"
+      ]
+    },
+    {
+      "role": "AI Automation Engineer",
+      "company": "Programmers Force",
+      "location": "Lahore, Punjab, Pakistan",
+      "startDate": "Jan 2026",
+      "endDate": "Jul 2026",
+      "bullets": [
+        "Advanced from Data Science Intern to AI Automation Engineer, moving from ML pipeline work to owning production AI automation",
+        "Built AI automation pipelines that optimized sales workflows and business operations using Claude API, multi-agent architectures, and Model Context Protocol (MCP)",
+        "Developed conversational AI agents and chatbots that autonomously track client directories and deliver structured communications",
+        "Engineered HubSpot and Slack integrations for real-time CRM-driven task prioritization and shift-triggered employee briefings",
+        "Automated lead qualification using LLM-powered web scraping agents that produce sales intelligence reports with no manual research",
+        "Delivered end-to-end ML pipelines in Python, Pandas and Scikit-learn, from data cleaning and exploratory analysis through model evaluation"
+      ]
+    },
+    {
+      "role": "Web Developer",
+      "company": "Sky Engineering Cotex (Pvt.) Ltd.",
+      "location": "Gujrat, Pakistan",
+      "startDate": "Jul 2023",
+      "endDate": "Dec 2025",
+      "bullets": [
+        "Developed and maintained the company website, ensuring full functionality and cross-browser reliability",
+        "Rebuilt internal documentation systems, improving accuracy and accessibility for stakeholders",
+        "Reorganised financial record-keeping, reducing audit processing time"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Software Engineering",
+      "institution": "University of Central Punjab",
+      "startDate": "Mar 2021",
+      "endDate": "Jul 2025",
+      "detail": "CGPA: 3.51/4.0"
+    }
+  ],
+  "skills": [
+    {
+      "category": "AI & Automation",
+      "items": "n8n, Retrieval-Augmented Generation (RAG), RAG Chatbot Tuning, Claude API, Model Context Protocol (MCP), Multi-Agent Systems, Agentic Pipelines, LLM Integration, OpenAI API, Web Scraping & Automation"
+    },
+    {
+      "category": "Languages & Frameworks",
+      "items": "TypeScript, JavaScript, Python, Go, React, Next.js, Node.js, Express.js, Redux Toolkit, React Query, Tailwind CSS"
+    },
+    {
+      "category": "Backend & APIs",
+      "items": "RESTful APIs, GraphQL, JWT Authentication, FastAPI, Gin, HubSpot API, Slack API, Microservices, Event-Driven Systems"
+    },
+    {
+      "category": "Data & Storage",
+      "items": "MongoDB, PostgreSQL, Redis, AWS S3, Database Design & Optimization"
+    },
+    {
+      "category": "Machine Learning",
+      "items": "Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn, Jupyter"
+    },
+    {
+      "category": "Infrastructure & Tooling",
+      "items": "Docker, CI/CD Pipelines, Git, Azure DevOps, JIRA, Kafka/Redpanda"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI Discovery Call Agent",
+      "tagline": "Autonomous Lead Intelligence & Sales Briefing Bot",
+      "url": null,
+      "bullets": [
+        "Autonomous agent that scrapes prospect websites into pre-call intelligence briefs",
+        "Replaced manual lead research with auto-generated discovery points and follow-up questions",
+        "Multi-stage scraping pipeline with LLM synthesis delivers meeting-ready intel on demand"
+      ]
+    },
+    {
+      "name": "Priority Engine",
+      "tagline": "HubSpot CRM → AI Task Prioritization → Slack Automation",
+      "url": "https://github.com/awaisverse/priortizeAI1",
+      "bullets": [
+        "Scrapes HubSpot CRM and ranks task urgency into AI-sorted daily priority lists",
+        "Delivers priority-sorted task briefs to employees via Slack at each shift start",
+        "NLP analysis on task metadata surfaces high-impact items and routes them to the right owners"
+      ]
+    },
+    {
+      "name": "SportswearXpress",
+      "tagline": "AI-Powered Custom Sportswear Platform",
+      "url": null,
+      "bullets": [
+        "Platform with real-time AI design guidance and dynamic pricing",
+        "Live chat connecting users directly with vendors",
+        "Led team development through to final delivery"
+      ]
+    },
+    {
+      "name": "InDriveClone",
+      "tagline": "Ride-Hailing Application",
+      "url": "https://github.com/awaisverse/InDriveClone",
+      "bullets": [
+        "Full-stack ride-hailing app built in React Native with Expo",
+        "Supabase for auth, backend services, and real-time database",
+        "Redis caching plus live location tracking and ride matching"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Claude Code, MCP & Agentic AI Systems",
+      "issuer": "Anthropic — Claude Code 101 · Introduction to MCP · Advanced MCP · Agents, Subagents & Skills",
+      "startDate": null,
+      "endDate": "Jun 2026",
+      "url": null
+    },
+    {
+      "name": "Python for Data Science, AI & Development",
+      "issuer": "Coursera – IBM",
+      "startDate": null,
+      "endDate": "Apr 2026",
+      "url": "https://www.coursera.org/account/accomplishments/certificate/SXPED89G6RA1"
+    },
+    {
+      "name": "Master Modern React: Next.js, Context API, React Query, Redux, Tailwind",
+      "issuer": "Udemy",
+      "startDate": null,
+      "endDate": "Feb 2026",
+      "url": "https://www.udemy.com/certificate/UC-f737bf4e-3f0a-40f8-9774-9b8b5dc7f4c8/"
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "level": "C1 (CEFR)",
+      "evidence": "TOEFL iBT 100/120",
+      "date": "Sep 2026"
+    }
+  ]
+}
